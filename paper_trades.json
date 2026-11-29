@@ -2521,11 +2521,12 @@
    "entry_price": 0.0001743,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1795840862.4904704,
    "snaps": {
     "1h": 24.31,
-    "6h": 24.31
+    "6h": 24.31,
+    "24h": 28.04
    },
    "source": "boosts_latest",
    "liquidity": 30421.14,
@@ -2566,7 +2567,10 @@
    "strategy_gen": 1795813334.9810824,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002414
+   "last_price": 0.0002284,
+   "return_pct": 28.04,
+   "exit_price": 0.0002284,
+   "closed": 1795952819.5696893
   },
   {
    "address": "2YAfPhCrGSW82Ra33sWgurXt4dQ29SwXusvUXdJGpump",
@@ -2621,7 +2625,7 @@
    "strategy_gen": 1795813334.9810824,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.402e-05
+   "last_price": 1.476e-05
   },
   {
    "address": "BwgcBr42Zw5GsYQTiepwTng1pU2FRDK9oMvgj3tipump",
@@ -2676,7 +2680,7 @@
    "strategy_gen": 1795813334.9810824,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002572
+   "last_price": 0.0002802
   },
   {
    "address": "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
@@ -2730,7 +2734,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.767e-06
+   "last_price": 1.795e-06
   },
   {
    "address": "EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump",
@@ -2784,7 +2788,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001443
+   "last_price": 0.0001072
   },
   {
    "address": "Cfmo6asAsZFx6GGQvAt4Ajxn8hN6vgWGpaSrjQKRpump",
@@ -2797,7 +2801,8 @@
    "status": "open",
    "opened": 1795902032.0552106,
    "snaps": {
-    "1h": -22.34
+    "1h": -22.34,
+    "6h": -36.65
    },
    "source": "boosts_latest",
    "liquidity": 33401.21,
@@ -2837,7 +2842,7 @@
    "strategy_gen": 1795895662.5853057,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 8.397e-05
+   "last_price": 6.907e-05
   },
   {
    "address": "2Lw9FQA1iAwg5Wo1NTh8GTs3zmVQc7XHGBbexqZgqtWJ",
@@ -2850,7 +2855,8 @@
    "status": "open",
    "opened": 1795902032.0552263,
    "snaps": {
-    "1h": 5.13
+    "1h": 5.13,
+    "6h": -4.31
    },
    "source": "profile_updates",
    "liquidity": 41177.61,
@@ -2890,7 +2896,7 @@
    "strategy_gen": 1795895662.5853057,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002886
+   "last_price": 0.0002634
   },
   {
    "address": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
@@ -2903,7 +2909,8 @@
    "status": "open",
    "opened": 1795902032.0552351,
    "snaps": {
-    "1h": -29.54
+    "1h": -29.54,
+    "6h": -18.17
    },
    "source": "profile_updates",
    "liquidity": 34853.32,
@@ -2943,7 +2950,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001409
+   "last_price": 0.0001627
   },
   {
    "address": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
@@ -2956,7 +2963,8 @@
    "status": "open",
    "opened": 1795902032.0552406,
    "snaps": {
-    "1h": -27.43
+    "1h": -27.43,
+    "6h": 47.42
    },
    "source": "boosts_latest",
    "liquidity": 68514.77,
@@ -2996,7 +3004,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001785
+   "last_price": 0.0003553
   },
   {
    "address": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
@@ -3009,7 +3017,8 @@
    "status": "open",
    "opened": 1795902032.0552444,
    "snaps": {
-    "1h": -30.98
+    "1h": -30.98,
+    "6h": -74.11
    },
    "source": "profile_updates",
    "liquidity": 39687.25,
@@ -3050,7 +3059,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002
+   "last_price": 8.023e-05
   },
   {
    "address": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ",
@@ -3063,7 +3072,8 @@
    "status": "open",
    "opened": 1795902032.0552478,
    "snaps": {
-    "1h": 12.4
+    "1h": 12.4,
+    "6h": 36.96
    },
    "source": "boosts_latest",
    "liquidity": 34886.32,
@@ -3103,7 +3113,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 13043.68
+   "last_price": 15819.75
   },
   {
    "address": "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
@@ -3115,7 +3125,10 @@
    "picked": false,
    "status": "open",
    "opened": 1795921076.1044507,
-   "snaps": {},
+   "snaps": {
+    "1h": 53.4,
+    "6h": 53.4
+   },
    "source": "profile_updates",
    "liquidity": 112784.65,
    "volume_24h": 1947103.47,
@@ -3153,7 +3166,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.003602
   },
   {
    "address": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump",
@@ -3165,7 +3179,10 @@
    "picked": false,
    "status": "open",
    "opened": 1795921076.1044598,
-   "snaps": {},
+   "snaps": {
+    "1h": -72.03,
+    "6h": -72.03
+   },
    "source": "boosts_latest",
    "liquidity": 122877.5,
    "volume_24h": 1744906.29,
@@ -3203,7 +3220,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0008461
   },
   {
    "address": "Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
@@ -3215,7 +3233,10 @@
    "picked": false,
    "status": "open",
    "opened": 1795921076.1044655,
-   "snaps": {},
+   "snaps": {
+    "1h": -71.85,
+    "6h": -71.85
+   },
    "source": "profiles",
    "liquidity": 30859.01,
    "volume_24h": 799627.01,
@@ -3253,7 +3274,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 5.65e-05
   },
   {
    "address": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
@@ -3265,7 +3287,10 @@
    "picked": false,
    "status": "open",
    "opened": 1795921076.1044693,
-   "snaps": {},
+   "snaps": {
+    "1h": -54.09,
+    "6h": -54.09
+   },
    "source": "profiles",
    "liquidity": 53604.98,
    "volume_24h": 460747.99,
@@ -3297,6 +3322,159 @@
    "x_age_days": null,
    "reject_reasons": [
     "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0002805
+  },
+  {
+   "address": "FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF",
+   "symbol": "\u51cc\u9f99",
+   "name": "Linglong",
+   "description": "",
+   "entry_price": 0.0001554,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1795952852.372552,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 28184.38,
+   "volume_24h": 608629.99,
+   "change_1h_pct": 32.51,
+   "change_6h_pct": 450,
+   "change_24h_pct": 450,
+   "buys_24h": 12153,
+   "sells_24h": 9107,
+   "age_hours": 2.9,
+   "fdv": 155419,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.98,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "i",
+   "n_socials": 2,
+   "desc_len": 0,
+   "narrative_category": "other",
+   "narrative_coherence": 1,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "no_description",
+    "hype_only",
+    "no_real_project"
+   ],
+   "n_flags": 3,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1795895662.5853057,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
+   "symbol": "MemeGuys",
+   "name": "Meme Guys",
+   "description": "The crew that bonks paper hands. Pepe tried to sell. Shiba had the bat. Nobody sells.",
+   "entry_price": 0.0007831,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1795952852.372569,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 63794.57,
+   "volume_24h": 1335209.72,
+   "change_1h_pct": 12.37,
+   "change_6h_pct": -8.16,
+   "change_24h_pct": 2119,
+   "buys_24h": 74023,
+   "sells_24h": 37653,
+   "age_hours": 8.2,
+   "fdv": 783119,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "memeguysx",
+   "n_socials": 2,
+   "desc_len": 85,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump",
+   "symbol": "BLOB",
+   "name": "BLOB",
+   "description": "BLOB ($BLOB) turns AI\u2019s enormous appetite into a tiny, lovable orange pet with an impossible food bill. Big companies feed him chips, electricity and data centers. Everyday users feed him subscriptions and knowledge. After every meal, he asks: \u201cJust one more.\u201d",
+   "entry_price": 0.0002532,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1795952852.372576,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 46072.6,
+   "volume_24h": 623238.01,
+   "change_1h_pct": -16,
+   "change_6h_pct": -69.12,
+   "change_24h_pct": -63.74,
+   "buys_24h": 4457,
+   "sells_24h": 11682,
+   "age_hours": 692.2,
+   "fdv": 250979,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "bl0b0ns0l",
+   "n_socials": 2,
+   "desc_len": 260,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "sell pressure"
    ],
    "safe_core": false,
    "strategy_matched": null,

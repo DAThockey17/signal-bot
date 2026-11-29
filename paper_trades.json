@@ -2580,11 +2580,12 @@
    "entry_price": 0.0001751,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1795874655.1615503,
    "snaps": {
     "1h": -93.7,
-    "6h": -93.7
+    "6h": -93.7,
+    "24h": -100.0
    },
    "source": "profile_updates",
    "liquidity": 32012.97,
@@ -2625,7 +2626,11 @@
    "strategy_gen": 1795813334.9810824,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.476e-05
+   "last_price": 1.476e-05,
+   "return_pct": -100.0,
+   "exit_price": null,
+   "closed": 1795983819.737456,
+   "note": "no price found; counted as total loss"
   },
   {
    "address": "BwgcBr42Zw5GsYQTiepwTng1pU2FRDK9oMvgj3tipump",
@@ -2635,11 +2640,12 @@
    "entry_price": 0.0001419,
    "group": "random",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1795874655.1615674,
    "snaps": {
     "1h": 130.47,
-    "6h": 130.47
+    "6h": 130.47,
+    "24h": 40.76
    },
    "source": "profile_updates",
    "liquidity": 26188.16,
@@ -2680,7 +2686,10 @@
    "strategy_gen": 1795813334.9810824,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002802
+   "last_price": 0.000204,
+   "return_pct": 40.76,
+   "exit_price": 0.000204,
+   "closed": 1795983819.737456
   },
   {
    "address": "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
@@ -2690,11 +2699,12 @@
    "entry_price": 0.001159,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1795874655.1615765,
    "snaps": {
     "1h": -74.47,
-    "6h": -74.47
+    "6h": -74.47,
+    "24h": -100.0
    },
    "source": "profile_updates",
    "liquidity": 78095.07,
@@ -2734,7 +2744,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.795e-06
+   "last_price": 1.826e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.826e-06,
+   "closed": 1795983819.737456
   },
   {
    "address": "EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump",
@@ -2744,11 +2757,12 @@
    "entry_price": 0.0001938,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1795874655.1615832,
    "snaps": {
     "1h": -55.47,
-    "6h": -55.47
+    "6h": -55.47,
+    "24h": -63.16
    },
    "source": "profile_updates",
    "liquidity": 31405.86,
@@ -2788,7 +2802,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001072
+   "last_price": 7.721e-05,
+   "return_pct": -63.16,
+   "exit_price": 7.721e-05,
+   "closed": 1795983819.737456
   },
   {
    "address": "Cfmo6asAsZFx6GGQvAt4Ajxn8hN6vgWGpaSrjQKRpump",
@@ -2842,7 +2859,7 @@
    "strategy_gen": 1795895662.5853057,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 6.907e-05
+   "last_price": 5.943e-05
   },
   {
    "address": "2Lw9FQA1iAwg5Wo1NTh8GTs3zmVQc7XHGBbexqZgqtWJ",
@@ -2896,7 +2913,7 @@
    "strategy_gen": 1795895662.5853057,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002634
+   "last_price": 0.0004097
   },
   {
    "address": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
@@ -2950,7 +2967,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001627
+   "last_price": 9.899e-05
   },
   {
    "address": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
@@ -3004,7 +3021,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0003553
+   "last_price": 0.0006485
   },
   {
    "address": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
@@ -3059,7 +3076,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 8.023e-05
+   "last_price": 4.025e-05
   },
   {
    "address": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ",
@@ -3113,7 +3130,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 15819.75
+   "last_price": 8457.6
   },
   {
    "address": "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
@@ -3167,7 +3184,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.003602
+   "last_price": 0.004791
   },
   {
    "address": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump",
@@ -3221,7 +3238,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0008461
+   "last_price": 2.796e-06
   },
   {
    "address": "Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
@@ -3275,7 +3292,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 5.65e-05
+   "last_price": 4.251e-05
   },
   {
    "address": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
@@ -3329,7 +3346,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002805
+   "last_price": 0.0002756
   },
   {
    "address": "FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF",
@@ -3341,7 +3358,10 @@
    "picked": true,
    "status": "open",
    "opened": 1795952852.372552,
-   "snaps": {},
+   "snaps": {
+    "1h": -93.44,
+    "6h": -93.44
+   },
    "source": "profiles",
    "liquidity": 28184.38,
    "volume_24h": 608629.99,
@@ -3381,7 +3401,8 @@
    "strategy_rules": [],
    "strategy_gen": 1795895662.5853057,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 1.485e-05
   },
   {
    "address": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
@@ -3393,7 +3414,10 @@
    "picked": false,
    "status": "open",
    "opened": 1795952852.372569,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "boosts_latest",
    "liquidity": 63794.57,
    "volume_24h": 1335209.72,
@@ -3431,7 +3455,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 1.612e-06
   },
   {
    "address": "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump",
@@ -3443,7 +3468,10 @@
    "picked": false,
    "status": "open",
    "opened": 1795952852.372576,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "boosts_latest",
    "liquidity": 46072.6,
    "volume_24h": 623238.01,
@@ -3481,7 +3509,156 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 5.642e-06
+  },
+  {
+   "address": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
+   "symbol": "WOJAK",
+   "name": "Wojak ",
+   "description": "Wojak aka \u2018Feels Guy\u2019 - the biggest meme in finance",
+   "entry_price": 0.001596,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1795983843.8234808,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 262960.29,
+   "volume_24h": 1309255.88,
+   "change_1h_pct": -10.1,
+   "change_6h_pct": -7.28,
+   "change_24h_pct": 64.56,
+   "buys_24h": 10550,
+   "sells_24h": 9277,
+   "age_hours": 9383.7,
+   "fdv": 1595766,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.99,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 1,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "wojakonx",
+   "n_socials": 3,
+   "desc_len": 51,
+   "narrative_category": "internet_meme",
+   "narrative_coherence": 4,
+   "narrative_copycat": 0,
+   "narrative_flags": [],
+   "n_flags": 0,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1795983796.362521,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump",
+   "symbol": "GROKTIMUS",
+   "name": "Groktimus",
+   "description": "",
+   "entry_price": 7.836e-05,
+   "group": "random",
+   "picked": false,
+   "status": "open",
+   "opened": 1795983843.8235257,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 25091.43,
+   "volume_24h": 1286162.95,
+   "change_1h_pct": 7.05,
+   "change_6h_pct": 72.48,
+   "change_24h_pct": 72.48,
+   "buys_24h": 18781,
+   "sells_24h": 14873,
+   "age_hours": 2.5,
+   "fdv": 78365,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.984,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "trencherbill77",
+   "n_socials": 1,
+   "desc_len": 0,
+   "narrative_category": "other",
+   "narrative_coherence": 1,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "no_description"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1795983796.362521,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+   "symbol": "XRP1000",
+   "name": "XRP1000",
+   "description": "XRP1000 is a cross-chain launchpad for XRP Ledger and Solana, built around the XRP to $1000 vision. Developed by the world's highest IQ record holder @yhbryankimiq",
+   "entry_price": 0.0002146,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1795983843.8235366,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 33028.09,
+   "volume_24h": 326546.13,
+   "change_1h_pct": -0.17,
+   "change_6h_pct": 121,
+   "change_24h_pct": 103,
+   "buys_24h": 6727,
+   "sells_24h": 5443,
+   "age_hours": 24.5,
+   "fdv": 214607,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.974,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 1,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "xrp1000_fun",
+   "n_socials": 3,
+   "desc_len": 163,
+   "narrative_category": "utility_claim",
+   "narrative_coherence": 5,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "promises_returns"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1795983796.362521,
+   "bt_matched": false,
+   "bt_rules": []
   }
  ],
  "last_report": 1795573348.3316295

@@ -4740,7 +4740,10 @@
    "picked": false,
    "status": "open",
    "opened": 1796323518.2390718,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "profiles",
    "liquidity": 26238.01,
    "volume_24h": 965187.36,
@@ -4779,7 +4782,8 @@
    "strategy_rules": [],
    "strategy_gen": 1796309945.9958496,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 1.298e-06
   },
   {
    "address": "958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump",
@@ -4791,7 +4795,10 @@
    "picked": true,
    "status": "open",
    "opened": 1796323518.2390885,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "profile_updates",
    "liquidity": 33302.95,
    "volume_24h": 636377.46,
@@ -4829,7 +4836,8 @@
    "strategy_rules": [],
    "strategy_gen": 1796309945.9958496,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 1.522e-06
   },
   {
    "address": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
@@ -4841,7 +4849,10 @@
    "picked": true,
    "status": "open",
    "opened": 1796323518.2390974,
-   "snaps": {},
+   "snaps": {
+    "1h": -12.12,
+    "6h": -12.12
+   },
    "source": "boosts_latest",
    "liquidity": 43592.53,
    "volume_24h": 99822.77,
@@ -4877,7 +4888,8 @@
    "strategy_rules": [],
    "strategy_gen": 1796309945.9958496,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.0002263
   },
   {
    "address": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
@@ -4889,7 +4901,10 @@
    "picked": false,
    "status": "open",
    "opened": 1796323518.2391047,
-   "snaps": {},
+   "snaps": {
+    "1h": -84.55,
+    "6h": -84.55
+   },
    "source": "boosts_latest",
    "liquidity": 52759.03,
    "volume_24h": 2249200.69,
@@ -4927,7 +4942,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 9.596e-05
   },
   {
    "address": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
@@ -4939,7 +4955,10 @@
    "picked": false,
    "status": "open",
    "opened": 1796323518.2391105,
-   "snaps": {},
+   "snaps": {
+    "1h": -57.77,
+    "6h": -57.77
+   },
    "source": "profile_updates",
    "liquidity": 28556.02,
    "volume_24h": 260466.16,
@@ -4974,6 +4993,107 @@
    "reject_reasons": [
     "RugCheck: Creator history of rugged tokens",
     "RugCheck score high"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 7.992e-05
+  },
+  {
+   "address": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
+   "symbol": "OPCAT",
+   "name": "OP_CAT",
+   "description": "",
+   "entry_price": 0.0001709,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1796378064.5899951,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 37292.75,
+   "volume_24h": 1893978.17,
+   "change_1h_pct": 31.11,
+   "change_6h_pct": 8.11,
+   "change_24h_pct": 290,
+   "buys_24h": 20926,
+   "sells_24h": 17643,
+   "age_hours": 12.6,
+   "fdv": 170918,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.985,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "opcodecat",
+   "n_socials": 1,
+   "desc_len": 0,
+   "narrative_category": "internet_meme",
+   "narrative_coherence": 1,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "no_description"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1796309945.9958496,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+   "symbol": "Jesus",
+   "name": "So Did Jesus",
+   "description": "",
+   "entry_price": 0.0003645,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1796378064.590012,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 43368.81,
+   "volume_24h": 1389436.09,
+   "change_1h_pct": -15.53,
+   "change_6h_pct": 1023,
+   "change_24h_pct": 1023,
+   "buys_24h": 18747,
+   "sells_24h": 14183,
+   "age_hours": 4.4,
+   "fdv": 364179,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "jesse_0466",
+   "n_socials": 1,
+   "desc_len": 0,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
    ],
    "safe_core": false,
    "strategy_matched": null,

@@ -4738,11 +4738,12 @@
    "entry_price": 0.0001438,
    "group": "random",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1796323518.2390718,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 26238.01,
@@ -4783,7 +4784,10 @@
    "strategy_gen": 1796309945.9958496,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.298e-06
+   "last_price": 1.298e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.298e-06,
+   "closed": 1796410545.028724
   },
   {
    "address": "958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump",
@@ -4793,11 +4797,12 @@
    "entry_price": 0.000222,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1796323518.2390885,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profile_updates",
    "liquidity": 33302.95,
@@ -4837,7 +4842,10 @@
    "strategy_gen": 1796309945.9958496,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.522e-06
+   "last_price": 1.456e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.456e-06,
+   "closed": 1796410545.028724
   },
   {
    "address": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
@@ -4847,11 +4855,12 @@
    "entry_price": 0.000249,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1796323518.2390974,
    "snaps": {
     "1h": -12.12,
-    "6h": -12.12
+    "6h": -12.12,
+    "24h": -29.71
    },
    "source": "boosts_latest",
    "liquidity": 43592.53,
@@ -4889,7 +4898,10 @@
    "strategy_gen": 1796309945.9958496,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002263
+   "last_price": 0.0001825,
+   "return_pct": -29.71,
+   "exit_price": 0.0001825,
+   "closed": 1796410545.028724
   },
   {
    "address": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
@@ -4899,11 +4911,12 @@
    "entry_price": 0.00052,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1796323518.2391047,
    "snaps": {
     "1h": -84.55,
-    "6h": -84.55
+    "6h": -84.55,
+    "24h": 23.79
    },
    "source": "boosts_latest",
    "liquidity": 52759.03,
@@ -4943,7 +4956,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 9.596e-05
+   "last_price": 0.0006593,
+   "return_pct": 23.79,
+   "exit_price": 0.0006593,
+   "closed": 1796410545.028724
   },
   {
    "address": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
@@ -4953,11 +4969,12 @@
    "entry_price": 0.0001767,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1796323518.2391105,
    "snaps": {
     "1h": -57.77,
-    "6h": -57.77
+    "6h": -57.77,
+    "24h": -48.12
    },
    "source": "profile_updates",
    "liquidity": 28556.02,
@@ -5000,7 +5017,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 7.992e-05
+   "last_price": 9.698e-05,
+   "return_pct": -48.12,
+   "exit_price": 9.698e-05,
+   "closed": 1796410545.028724
   },
   {
    "address": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
@@ -5012,7 +5032,10 @@
    "picked": true,
    "status": "open",
    "opened": 1796378064.5899951,
-   "snaps": {},
+   "snaps": {
+    "1h": -20.85,
+    "6h": -20.85
+   },
    "source": "profiles",
    "liquidity": 37292.75,
    "volume_24h": 1893978.17,
@@ -5050,7 +5073,8 @@
    "strategy_rules": [],
    "strategy_gen": 1796309945.9958496,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.0001404
   },
   {
    "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
@@ -5062,7 +5086,10 @@
    "picked": false,
    "status": "open",
    "opened": 1796378064.590012,
-   "snaps": {},
+   "snaps": {
+    "1h": 160.24,
+    "6h": 160.24
+   },
    "source": "profiles",
    "liquidity": 43368.81,
    "volume_24h": 1389436.09,
@@ -5084,6 +5111,107 @@
    "twitter_handle": "jesse_0466",
    "n_socials": 1,
    "desc_len": 0,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0009595
+  },
+  {
+   "address": "4jPVfKpDNzZ9WrVrPoDBAGPsVcu8zbkN2WUw5GiCpump",
+   "symbol": "Wow",
+   "name": "Wow cat",
+   "description": "the cat goes wow",
+   "entry_price": 0.0001493,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1796410550.920631,
+   "snaps": {},
+   "source": "profile_updates",
+   "liquidity": 26390.07,
+   "volume_24h": 52964.48,
+   "change_1h_pct": 12.48,
+   "change_6h_pct": 32.52,
+   "change_24h_pct": 57.83,
+   "buys_24h": 427,
+   "sells_24h": 396,
+   "age_hours": 306.9,
+   "fdv": 142160,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.973,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "wowcatpf",
+   "n_socials": 2,
+   "desc_len": 16,
+   "narrative_category": "animal",
+   "narrative_coherence": 2,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "generic_text"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1796309945.9958496,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+   "symbol": "Suzy",
+   "name": "\u0e2b\u0e21\u0e39\u0e0a\u0e32\u0e0b\u0e39",
+   "description": "Suzy CTO on Solana",
+   "entry_price": 0.0003406,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1796410550.920648,
+   "snaps": {},
+   "source": "profile_updates",
+   "liquidity": 41791.5,
+   "volume_24h": 1833182.24,
+   "change_1h_pct": 3.56,
+   "change_6h_pct": -7.88,
+   "change_24h_pct": 682,
+   "buys_24h": 20644,
+   "sells_24h": 17090,
+   "age_hours": 6.4,
+   "fdv": 340636,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "community",
+   "twitter_handle": null,
+   "n_socials": 2,
+   "desc_len": 18,
    "narrative_category": null,
    "narrative_coherence": null,
    "narrative_copycat": null,

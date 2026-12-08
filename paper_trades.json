@@ -6197,11 +6197,12 @@
    "entry_price": 0.0005428,
    "group": "random",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1796630064.2810724,
    "snaps": {
     "1h": 645.89,
-    "6h": 645.89
+    "6h": 645.89,
+    "24h": -58.42
    },
    "source": "profiles",
    "liquidity": 50153.43,
@@ -6241,7 +6242,10 @@
    "strategy_gen": 1796588410.158886,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.001226
+   "last_price": 0.000242,
+   "return_pct": -58.42,
+   "exit_price": 0.000242,
+   "closed": 1796759012.8137228
   },
   {
    "address": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
@@ -6251,11 +6255,12 @@
    "entry_price": 0.0001496,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1796630064.2810922,
    "snaps": {
     "1h": -9.15,
-    "6h": -9.15
+    "6h": -9.15,
+    "24h": 202.15
    },
    "source": "profile_updates",
    "liquidity": 26310.36,
@@ -6295,7 +6300,10 @@
    "strategy_gen": 1796588410.158886,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0004039
+   "last_price": 0.0004565,
+   "return_pct": 202.15,
+   "exit_price": 0.0004565,
+   "closed": 1796759012.8137228
   },
   {
    "address": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
@@ -6305,11 +6313,12 @@
    "entry_price": 0.003979,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1796630064.2811043,
    "snaps": {
     "1h": -72.89,
-    "6h": -72.89
+    "6h": -72.89,
+    "24h": -100.0
    },
    "source": "boosts_latest",
    "liquidity": 138971.63,
@@ -6349,7 +6358,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.806e-06
+   "last_price": 2.135e-06,
+   "return_pct": -100.0,
+   "exit_price": 2.135e-06,
+   "closed": 1796759012.8137228
   },
   {
    "address": "6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump",
@@ -6359,11 +6371,12 @@
    "entry_price": 0.000557,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1796630064.281112,
    "snaps": {
     "1h": -49.45,
-    "6h": -49.45
+    "6h": -49.45,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 51295.54,
@@ -6403,7 +6416,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.342e-06
+   "last_price": 1.371e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.371e-06,
+   "closed": 1796759012.8137228
   },
   {
    "address": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump",
@@ -6413,11 +6429,12 @@
    "entry_price": 0.001431,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1796630064.2811177,
    "snaps": {
     "1h": -89.09,
-    "6h": -89.09
+    "6h": -89.09,
+    "24h": -100.0
    },
    "source": "boosts_latest",
    "liquidity": 81587.03,
@@ -6457,7 +6474,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.317e-06
+   "last_price": 1.267e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.267e-06,
+   "closed": 1796759012.8137228
   },
   {
    "address": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump",
@@ -6467,11 +6487,12 @@
    "entry_price": 0.0003707,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1796630064.281122,
    "snaps": {
     "1h": 7.49,
-    "6h": 7.49
+    "6h": 7.49,
+    "24h": -100.0
    },
    "source": "boosts_latest",
    "liquidity": 40965.13,
@@ -6511,7 +6532,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.303e-06
+   "last_price": 1.283e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.283e-06,
+   "closed": 1796759012.8137228
   },
   {
    "address": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
@@ -6565,7 +6589,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001825
+   "last_price": 0.0002701
   },
   {
    "address": "DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump",
@@ -6619,7 +6643,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.16e-06
+   "last_price": 1.184e-06
   },
   {
    "address": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump",
@@ -6631,7 +6655,10 @@
    "picked": true,
    "status": "open",
    "opened": 1796715229.3302422,
-   "snaps": {},
+   "snaps": {
+    "1h": -33.94,
+    "6h": -33.94
+   },
    "source": "profiles",
    "liquidity": 42014.82,
    "volume_24h": 1203393.42,
@@ -6669,7 +6696,8 @@
    "strategy_rules": [],
    "strategy_gen": 1796696387.9826803,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.000275
   },
   {
    "address": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump",
@@ -6681,7 +6709,10 @@
    "picked": false,
    "status": "open",
    "opened": 1796715229.330259,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "profiles",
    "liquidity": 48581.64,
    "volume_24h": 1088067.67,
@@ -6719,7 +6750,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 1.63e-06
   },
   {
    "address": "DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump",
@@ -6731,7 +6763,10 @@
    "picked": false,
    "status": "open",
    "opened": 1796715229.3302684,
-   "snaps": {},
+   "snaps": {
+    "1h": -51.89,
+    "6h": -51.89
+   },
    "source": "profile_updates",
    "liquidity": 26103.9,
    "volume_24h": 680948.89,
@@ -6769,7 +6804,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 7.947e-05
   },
   {
    "address": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump",
@@ -6781,7 +6817,10 @@
    "picked": false,
    "status": "open",
    "opened": 1796715229.3302748,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "boosts_latest",
    "liquidity": 51650.18,
    "volume_24h": 399262.5,
@@ -6803,6 +6842,159 @@
    "twitter_handle": "flokimasdog",
    "n_socials": 2,
    "desc_len": 78,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 1.371e-06
+  },
+  {
+   "address": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn",
+   "symbol": "jim",
+   "name": "Jim Rainbow",
+   "description": "AI isn't coming to Charleston, it's already here.",
+   "entry_price": 0.0001475,
+   "group": "random",
+   "picked": false,
+   "status": "open",
+   "opened": 1796759022.7758327,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 41276.45,
+   "volume_24h": 520269.97,
+   "change_1h_pct": 37.87,
+   "change_6h_pct": 196,
+   "change_24h_pct": 196,
+   "buys_24h": 5313,
+   "sells_24h": 3948,
+   "age_hours": 1.1,
+   "fdv": 147583,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.957,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "playthelabchsai",
+   "n_socials": 2,
+   "desc_len": 49,
+   "narrative_category": "internet_meme",
+   "narrative_coherence": 2,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "generic_text",
+    "no_real_project"
+   ],
+   "n_flags": 2,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1796696387.9826803,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump",
+   "symbol": "NOTHING",
+   "name": "Buy and Do Nothing",
+   "description": "One sleepy kitten, zero urgent tasks. $NOTHING is a Solana meme for everyone who closed the chart and went back to bed.",
+   "entry_price": 0.0001626,
+   "group": "random",
+   "picked": false,
+   "status": "open",
+   "opened": 1796759022.775855,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 26148.59,
+   "volume_24h": 299598.46,
+   "change_1h_pct": 23.27,
+   "change_6h_pct": 449,
+   "change_24h_pct": 449,
+   "buys_24h": 11503,
+   "sells_24h": 2777,
+   "age_hours": 1.9,
+   "fdv": 162571,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.972,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "donothing_sol",
+   "n_socials": 2,
+   "desc_len": 119,
+   "narrative_category": "internet_meme",
+   "narrative_coherence": 4,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "hype_only",
+    "no_real_project"
+   ],
+   "n_flags": 2,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1796696387.9826803,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF",
+   "symbol": "URANUS",
+   "name": "URANUS",
+   "description": "One mission, enter Uranus.",
+   "entry_price": 0.0001668,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1796759022.7758691,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 28116.46,
+   "volume_24h": 747723.06,
+   "change_1h_pct": 16.24,
+   "change_6h_pct": -38.56,
+   "change_24h_pct": 549,
+   "buys_24h": 5588,
+   "sells_24h": 4924,
+   "age_hours": 8.9,
+   "fdv": 166837,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 1,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "memeuranus",
+   "n_socials": 2,
+   "desc_len": 26,
    "narrative_category": null,
    "narrative_coherence": null,
    "narrative_copycat": null,

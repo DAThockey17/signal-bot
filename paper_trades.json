@@ -6545,11 +6545,12 @@
    "entry_price": 0.000193,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1796679840.854507,
    "snaps": {
     "1h": -8.44,
-    "6h": -8.44
+    "6h": -8.44,
+    "24h": 43.22
    },
    "source": "profile_updates",
    "liquidity": 38665.51,
@@ -6589,7 +6590,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002701
+   "last_price": 0.0002822,
+   "return_pct": 43.22,
+   "exit_price": 0.0002822,
+   "closed": 1796791282.9277298
   },
   {
    "address": "DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump",
@@ -6599,11 +6603,12 @@
    "entry_price": 0.0002428,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1796679840.854517,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 31607.75,
@@ -6643,7 +6648,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.184e-06
+   "last_price": 1.178e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.178e-06,
+   "closed": 1796791282.9277298
   },
   {
    "address": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump",
@@ -6697,7 +6705,7 @@
    "strategy_gen": 1796696387.9826803,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.000275
+   "last_price": 1.321e-06
   },
   {
    "address": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump",
@@ -6751,7 +6759,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.63e-06
+   "last_price": 1.661e-06
   },
   {
    "address": "DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump",
@@ -6805,7 +6813,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 7.947e-05
+   "last_price": 0.000118
   },
   {
    "address": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump",
@@ -6859,7 +6867,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.371e-06
+   "last_price": 1.348e-06
   },
   {
    "address": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn",
@@ -6871,7 +6879,10 @@
    "picked": false,
    "status": "open",
    "opened": 1796759022.7758327,
-   "snaps": {},
+   "snaps": {
+    "1h": 2.42,
+    "6h": 2.42
+   },
    "source": "profiles",
    "liquidity": 41276.45,
    "volume_24h": 520269.97,
@@ -6910,7 +6921,8 @@
    "strategy_rules": [],
    "strategy_gen": 1796696387.9826803,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.0001555
   },
   {
    "address": "DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump",
@@ -6922,7 +6934,10 @@
    "picked": false,
    "status": "open",
    "opened": 1796759022.775855,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "profiles",
    "liquidity": 26148.59,
    "volume_24h": 299598.46,
@@ -6961,7 +6976,8 @@
    "strategy_rules": [],
    "strategy_gen": 1796696387.9826803,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 1.214e-06
   },
   {
    "address": "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF",
@@ -6973,7 +6989,10 @@
    "picked": false,
    "status": "open",
    "opened": 1796759022.7758691,
-   "snaps": {},
+   "snaps": {
+    "1h": -6.6,
+    "6h": -6.6
+   },
    "source": "boosts_latest",
    "liquidity": 28116.46,
    "volume_24h": 747723.06,
@@ -6995,6 +7014,57 @@
    "twitter_handle": "memeuranus",
    "n_socials": 2,
    "desc_len": 26,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0001608
+  },
+  {
+   "address": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
+   "symbol": "UEI",
+   "name": "Universal Epic Income",
+   "description": "",
+   "entry_price": 0.0006393,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1796791283.1883967,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 52695.37,
+   "volume_24h": 674016.37,
+   "change_1h_pct": -8.58,
+   "change_6h_pct": 8.53,
+   "change_24h_pct": 1106,
+   "buys_24h": 16896,
+   "sells_24h": 8221,
+   "age_hours": 6.8,
+   "fdv": 639133,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "ueicoin",
+   "n_socials": 2,
+   "desc_len": 0,
    "narrative_category": null,
    "narrative_coherence": null,
    "narrative_copycat": null,

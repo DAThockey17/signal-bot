@@ -7359,11 +7359,12 @@
    "entry_price": 0.0005927,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1796890340.8434873,
    "snaps": {
     "1h": -53.4,
-    "6h": -53.4
+    "6h": -53.4,
+    "24h": -54.36
    },
    "source": "profile_updates",
    "liquidity": 90219.52,
@@ -7403,7 +7404,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.000294
+   "last_price": 0.0002883,
+   "return_pct": -54.36,
+   "exit_price": 0.0002883,
+   "closed": 1797011886.8040533
   },
   {
    "address": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
@@ -7413,11 +7417,12 @@
    "entry_price": 0.001312,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1796890340.8434954,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profile_updates",
    "liquidity": 231535.82,
@@ -7457,7 +7462,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.315e-06
+   "last_price": 1.327e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.327e-06,
+   "closed": 1797011886.8040533
   },
   {
    "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
@@ -7467,11 +7475,12 @@
    "entry_price": 0.00113,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1796890340.8435009,
    "snaps": {
     "1h": 42.04,
-    "6h": 42.04
+    "6h": 42.04,
+    "24h": -36.54
    },
    "source": "boosts_latest",
    "liquidity": 86279.25,
@@ -7511,7 +7520,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.001639
+   "last_price": 0.000751,
+   "return_pct": -36.54,
+   "exit_price": 0.000751,
+   "closed": 1797011886.8040533
   },
   {
    "address": "3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump",
@@ -7521,11 +7533,12 @@
    "entry_price": 0.0002328,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1796890340.8435047,
    "snaps": {
     "1h": 1.17,
-    "6h": 1.17
+    "6h": 1.17,
+    "24h": -3.95
    },
    "source": "boosts_latest",
    "liquidity": 31001.55,
@@ -7565,7 +7578,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002425
+   "last_price": 0.0002306,
+   "return_pct": -3.95,
+   "exit_price": 0.0002306,
+   "closed": 1797011886.8040533
   },
   {
    "address": "2uin5vkWvGf8zMqrFRmFkPjKfMphLKjJDiw1KDTWpump",
@@ -7577,7 +7593,10 @@
    "picked": true,
    "status": "open",
    "opened": 1796954164.025678,
-   "snaps": {},
+   "snaps": {
+    "1h": -35.01,
+    "6h": -35.01
+   },
    "source": "profiles",
    "liquidity": 33132.74,
    "volume_24h": 1531066.53,
@@ -7617,7 +7636,8 @@
    "strategy_rules": [],
    "strategy_gen": 1796871091.1578648,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 8.907e-05
   },
   {
    "address": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
@@ -7629,7 +7649,10 @@
    "picked": true,
    "status": "open",
    "opened": 1796954164.0256958,
-   "snaps": {},
+   "snaps": {
+    "1h": -7.46,
+    "6h": -7.46
+   },
    "source": "boosts_latest",
    "liquidity": 48393.44,
    "volume_24h": 778784.65,
@@ -7668,7 +7691,8 @@
    "strategy_rules": [],
    "strategy_gen": 1796871091.1578648,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.0003472
   },
   {
    "address": "UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump",
@@ -7680,7 +7704,10 @@
    "picked": true,
    "status": "open",
    "opened": 1796954164.0257068,
-   "snaps": {},
+   "snaps": {
+    "1h": 8.4,
+    "6h": 8.4
+   },
    "source": "profiles",
    "liquidity": 50598.5,
    "volume_24h": 146640.09,
@@ -7719,7 +7746,8 @@
    "strategy_rules": [],
    "strategy_gen": 1796871091.1578648,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.000674
   },
   {
    "address": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
@@ -7731,7 +7759,10 @@
    "picked": false,
    "status": "open",
    "opened": 1796954164.025715,
-   "snaps": {},
+   "snaps": {
+    "1h": -54.55,
+    "6h": -54.55
+   },
    "source": "profiles",
    "liquidity": 68881.44,
    "volume_24h": 1936969.15,
@@ -7769,7 +7800,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0002634
   },
   {
    "address": "J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU",
@@ -7781,7 +7813,10 @@
    "picked": false,
    "status": "open",
    "opened": 1796954164.0257223,
-   "snaps": {},
+   "snaps": {
+    "1h": -47.03,
+    "6h": -47.03
+   },
    "source": "profile_updates",
    "liquidity": 38141.69,
    "volume_24h": 1073066.36,
@@ -7819,7 +7854,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0001603
   },
   {
    "address": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump",
@@ -7831,7 +7867,10 @@
    "picked": false,
    "status": "open",
    "opened": 1796954164.0257275,
-   "snaps": {},
+   "snaps": {
+    "1h": 4.13,
+    "6h": 4.13
+   },
    "source": "boosts_latest",
    "liquidity": 47850.49,
    "volume_24h": 754369.1,
@@ -7863,6 +7902,207 @@
    "x_age_days": null,
    "reject_reasons": [
     "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0005751
+  },
+  {
+   "address": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+   "symbol": "BITPE",
+   "name": "Bitcoin Pepe",
+   "description": "pepe stopped trading frog coins and bought the hoodie.",
+   "entry_price": 0.000364,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797011887.1975918,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 41528.64,
+   "volume_24h": 2843755.23,
+   "change_1h_pct": -40.13,
+   "change_6h_pct": -77.37,
+   "change_24h_pct": -32.79,
+   "buys_24h": 214183,
+   "sells_24h": 149471,
+   "age_hours": 24.1,
+   "fdv": 363958,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "thebitpe",
+   "n_socials": 2,
+   "desc_len": 54,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "falling fast"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "F2W7NDb6xRnPf1iyvRosmp3V5kfqnKM3aKJGkiP8pump",
+   "symbol": "PUNCH",
+   "name": "Justice for Punch",
+   "description": "16 months on earth, forever in our hearts. Hold onto your plush up there, little legend.",
+   "entry_price": 0.0005368,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797011887.197602,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 91107.95,
+   "volume_24h": 995181.58,
+   "change_1h_pct": 517,
+   "change_6h_pct": 517,
+   "change_24h_pct": 517,
+   "buys_24h": 15497,
+   "sells_24h": 8100,
+   "age_hours": 0.9,
+   "fdv": 536861,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "rippunchx",
+   "n_socials": 2,
+   "desc_len": 88,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "BVV11QtdnKktVaznTovMWcxUygr4xPSVXJyaSCmtpump",
+   "symbol": "FOOL",
+   "name": "greater-fool asset",
+   "description": "greater-fool asset",
+   "entry_price": 0.0003347,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797011887.1976087,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 39392.85,
+   "volume_24h": 774691.16,
+   "change_1h_pct": 652,
+   "change_6h_pct": 1306,
+   "change_24h_pct": 1306,
+   "buys_24h": 12503,
+   "sells_24h": 6870,
+   "age_hours": 1.5,
+   "fdv": 334297,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "documentingbtc",
+   "n_socials": 1,
+   "desc_len": 18,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
+   "symbol": "PUNCH",
+   "name": "Remember Punch",
+   "description": "Remembering Punch",
+   "entry_price": 0.0001405,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797011887.197613,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 25318.18,
+   "volume_24h": 624872.4,
+   "change_1h_pct": -59.24,
+   "change_6h_pct": 26.17,
+   "change_24h_pct": 329,
+   "buys_24h": 5329,
+   "sells_24h": 4158,
+   "age_hours": 8.9,
+   "fdv": 140505,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 1,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "rememberpunch",
+   "n_socials": 2,
+   "desc_len": 17,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "falling fast"
    ],
    "safe_core": false,
    "strategy_matched": null,

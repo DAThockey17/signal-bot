@@ -8177,11 +8177,12 @@
    "entry_price": 0.0006731,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797067403.8020012,
    "snaps": {
     "1h": 95.93,
-    "6h": 95.93
+    "6h": 95.93,
+    "24h": 81.52
    },
    "source": "profiles",
    "liquidity": 67195.71,
@@ -8221,7 +8222,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.001339
+   "last_price": 0.001242,
+   "return_pct": 81.52,
+   "exit_price": 0.001242,
+   "closed": 1797173857.6174328
   },
   {
    "address": "9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump",
@@ -8231,11 +8235,12 @@
    "entry_price": 9.737e-05,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797067403.8020225,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 37159.17,
@@ -8278,7 +8283,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.334e-06
+   "last_price": 1.332e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.332e-06,
+   "closed": 1797173857.6174328
   },
   {
    "address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
@@ -8288,11 +8296,12 @@
    "entry_price": 0.0004425,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797067403.802034,
    "snaps": {
     "1h": -9.35,
-    "6h": -9.35
+    "6h": -9.35,
+    "24h": -67.84
    },
    "source": "boosts_latest",
    "liquidity": 47216.28,
@@ -8332,7 +8341,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0004144
+   "last_price": 0.0001556,
+   "return_pct": -67.84,
+   "exit_price": 0.0001556,
+   "closed": 1797173857.6174328
   },
   {
    "address": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU",
@@ -8344,7 +8356,10 @@
    "picked": true,
    "status": "open",
    "opened": 1797125350.1501918,
-   "snaps": {},
+   "snaps": {
+    "1h": -12.97,
+    "6h": -12.97
+   },
    "source": "profile_updates",
    "liquidity": 42121.32,
    "volume_24h": 1453095.41,
@@ -8382,7 +8397,8 @@
    "strategy_rules": [],
    "strategy_gen": 1797054277.3186865,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.0002511
   },
   {
    "address": "647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump",
@@ -8394,7 +8410,10 @@
    "picked": true,
    "status": "open",
    "opened": 1797125350.1502073,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "profiles",
    "liquidity": 29627.16,
    "volume_24h": 378610.38,
@@ -8433,7 +8452,8 @@
    "strategy_rules": [],
    "strategy_gen": 1797054277.3186865,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 1.143e-06
   },
   {
    "address": "DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump",
@@ -8445,7 +8465,10 @@
    "picked": false,
    "status": "open",
    "opened": 1797125350.1502182,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "profiles",
    "liquidity": 53950.61,
    "volume_24h": 855507.97,
@@ -8483,7 +8506,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 1.211e-06
   },
   {
    "address": "7nutA3kwRriaeaMXqNgGBaKZFRFNPZ1c1P6QV9KAETCH",
@@ -8495,7 +8519,10 @@
    "picked": false,
    "status": "open",
    "opened": 1797125350.1502252,
-   "snaps": {},
+   "snaps": {
+    "1h": -24.76,
+    "6h": -24.76
+   },
    "source": "profiles",
    "liquidity": 25284.73,
    "volume_24h": 186010.21,
@@ -8527,6 +8554,57 @@
    "x_age_days": null,
    "reject_reasons": [
     "falling fast"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0001104
+  },
+  {
+   "address": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump",
+   "symbol": "BRUME",
+   "name": "Brume",
+   "description": "Brume is a software company building high-quality and cutting-edge web technologies for the crypto ecosystem.",
+   "entry_price": 0.0001458,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797173858.006744,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 26059.06,
+   "volume_24h": 1076761.5,
+   "change_1h_pct": 106,
+   "change_6h_pct": 527,
+   "change_24h_pct": 527,
+   "buys_24h": 15700,
+   "sells_24h": 12814,
+   "age_hours": 3.9,
+   "fdv": 145900,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "brume256",
+   "n_socials": 2,
+   "desc_len": 109,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
    ],
    "safe_core": false,
    "strategy_matched": null,

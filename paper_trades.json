@@ -9117,11 +9117,12 @@
    "entry_price": 0.000119,
    "group": "random",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797353958.465886,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "boosts_latest",
    "liquidity": 43846.06,
@@ -9161,7 +9162,10 @@
    "strategy_gen": 1797328700.3271441,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.479e-06
+   "last_price": 1.474e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.474e-06,
+   "closed": 1797447051.8076994
   },
   {
    "address": "5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump",
@@ -9171,11 +9175,12 @@
    "entry_price": 0.0001713,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1797353958.4659152,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 25991.62,
@@ -9215,7 +9220,10 @@
    "strategy_gen": 1797328700.3271441,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.225e-06
+   "last_price": 1.222e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.222e-06,
+   "closed": 1797447051.8076994
   },
   {
    "address": "F5eymT86pT8TEV81WbNviTX9RgyNTJ4jausUgfnipump",
@@ -9225,11 +9233,12 @@
    "entry_price": 0.0002805,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1797353958.4659266,
    "snaps": {
     "1h": 3.1,
-    "6h": 3.1
+    "6h": 3.1,
+    "24h": 0.89
    },
    "source": "profile_updates",
    "liquidity": 73495.81,
@@ -9269,7 +9278,10 @@
    "strategy_gen": 1797328700.3271441,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002976
+   "last_price": 0.0002914,
+   "return_pct": 0.89,
+   "exit_price": 0.0002914,
+   "closed": 1797447051.8076994
   },
   {
    "address": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
@@ -9279,11 +9291,12 @@
    "entry_price": 0.0003372,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797353958.4659364,
    "snaps": {
     "1h": -3.15,
-    "6h": -3.15
+    "6h": -3.15,
+    "24h": -85.89
    },
    "source": "profile_updates",
    "liquidity": 37284.28,
@@ -9324,7 +9337,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0003367
+   "last_price": 5.769e-05,
+   "return_pct": -85.89,
+   "exit_price": 5.769e-05,
+   "closed": 1797447051.8076994
   },
   {
    "address": "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
@@ -9336,7 +9352,10 @@
    "picked": true,
    "status": "open",
    "opened": 1797407894.4204497,
-   "snaps": {},
+   "snaps": {
+    "1h": -42.63,
+    "6h": -42.63
+   },
    "source": "profiles",
    "liquidity": 40620.99,
    "volume_24h": 314068.08,
@@ -9374,7 +9393,8 @@
    "strategy_rules": [],
    "strategy_gen": 1797400300.2319267,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.0002204
   },
   {
    "address": "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump",
@@ -9386,7 +9406,10 @@
    "picked": true,
    "status": "open",
    "opened": 1797407894.4204624,
-   "snaps": {},
+   "snaps": {
+    "1h": -27.36,
+    "6h": -27.36
+   },
    "source": "profile_updates",
    "liquidity": 40388.5,
    "volume_24h": 198945.62,
@@ -9424,7 +9447,8 @@
    "strategy_rules": [],
    "strategy_gen": 1797400300.2319267,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.000213
   },
   {
    "address": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
@@ -9436,7 +9460,10 @@
    "picked": false,
    "status": "open",
    "opened": 1797407894.4204702,
-   "snaps": {},
+   "snaps": {
+    "1h": -34.81,
+    "6h": -34.81
+   },
    "source": "profile_updates",
    "liquidity": 46132.09,
    "volume_24h": 1290882.98,
@@ -9474,7 +9501,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0003035
   },
   {
    "address": "5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump",
@@ -9486,7 +9514,10 @@
    "picked": false,
    "status": "open",
    "opened": 1797407894.4204755,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "profiles",
    "liquidity": 46434.6,
    "volume_24h": 545221.74,
@@ -9524,7 +9555,59 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 1.277e-06
+  },
+  {
+   "address": "DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc",
+   "symbol": "DEGO",
+   "name": "DEGO",
+   "description": "Staying alive is winning. Together, lets become the next DOGE",
+   "entry_price": 0.002416,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1797447057.6670842,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 95334.4,
+   "volume_24h": 138423.46,
+   "change_1h_pct": -1.96,
+   "change_6h_pct": 167,
+   "change_24h_pct": 458,
+   "buys_24h": 841,
+   "sells_24h": 540,
+   "age_hours": 1681.1,
+   "fdv": 2416619,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.969,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 1,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "degotoken",
+   "n_socials": 3,
+   "desc_len": 61,
+   "narrative_category": "internet_meme",
+   "narrative_coherence": 3,
+   "narrative_copycat": 1,
+   "narrative_flags": [
+    "generic_text",
+    "copycat_name"
+   ],
+   "n_flags": 2,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1797400300.2319267,
+   "bt_matched": false,
+   "bt_rules": []
   }
  ],
  "last_report": 1795573348.3316295

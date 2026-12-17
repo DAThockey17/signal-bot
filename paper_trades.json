@@ -9582,11 +9582,12 @@
    "entry_price": 0.002416,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1797447057.6670842,
    "snaps": {
     "1h": -4.99,
-    "6h": -4.99
+    "6h": -4.99,
+    "24h": 22.99
    },
    "source": "boosts_latest",
    "liquidity": 95334.4,
@@ -9627,7 +9628,10 @@
    "strategy_gen": 1797400300.2319267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.002957
+   "last_price": 0.003044,
+   "return_pct": 22.99,
+   "exit_price": 0.003044,
+   "closed": 1797534891.3485055
   },
   {
    "address": "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump",
@@ -9682,7 +9686,7 @@
    "strategy_gen": 1797454716.5658665,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 9.039e-05
+   "last_price": 6.112e-05
   },
   {
    "address": "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump",
@@ -9791,7 +9795,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.293e-06
+   "last_price": 1.321e-06
   },
   {
    "address": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
@@ -9845,7 +9849,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.000222
+   "last_price": 9.963e-05
   },
   {
    "address": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
@@ -9899,7 +9903,59 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002064
+   "last_price": 0.0001004
+  },
+  {
+   "address": "EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump",
+   "symbol": "PUMPERS",
+   "name": "Pumpers World",
+   "description": "Welcome to Pumpers World",
+   "entry_price": 0.0001167,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797534894.6293008,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 30745.46,
+   "volume_24h": 391717.57,
+   "change_1h_pct": 53.76,
+   "change_6h_pct": 394,
+   "change_24h_pct": 394,
+   "buys_24h": 19436,
+   "sells_24h": 9757,
+   "age_hours": 1.0,
+   "fdv": 116728,
+   "rug_score": 34,
+   "danger_flags": [
+    "Low Liquidity"
+   ],
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "pumpersworldx",
+   "n_socials": 2,
+   "desc_len": 24,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "RugCheck: Low Liquidity"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
   }
  ],
  "last_report": 1795573348.3316295

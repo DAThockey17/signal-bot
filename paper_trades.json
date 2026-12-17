@@ -9394,7 +9394,7 @@
    "strategy_gen": 1797400300.2319267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002219
+   "last_price": 1.126e-05
   },
   {
    "address": "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump",
@@ -9448,7 +9448,7 @@
    "strategy_gen": 1797400300.2319267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002067
+   "last_price": 0.0002664
   },
   {
    "address": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
@@ -9502,7 +9502,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001957
+   "last_price": 0.0001522
   },
   {
    "address": "5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump",
@@ -9556,7 +9556,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.189e-06
+   "last_price": 1.245e-06
   },
   {
    "address": "DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc",
@@ -9611,7 +9611,7 @@
    "strategy_gen": 1797400300.2319267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.002368
+   "last_price": 0.002631
   },
   {
    "address": "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump",
@@ -9623,7 +9623,10 @@
    "picked": true,
    "status": "open",
    "opened": 1797468756.6429284,
-   "snaps": {},
+   "snaps": {
+    "1h": 23.8,
+    "6h": 23.8
+   },
    "source": "profile_updates",
    "liquidity": 26149.32,
    "volume_24h": 1239763.47,
@@ -9662,7 +9665,8 @@
    "strategy_rules": [],
    "strategy_gen": 1797454716.5658665,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.0001057
   },
   {
    "address": "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump",
@@ -9674,7 +9678,10 @@
    "picked": true,
    "status": "open",
    "opened": 1797468756.6429465,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "profiles",
    "liquidity": 36371.24,
    "volume_24h": 413042.47,
@@ -9713,7 +9720,8 @@
    "strategy_rules": [],
    "strategy_gen": 1797454716.5658665,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 1.107e-06
   },
   {
    "address": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
@@ -9725,7 +9733,10 @@
    "picked": false,
    "status": "open",
    "opened": 1797468756.6429594,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "boosts_latest",
    "liquidity": 50841.51,
    "volume_24h": 1150269.97,
@@ -9757,6 +9768,107 @@
    "x_age_days": null,
    "reject_reasons": [
     "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 1.058e-06
+  },
+  {
+   "address": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
+   "symbol": "ASSTRA",
+   "name": "GPT Astra 6.3",
+   "description": "",
+   "entry_price": 0.0007762,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797491139.4078364,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 99403.4,
+   "volume_24h": 2118195.2,
+   "change_1h_pct": 6.1,
+   "change_6h_pct": 142,
+   "change_24h_pct": 2487,
+   "buys_24h": 83827,
+   "sells_24h": 51243,
+   "age_hours": 11.3,
+   "fdv": 775845,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "asstrameme",
+   "n_socials": 2,
+   "desc_len": 0,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
+   "symbol": "TOYS",
+   "name": "Souvenir Toy Drive",
+   "description": "Souvenir Toy Drive Partnered with Children's Hospital LA",
+   "entry_price": 0.0001425,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797491139.4078526,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 31911.71,
+   "volume_24h": 308138.17,
+   "change_1h_pct": -53.11,
+   "change_6h_pct": 210,
+   "change_24h_pct": 210,
+   "buys_24h": 3683,
+   "sells_24h": 2851,
+   "age_hours": 1.3,
+   "fdv": 142352,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "souvtoydrive",
+   "n_socials": 2,
+   "desc_len": 56,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "falling fast"
    ],
    "safe_core": false,
    "strategy_matched": null,

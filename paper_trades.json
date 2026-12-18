@@ -9641,11 +9641,12 @@
    "entry_price": 8.336e-05,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1797468756.6429284,
    "snaps": {
     "1h": 23.8,
-    "6h": 23.8
+    "6h": 23.8,
+    "24h": -36.69
    },
    "source": "profile_updates",
    "liquidity": 26149.32,
@@ -9686,7 +9687,10 @@
    "strategy_gen": 1797454716.5658665,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 5.959e-05
+   "last_price": 5.528e-05,
+   "return_pct": -36.69,
+   "exit_price": 5.528e-05,
+   "closed": 1797559525.1022694
   },
   {
    "address": "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump",
@@ -9696,11 +9700,12 @@
    "entry_price": 0.0003451,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1797468756.6429465,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 36371.24,
@@ -9741,7 +9746,10 @@
    "strategy_gen": 1797454716.5658665,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.138e-06
+   "last_price": 1.138e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.138e-06,
+   "closed": 1797559525.1022694
   },
   {
    "address": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
@@ -9751,11 +9759,12 @@
    "entry_price": 0.0006246,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797468756.6429594,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "boosts_latest",
    "liquidity": 50841.51,
@@ -9795,7 +9804,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.494e-06
+   "last_price": 1.494e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.494e-06,
+   "closed": 1797559525.1022694
   },
   {
    "address": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
@@ -9849,7 +9861,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 2.291e-06
+   "last_price": 2.143e-06
   },
   {
    "address": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
@@ -9903,7 +9915,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001103
+   "last_price": 0.0001405
   },
   {
    "address": "EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump",
@@ -9916,7 +9928,8 @@
    "status": "open",
    "opened": 1797534894.6293008,
    "snaps": {
-    "1h": -100.0
+    "1h": -100.0,
+    "6h": -100.0
    },
    "source": "profiles",
    "liquidity": 30745.46,
@@ -9970,7 +9983,9 @@
    "picked": true,
    "status": "open",
    "opened": 1797548457.1683395,
-   "snaps": {},
+   "snaps": {
+    "1h": -6.57
+   },
    "source": "profile_updates",
    "liquidity": 49406.21,
    "volume_24h": 165343.4,
@@ -10010,7 +10025,8 @@
    "strategy_rules": [],
    "strategy_gen": 1797529934.9504254,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.0001647
   },
   {
    "address": "92j5cWKjdVKDC7skBw1HjvYtrTU8nMM1zKjC4dqmpump",
@@ -10022,7 +10038,9 @@
    "picked": true,
    "status": "open",
    "opened": 1797548457.1683593,
-   "snaps": {},
+   "snaps": {
+    "1h": -17.67
+   },
    "source": "profile_updates",
    "liquidity": 25363.09,
    "volume_24h": 59068.33,
@@ -10062,7 +10080,8 @@
    "strategy_rules": [],
    "strategy_gen": 1797529934.9504254,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.0001378
   },
   {
    "address": "AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch",
@@ -10074,7 +10093,9 @@
    "picked": false,
    "status": "open",
    "opened": 1797548457.1683702,
-   "snaps": {},
+   "snaps": {
+    "1h": -13.52
+   },
    "source": "profiles",
    "liquidity": 38828.35,
    "volume_24h": 501507.1,
@@ -10112,7 +10133,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.000227
   },
   {
    "address": "5mJhHDuJepx5trMZ52BD3JVsGuNCY37sH4bL7pUipump",
@@ -10124,7 +10146,9 @@
    "picked": false,
    "status": "open",
    "opened": 1797548457.1683774,
-   "snaps": {},
+   "snaps": {
+    "1h": 214.21
+   },
    "source": "profile_updates",
    "liquidity": 25848.72,
    "volume_24h": 275532.74,
@@ -10164,7 +10188,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0005364
   },
   {
    "address": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
@@ -10176,7 +10201,9 @@
    "picked": false,
    "status": "open",
    "opened": 1797548457.168383,
-   "snaps": {},
+   "snaps": {
+    "1h": -15.18
+   },
    "source": "boosts_latest",
    "liquidity": 57445.42,
    "volume_24h": 143786.8,
@@ -10217,7 +10244,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0006492
   },
   {
    "address": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump",
@@ -10229,7 +10257,9 @@
    "picked": false,
    "status": "open",
    "opened": 1797548457.1683874,
-   "snaps": {},
+   "snaps": {
+    "1h": -8.67
+   },
    "source": "boosts_latest",
    "liquidity": 29121.1,
    "volume_24h": 80912.86,
@@ -10270,7 +10300,58 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0002095
+  },
+  {
+   "address": "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump",
+   "symbol": "DOOM",
+   "name": "Doctor Doom",
+   "description": "Doctor Doom Takeover",
+   "entry_price": 0.0001167,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1797559530.4839692,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 26145.18,
+   "volume_24h": 64554.34,
+   "change_1h_pct": 12.23,
+   "change_6h_pct": 4.11,
+   "change_24h_pct": -9.6,
+   "buys_24h": 953,
+   "sells_24h": 699,
+   "age_hours": 3609.0,
+   "fdv": 116668,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.973,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "community",
+   "twitter_handle": null,
+   "n_socials": 1,
+   "desc_len": 20,
+   "narrative_category": "gaming",
+   "narrative_coherence": 3,
+   "narrative_copycat": 1,
+   "narrative_flags": [
+    "copycat_name"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1797529934.9504254,
+   "bt_matched": false,
+   "bt_rules": []
   }
  ],
  "last_report": 1795573348.3316295

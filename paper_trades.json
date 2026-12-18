@@ -10035,7 +10035,7 @@
    "strategy_gen": 1797529934.9504254,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001671
+   "last_price": 9.213e-05
   },
   {
    "address": "92j5cWKjdVKDC7skBw1HjvYtrTU8nMM1zKjC4dqmpump",
@@ -10091,7 +10091,7 @@
    "strategy_gen": 1797529934.9504254,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001317
+   "last_price": 0.0001822
   },
   {
    "address": "AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch",
@@ -10145,7 +10145,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002211
+   "last_price": 0.0003011
   },
   {
    "address": "5mJhHDuJepx5trMZ52BD3JVsGuNCY37sH4bL7pUipump",
@@ -10201,7 +10201,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.125e-06
+   "last_price": 1.078e-06
   },
   {
    "address": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
@@ -10258,7 +10258,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0005861
+   "last_price": 0.0006388
   },
   {
    "address": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump",
@@ -10315,7 +10315,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001625
+   "last_price": 9.43e-05
   },
   {
    "address": "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump",
@@ -10328,7 +10328,8 @@
    "status": "open",
    "opened": 1797559530.4839692,
    "snaps": {
-    "1h": -17.22
+    "1h": -17.22,
+    "6h": -34.04
    },
    "source": "boosts_latest",
    "liquidity": 26145.18,
@@ -10368,7 +10369,7 @@
    "strategy_gen": 1797529934.9504254,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001001
+   "last_price": 8.048e-05
   },
   {
    "address": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
@@ -10380,7 +10381,10 @@
    "picked": false,
    "status": "open",
    "opened": 1797581102.4206681,
-   "snaps": {},
+   "snaps": {
+    "1h": -83.38,
+    "6h": -83.38
+   },
    "source": "profile_updates",
    "liquidity": 27268.55,
    "volume_24h": 1027282.05,
@@ -10418,7 +10422,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 3.469e-05
   },
   {
    "address": "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump",
@@ -10430,7 +10435,10 @@
    "picked": false,
    "status": "open",
    "opened": 1797581102.4206777,
-   "snaps": {},
+   "snaps": {
+    "1h": 19.3,
+    "6h": 19.3
+   },
    "source": "profiles",
    "liquidity": 42526.77,
    "volume_24h": 564207.52,
@@ -10462,6 +10470,107 @@
    "x_age_days": null,
    "reject_reasons": [
     "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0002676
+  },
+  {
+   "address": "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump",
+   "symbol": "EARTH",
+   "name": "Earth (modded)",
+   "description": "",
+   "entry_price": 0.000302,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797605786.150312,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 36034.4,
+   "volume_24h": 962808.22,
+   "change_1h_pct": -13.66,
+   "change_6h_pct": 1773,
+   "change_24h_pct": 1135,
+   "buys_24h": 12159,
+   "sells_24h": 9345,
+   "age_hours": 17.0,
+   "fdv": 302046,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "scoobyjohnvv",
+   "n_socials": 2,
+   "desc_len": 0,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump",
+   "symbol": "SLUSH",
+   "name": "Demon Gates",
+   "description": "",
+   "entry_price": 0.0007494,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797605786.1503217,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 59171.84,
+   "volume_24h": 242032.92,
+   "change_1h_pct": -28.08,
+   "change_6h_pct": -3.61,
+   "change_24h_pct": -6.86,
+   "buys_24h": 1562,
+   "sells_24h": 1452,
+   "age_hours": 288.7,
+   "fdv": 749439,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "elonmusk",
+   "n_socials": 1,
+   "desc_len": 0,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "falling fast"
    ],
    "safe_core": false,
    "strategy_matched": null,

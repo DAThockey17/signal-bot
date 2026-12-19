@@ -10411,11 +10411,12 @@
    "entry_price": 0.0001768,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797581102.4206681,
    "snaps": {
     "1h": -83.38,
-    "6h": -83.38
+    "6h": -83.38,
+    "24h": -100.0
    },
    "source": "profile_updates",
    "liquidity": 27268.55,
@@ -10455,7 +10456,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 3.787e-05
+   "last_price": 1.715e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.715e-06,
+   "closed": 1797669017.3297007
   },
   {
    "address": "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump",
@@ -10465,11 +10469,12 @@
    "entry_price": 0.0002188,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797581102.4206777,
    "snaps": {
     "1h": 19.3,
-    "6h": 19.3
+    "6h": 19.3,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 42526.77,
@@ -10509,7 +10514,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.423e-06
+   "last_price": 1.374e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.374e-06,
+   "closed": 1797669017.3297007
   },
   {
    "address": "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump",
@@ -10563,7 +10571,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001424
+   "last_price": 9.331e-05
   },
   {
    "address": "HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump",
@@ -10617,7 +10625,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0009619
+   "last_price": 0.00143
   },
   {
    "address": "Huz7Gpt3PEc3EZk1agjJ4hyFCSZssay62MLXkzJuNfKm",
@@ -10672,7 +10680,7 @@
    "strategy_gen": 1797615469.5470304,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 8.377e-05
+   "last_price": 5.227e-05
   },
   {
    "address": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump",
@@ -10685,7 +10693,8 @@
    "status": "open",
    "opened": 1797636796.0393739,
    "snaps": {
-    "1h": -27.94
+    "1h": -27.94,
+    "6h": -60.93
    },
    "source": "boosts_latest",
    "liquidity": 58000.61,
@@ -10728,7 +10737,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001559
+   "last_price": 8.737e-05
   },
   {
    "address": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
@@ -10741,7 +10750,8 @@
    "status": "open",
    "opened": 1797636796.039393,
    "snaps": {
-    "1h": 21.07
+    "1h": 21.07,
+    "6h": 18.28
    },
    "source": "profile_updates",
    "liquidity": 625789.66,
@@ -10782,7 +10792,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.003737
+   "last_price": 0.003653
   },
   {
    "address": "8eNnUZEQdgUCStLkaPhckdGsMwRPkpQjEf7sW43suFyV",
@@ -10795,7 +10805,8 @@
    "status": "open",
    "opened": 1797636796.039426,
    "snaps": {
-    "1h": 19.28
+    "1h": 19.28,
+    "6h": 26.45
    },
    "source": "profiles",
    "liquidity": 29295.3,
@@ -10836,7 +10847,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002612
+   "last_price": 0.0002765
   },
   {
    "address": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
@@ -10848,7 +10859,9 @@
    "picked": true,
    "status": "open",
    "opened": 1797647644.7375505,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0
+   },
    "source": "profiles",
    "liquidity": 61251.74,
    "volume_24h": 595701.36,
@@ -10884,7 +10897,8 @@
    "strategy_rules": [],
    "strategy_gen": 1797615469.5470304,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 1.173e-06
   },
   {
    "address": "uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump",
@@ -10896,7 +10910,9 @@
    "picked": false,
    "status": "open",
    "opened": 1797647644.737566,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0
+   },
    "source": "profiles",
    "liquidity": 30332.9,
    "volume_24h": 445470.96,
@@ -10931,6 +10947,105 @@
    "reject_reasons": [
     "RugCheck: Creator history of rugged tokens",
     "RugCheck score high"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 1.27e-06
+  },
+  {
+   "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+   "symbol": "three",
+   "name": "three.ws",
+   "description": "Three is a marketplace and runtime for 3D AI agents \u2014 autonomous characters that users can discover, deploy, and pay to interact with. Each agent lives in a fully rendered 3D environment powered by Three js and can be monetized by its creator through time passes, trials, and per-session payments usi",
+   "entry_price": 0.0006546,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1797669022.8933141,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 137924.75,
+   "volume_24h": 289357.75,
+   "change_1h_pct": -2.26,
+   "change_6h_pct": 80.42,
+   "change_24h_pct": 90.36,
+   "buys_24h": 16429,
+   "sells_24h": 7262,
+   "age_hours": 5617.4,
+   "fdv": 654447,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.98,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "trythreews",
+   "n_socials": 2,
+   "desc_len": 300,
+   "narrative_category": "utility_claim",
+   "narrative_coherence": 4,
+   "narrative_copycat": 0,
+   "narrative_flags": [],
+   "n_flags": 0,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1797615469.5470304,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
+   "symbol": "BAWK",
+   "name": "BAWK",
+   "description": "BAWK is the first open-source language model inscribed on Litecoin. Its 596 million parameters are distributed across 1,000 collectible chickens. Each holds a fragment of the model\u2019s weights, which BAWK reassembles and runs entirely in your browser.",
+   "entry_price": 0.0002344,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797669022.8933315,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 33317.02,
+   "volume_24h": 1060713.71,
+   "change_1h_pct": -0.04,
+   "change_6h_pct": 17.35,
+   "change_24h_pct": 892,
+   "buys_24h": 15190,
+   "sells_24h": 11843,
+   "age_hours": 12.2,
+   "fdv": 234124,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "ordinalos",
+   "n_socials": 1,
+   "desc_len": 249,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
    ],
    "safe_core": false,
    "strategy_matched": null,

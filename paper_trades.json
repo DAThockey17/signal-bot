@@ -10571,7 +10571,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 9.331e-05
+   "last_price": 0.000124
   },
   {
    "address": "HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump",
@@ -10625,7 +10625,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.00143
+   "last_price": 0.0006589
   },
   {
    "address": "Huz7Gpt3PEc3EZk1agjJ4hyFCSZssay62MLXkzJuNfKm",
@@ -10680,7 +10680,7 @@
    "strategy_gen": 1797615469.5470304,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 5.227e-05
+   "last_price": 6.532e-05
   },
   {
    "address": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump",
@@ -10737,7 +10737,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 8.737e-05
+   "last_price": 2.075e-06
   },
   {
    "address": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
@@ -10792,7 +10792,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.003653
+   "last_price": 0.003576
   },
   {
    "address": "8eNnUZEQdgUCStLkaPhckdGsMwRPkpQjEf7sW43suFyV",
@@ -10847,7 +10847,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002765
+   "last_price": 0.0003621
   },
   {
    "address": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
@@ -10860,7 +10860,8 @@
    "status": "open",
    "opened": 1797647644.7375505,
    "snaps": {
-    "1h": -100.0
+    "1h": -100.0,
+    "6h": -100.0
    },
    "source": "profiles",
    "liquidity": 61251.74,
@@ -10911,7 +10912,8 @@
    "status": "open",
    "opened": 1797647644.737566,
    "snaps": {
-    "1h": -100.0
+    "1h": -100.0,
+    "6h": -100.0
    },
    "source": "profiles",
    "liquidity": 30332.9,
@@ -10966,7 +10968,10 @@
    "picked": true,
    "status": "open",
    "opened": 1797669022.8933141,
-   "snaps": {},
+   "snaps": {
+    "1h": 69.93,
+    "6h": 69.93
+   },
    "source": "boosts_latest",
    "liquidity": 137924.75,
    "volume_24h": 289357.75,
@@ -11002,7 +11007,8 @@
    "strategy_rules": [],
    "strategy_gen": 1797615469.5470304,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.001132
   },
   {
    "address": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
@@ -11014,7 +11020,10 @@
    "picked": false,
    "status": "open",
    "opened": 1797669022.8933315,
-   "snaps": {},
+   "snaps": {
+    "1h": -26.76,
+    "6h": -26.76
+   },
    "source": "boosts_latest",
    "liquidity": 33317.02,
    "volume_24h": 1060713.71,
@@ -11046,6 +11055,162 @@
    "x_age_days": null,
    "reject_reasons": [
     "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0001787
+  },
+  {
+   "address": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
+   "symbol": "Santa",
+   "name": "Santa Claus",
+   "description": "",
+   "entry_price": 0.0001377,
+   "group": "random",
+   "picked": false,
+   "status": "open",
+   "opened": 1797690798.709785,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 26315.87,
+   "volume_24h": 1361692.77,
+   "change_1h_pct": 0.69,
+   "change_6h_pct": 247,
+   "change_24h_pct": 456,
+   "buys_24h": 26915,
+   "sells_24h": 21339,
+   "age_hours": 11.3,
+   "fdv": 137579,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.978,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "notsantaonpump",
+   "n_socials": 1,
+   "desc_len": 0,
+   "narrative_category": "internet_meme",
+   "narrative_coherence": 1,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "no_description",
+    "no_real_project",
+    "hype_only"
+   ],
+   "n_flags": 3,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1797615469.5470304,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
+   "symbol": "INUTILITY",
+   "name": "Inutility",
+   "description": "",
+   "entry_price": 0.0002433,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797690798.7098014,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 33971.17,
+   "volume_24h": 586571.88,
+   "change_1h_pct": 14.1,
+   "change_6h_pct": 869,
+   "change_24h_pct": 869,
+   "buys_24h": 8610,
+   "sells_24h": 6987,
+   "age_hours": 2.7,
+   "fdv": 243320,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "paoloardoino",
+   "n_socials": 1,
+   "desc_len": 0,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "AVgi5hmrcp5Qb1VS5tWgqc3i7v51DySWPqRSa1cQETCH",
+   "symbol": "BCAT",
+   "name": "Mine Cat",
+   "description": "The cat mines bitcoin. Each trade pays 5%: 3.00% BTC rewards to Rune\u2019s holders. The rest is Etchy\u2019s (1.00%; half of it buys back and burns $ETCHY) and Meteora\u2019s (1.00%) fee. No socials.",
+   "entry_price": 0.0001759,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797690798.7098093,
+   "snaps": {},
+   "source": "profile_updates",
+   "liquidity": 28325.41,
+   "volume_24h": 70505.97,
+   "change_1h_pct": 18.64,
+   "change_6h_pct": 43.41,
+   "change_24h_pct": 29.56,
+   "buys_24h": 644,
+   "sells_24h": 419,
+   "age_hours": 137.5,
+   "fdv": 175921,
+   "rug_score": 49,
+   "danger_flags": [
+    "Large Amount of LP Unlocked"
+   ],
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "dexgemsreal",
+   "n_socials": 2,
+   "desc_len": 185,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "RugCheck: Large Amount of LP Unlocked",
+    "RugCheck score high"
    ],
    "safe_core": false,
    "strategy_matched": null,

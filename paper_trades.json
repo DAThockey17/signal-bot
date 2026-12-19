@@ -10353,11 +10353,12 @@
    "entry_price": 0.0001167,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1797559530.4839692,
    "snaps": {
     "1h": -17.22,
-    "6h": -34.04
+    "6h": -34.04,
+    "24h": -68.18
    },
    "source": "boosts_latest",
    "liquidity": 26145.18,
@@ -10397,7 +10398,10 @@
    "strategy_gen": 1797529934.9504254,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 4.584e-05
+   "last_price": 4.063e-05,
+   "return_pct": -68.18,
+   "exit_price": 4.063e-05,
+   "closed": 1797647635.7697875
   },
   {
    "address": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
@@ -10451,7 +10455,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 3.485e-05
+   "last_price": 3.787e-05
   },
   {
    "address": "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump",
@@ -10505,7 +10509,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.293e-06
+   "last_price": 1.423e-06
   },
   {
    "address": "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump",
@@ -10559,7 +10563,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002043
+   "last_price": 0.0001424
   },
   {
    "address": "HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump",
@@ -10613,7 +10617,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.000644
+   "last_price": 0.0009619
   },
   {
    "address": "Huz7Gpt3PEc3EZk1agjJ4hyFCSZssay62MLXkzJuNfKm",
@@ -10626,7 +10630,8 @@
    "status": "open",
    "opened": 1797622785.5319157,
    "snaps": {
-    "1h": -66.79
+    "1h": -66.79,
+    "6h": -63.86
    },
    "source": "profiles",
    "liquidity": 43434.46,
@@ -10667,7 +10672,7 @@
    "strategy_gen": 1797615469.5470304,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 7.748e-05
+   "last_price": 8.377e-05
   },
   {
    "address": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump",
@@ -10679,7 +10684,9 @@
    "picked": false,
    "status": "open",
    "opened": 1797636796.0393739,
-   "snaps": {},
+   "snaps": {
+    "1h": -27.94
+   },
    "source": "boosts_latest",
    "liquidity": 58000.61,
    "volume_24h": 1838827.73,
@@ -10720,7 +10727,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0001559
   },
   {
    "address": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
@@ -10732,7 +10740,9 @@
    "picked": false,
    "status": "open",
    "opened": 1797636796.039393,
-   "snaps": {},
+   "snaps": {
+    "1h": 21.07
+   },
    "source": "profile_updates",
    "liquidity": 625789.66,
    "volume_24h": 897254.35,
@@ -10771,7 +10781,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.003737
   },
   {
    "address": "8eNnUZEQdgUCStLkaPhckdGsMwRPkpQjEf7sW43suFyV",
@@ -10783,7 +10794,9 @@
    "picked": false,
    "status": "open",
    "opened": 1797636796.039426,
-   "snaps": {},
+   "snaps": {
+    "1h": 19.28
+   },
    "source": "profiles",
    "liquidity": 29295.3,
    "volume_24h": 101601.7,
@@ -10816,6 +10829,108 @@
    "reject_reasons": [
     "overextended pump",
     "no social links"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0002612
+  },
+  {
+   "address": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
+   "symbol": "Claude",
+   "name": "Claude the Golden Retriever",
+   "description": "They say Claude has the soul of a Golden Retriever. We just gave that good-boy energy a home on Solana.",
+   "entry_price": 0.0002822,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1797647644.7375505,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 61251.74,
+   "volume_24h": 595701.36,
+   "change_1h_pct": 18.46,
+   "change_6h_pct": 453,
+   "change_24h_pct": 453,
+   "buys_24h": 13694,
+   "sells_24h": 8477,
+   "age_hours": 2.6,
+   "fdv": 282134,
+   "rug_score": 14,
+   "danger_flags": [],
+   "roundtrip": 0.978,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "claudegoldendog",
+   "n_socials": 2,
+   "desc_len": 103,
+   "narrative_category": "animal",
+   "narrative_coherence": 4,
+   "narrative_copycat": 0,
+   "narrative_flags": [],
+   "n_flags": 0,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1797615469.5470304,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump",
+   "symbol": "tip",
+   "name": "tipcoin",
+   "description": "I am the original dev of Tipcoin on Jito that went to 4 MIL",
+   "entry_price": 0.0002223,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797647644.737566,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 30332.9,
+   "volume_24h": 445470.96,
+   "change_1h_pct": 170,
+   "change_6h_pct": 170,
+   "change_24h_pct": 170,
+   "buys_24h": 14122,
+   "sells_24h": 1384,
+   "age_hours": 0.7,
+   "fdv": 222344,
+   "rug_score": 72,
+   "danger_flags": [
+    "Creator history of rugged tokens"
+   ],
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "tipthetip",
+   "n_socials": 2,
+   "desc_len": 59,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "RugCheck: Creator history of rugged tokens",
+    "RugCheck score high"
    ],
    "safe_core": false,
    "strategy_matched": null,

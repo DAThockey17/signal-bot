@@ -10643,11 +10643,12 @@
    "entry_price": 0.000214,
    "group": "random",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797622785.5319157,
    "snaps": {
     "1h": -66.79,
-    "6h": -63.86
+    "6h": -63.86,
+    "24h": -77.0
    },
    "source": "profiles",
    "liquidity": 43434.46,
@@ -10688,7 +10689,10 @@
    "strategy_gen": 1797615469.5470304,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 6.325e-05
+   "last_price": 5.565e-05,
+   "return_pct": -77.0,
+   "exit_price": 5.565e-05,
+   "closed": 1797717580.8760402
   },
   {
    "address": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump",
@@ -10745,7 +10749,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 2.175e-06
+   "last_price": 1.809e-06
   },
   {
    "address": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
@@ -10800,7 +10804,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.003582
+   "last_price": 0.00428
   },
   {
    "address": "8eNnUZEQdgUCStLkaPhckdGsMwRPkpQjEf7sW43suFyV",
@@ -10855,7 +10859,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0003302
+   "last_price": 0.0004384
   },
   {
    "address": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
@@ -11016,7 +11020,7 @@
    "strategy_gen": 1797615469.5470304,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0009008
+   "last_price": 0.001002
   },
   {
    "address": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
@@ -11070,7 +11074,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002275
+   "last_price": 0.0003109
   },
   {
    "address": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
@@ -11083,7 +11087,8 @@
    "status": "open",
    "opened": 1797690798.709785,
    "snaps": {
-    "1h": 24.6
+    "1h": 24.6,
+    "6h": -23.55
    },
    "source": "boosts_latest",
    "liquidity": 26315.87,
@@ -11125,7 +11130,7 @@
    "strategy_gen": 1797615469.5470304,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001757
+   "last_price": 0.0001094
   },
   {
    "address": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
@@ -11138,7 +11143,8 @@
    "status": "open",
    "opened": 1797690798.7098014,
    "snaps": {
-    "1h": 39.13
+    "1h": 39.13,
+    "6h": -3.49
    },
    "source": "profiles",
    "liquidity": 33971.17,
@@ -11178,7 +11184,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0003458
+   "last_price": 0.0002421
   },
   {
    "address": "AVgi5hmrcp5Qb1VS5tWgqc3i7v51DySWPqRSa1cQETCH",
@@ -11191,7 +11197,8 @@
    "status": "open",
    "opened": 1797690798.7098093,
    "snaps": {
-    "1h": 27.81
+    "1h": 27.81,
+    "6h": 3.59
    },
    "source": "profile_updates",
    "liquidity": 28325.41,
@@ -11234,7 +11241,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002301
+   "last_price": 0.0001875
   },
   {
    "address": "J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump",
@@ -11298,7 +11305,9 @@
    "picked": true,
    "status": "open",
    "opened": 1797705880.759155,
-   "snaps": {},
+   "snaps": {
+    "1h": -5.68
+   },
    "source": "profile_updates",
    "liquidity": 51190.04,
    "volume_24h": 167193.99,
@@ -11336,7 +11345,263 @@
    "strategy_rules": [],
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
+   "bt_rules": [],
+   "last_price": 0.0005481
+  },
+  {
+   "address": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
+   "symbol": "e/opt",
+   "name": "effective optimism",
+   "description": "e/opt \u2014 Effective Optimism\n\nOptimism isn't just believing things will get better. It's acting like they can, and making it happen.\n\nEffective Optimism is the mindset that turns possibility into reality. In a world obsessed with doom, negativity and what's going wrong, we're betting on what's possibl",
+   "entry_price": 0.0001345,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1797717598.4534569,
+   "snaps": {},
+   "source": "boosts_top",
+   "liquidity": 27045.54,
+   "volume_24h": 1071712.79,
+   "change_1h_pct": 10.5,
+   "change_6h_pct": 8.97,
+   "change_24h_pct": 24.49,
+   "buys_24h": 12838,
+   "sells_24h": 10050,
+   "age_hours": 47.1,
+   "fdv": 134362,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.973,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 1,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "davidsholz",
+   "n_socials": 3,
+   "desc_len": 300,
+   "narrative_category": "utility_claim",
+   "narrative_coherence": 4,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "hype_only"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1797699280.4287267,
+   "bt_matched": false,
    "bt_rules": []
+  },
+  {
+   "address": "GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump",
+   "symbol": "GNOME",
+   "name": "Gnome Floyd",
+   "description": "Gnome Floyd!",
+   "entry_price": 0.0002018,
+   "group": "random",
+   "picked": false,
+   "status": "open",
+   "opened": 1797717598.4534771,
+   "snaps": {},
+   "source": "profile_updates",
+   "liquidity": 30155.13,
+   "volume_24h": 152215.11,
+   "change_1h_pct": -5.84,
+   "change_6h_pct": -3.15,
+   "change_24h_pct": -24,
+   "buys_24h": 2659,
+   "sells_24h": 1772,
+   "age_hours": 287.2,
+   "fdv": 201502,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.975,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 1,
+   "has_discord": 0,
+   "twitter_kind": "community",
+   "twitter_handle": null,
+   "n_socials": 3,
+   "desc_len": 12,
+   "narrative_category": "internet_meme",
+   "narrative_coherence": 1,
+   "narrative_copycat": 1,
+   "narrative_flags": [
+    "no_description",
+    "generic_text",
+    "copycat_name"
+   ],
+   "n_flags": 3,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1797699280.4287267,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
+   "symbol": "bun",
+   "name": "bun",
+   "description": "",
+   "entry_price": 0.0002745,
+   "group": "random",
+   "picked": false,
+   "status": "open",
+   "opened": 1797717598.45349,
+   "snaps": {},
+   "source": "profile_updates",
+   "liquidity": 37477.08,
+   "volume_24h": 98978.98,
+   "change_1h_pct": -17.6,
+   "change_6h_pct": 1.94,
+   "change_24h_pct": -11.99,
+   "buys_24h": 835,
+   "sells_24h": 933,
+   "age_hours": 234.4,
+   "fdv": 274008,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.976,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "bunthebunnymeme",
+   "n_socials": 2,
+   "desc_len": 0,
+   "narrative_category": "other",
+   "narrative_coherence": 1,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "no_description",
+    "generic_text"
+   ],
+   "n_flags": 2,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1797699280.4287267,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
+   "symbol": "SixM",
+   "name": "SixM",
+   "description": "",
+   "entry_price": 0.0001992,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797717598.4535003,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 31105.63,
+   "volume_24h": 958680.69,
+   "change_1h_pct": -19.44,
+   "change_6h_pct": 665,
+   "change_24h_pct": 665,
+   "buys_24h": 12628,
+   "sells_24h": 10858,
+   "age_hours": 3.3,
+   "fdv": 198843,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "playsixm",
+   "n_socials": 2,
+   "desc_len": 0,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump",
+   "symbol": "Donut",
+   "name": "Roaring Kitty",
+   "description": "With 1.1M Instagram followers and a Guinness World Record for his legendary 82.7 dBA meow, Donut is bringing the loudest cat in the world",
+   "entry_price": 0.0001492,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797717598.4535084,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 26362.43,
+   "volume_24h": 273144.49,
+   "change_1h_pct": 14.8,
+   "change_6h_pct": 9.5,
+   "change_24h_pct": 118,
+   "buys_24h": 4072,
+   "sells_24h": 3390,
+   "age_hours": 36.3,
+   "fdv": 149296,
+   "rug_score": 34,
+   "danger_flags": [
+    "Low Liquidity"
+   ],
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "community",
+   "twitter_handle": null,
+   "n_socials": 2,
+   "desc_len": 137,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "RugCheck: Low Liquidity"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
   }
  ],
  "last_report": 1795573348.3316295

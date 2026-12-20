@@ -11349,11 +11349,12 @@
    "entry_price": 0.0005632,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1797705880.759155,
    "snaps": {
     "1h": -5.68,
-    "6h": -13.33
+    "6h": -13.33,
+    "24h": -46.18
    },
    "source": "profile_updates",
    "liquidity": 51190.04,
@@ -11393,7 +11394,10 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0004041
+   "last_price": 0.00032,
+   "return_pct": -46.18,
+   "exit_price": 0.00032,
+   "closed": 1797799284.0349684
   },
   {
    "address": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
@@ -11447,7 +11451,7 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001973
+   "last_price": 0.0001536
   },
   {
    "address": "GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump",
@@ -11503,7 +11507,7 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002563
+   "last_price": 0.0003289
   },
   {
    "address": "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
@@ -11558,7 +11562,7 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002506
+   "last_price": 0.0001976
   },
   {
    "address": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
@@ -11612,7 +11616,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002479
+   "last_price": 0.000228
   },
   {
    "address": "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump",
@@ -11668,7 +11672,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 3.699e-05
+   "last_price": 2.715e-05
   },
   {
    "address": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
@@ -11827,7 +11831,7 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.255e-06
+   "last_price": 1.351e-06
   },
   {
    "address": "vQppG5zfyhmYdeLLPvueNMKw5SiVGAp4NJE1sccMEME",
@@ -11882,7 +11886,7 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0005767
+   "last_price": 0.0005578
   },
   {
    "address": "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump",
@@ -11937,7 +11941,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001309
+   "last_price": 0.0001448
   },
   {
    "address": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
@@ -12048,7 +12052,7 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.428e-06
+   "last_price": 1.435e-06
   },
   {
    "address": "218CeqjzrL5ZnAn8xk3PXn97U4TxjX9VRTNTttLUBAGS",
@@ -12061,7 +12065,8 @@
    "status": "open",
    "opened": 1797767977.2843451,
    "snaps": {
-    "1h": -7.41
+    "1h": -7.41,
+    "6h": 35.31
    },
    "source": "profile_updates",
    "liquidity": 37151.62,
@@ -12101,7 +12106,7 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001345
+   "last_price": 0.0001946
   },
   {
    "address": "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr",
@@ -12113,7 +12118,9 @@
    "picked": true,
    "status": "open",
    "opened": 1797786652.618334,
-   "snaps": {},
+   "snaps": {
+    "1h": 10.34
+   },
    "source": "profiles",
    "liquidity": 25004.42,
    "volume_24h": 219726.38,
@@ -12153,7 +12160,106 @@
    "strategy_rules": [],
    "strategy_gen": 1797786538.0544991,
    "bt_matched": false,
+   "bt_rules": [],
+   "last_price": 0.0001597
+  },
+  {
+   "address": "Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH",
+   "symbol": "RUNES",
+   "name": "RUNEWORLD",
+   "description": "A multiplayer pixel RPG where you mine, build, trade and raid rival islands.",
+   "entry_price": 0.0002092,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1797799289.300194,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 39477.58,
+   "volume_24h": 366941.55,
+   "change_1h_pct": 6.92,
+   "change_6h_pct": 338,
+   "change_24h_pct": 338,
+   "buys_24h": 4523,
+   "sells_24h": 3483,
+   "age_hours": 3.3,
+   "fdv": 208839,
+   "rug_score": 29,
+   "danger_flags": [],
+   "roundtrip": 0.972,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 1,
+   "twitter_kind": "profile",
+   "twitter_handle": "runeworldfun",
+   "n_socials": 3,
+   "desc_len": 76,
+   "narrative_category": "gaming",
+   "narrative_coherence": 4,
+   "narrative_copycat": 0,
+   "narrative_flags": [],
+   "n_flags": 0,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1797786538.0544991,
+   "bt_matched": false,
    "bt_rules": []
+  },
+  {
+   "address": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+   "symbol": "FROGBOY",
+   "name": "Frogboy Memes",
+   "description": "Artist Frogboy Memes",
+   "entry_price": 0.0005408,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797799289.3002136,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 51395.72,
+   "volume_24h": 1155147.27,
+   "change_1h_pct": 661,
+   "change_6h_pct": 1985,
+   "change_24h_pct": 1985,
+   "buys_24h": 16521,
+   "sells_24h": 12746,
+   "age_hours": 2.2,
+   "fdv": 540881,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "frogboymemes",
+   "n_socials": 1,
+   "desc_len": 20,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
   }
  ],
  "last_report": 1795573348.3316295

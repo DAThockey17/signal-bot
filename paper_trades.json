@@ -11115,11 +11115,12 @@
    "entry_price": 0.0001377,
    "group": "random",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797690798.709785,
    "snaps": {
     "1h": 24.6,
-    "6h": -23.55
+    "6h": -23.55,
+    "24h": -75.22
    },
    "source": "boosts_latest",
    "liquidity": 26315.87,
@@ -11161,7 +11162,10 @@
    "strategy_gen": 1797615469.5470304,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 9.092e-05
+   "last_price": 3.825e-05,
+   "return_pct": -75.22,
+   "exit_price": 3.825e-05,
+   "closed": 1797786646.9321551
   },
   {
    "address": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
@@ -11171,11 +11175,12 @@
    "entry_price": 0.0002433,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797690798.7098014,
    "snaps": {
     "1h": 39.13,
-    "6h": -3.49
+    "6h": -3.49,
+    "24h": 68.23
    },
    "source": "profiles",
    "liquidity": 33971.17,
@@ -11215,7 +11220,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0004824
+   "last_price": 0.0004166,
+   "return_pct": 68.23,
+   "exit_price": 0.0004166,
+   "closed": 1797786646.9321551
   },
   {
    "address": "AVgi5hmrcp5Qb1VS5tWgqc3i7v51DySWPqRSa1cQETCH",
@@ -11225,11 +11233,12 @@
    "entry_price": 0.0001759,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797690798.7098093,
    "snaps": {
     "1h": 27.81,
-    "6h": 3.59
+    "6h": 3.59,
+    "24h": 100.35
    },
    "source": "profile_updates",
    "liquidity": 28325.41,
@@ -11272,7 +11281,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0004814
+   "last_price": 0.0003577,
+   "return_pct": 100.35,
+   "exit_price": 0.0003577,
+   "closed": 1797786646.9321551
   },
   {
    "address": "J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump",
@@ -11381,7 +11393,7 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0004119
+   "last_price": 0.0004041
   },
   {
    "address": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
@@ -11435,7 +11447,7 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0003957
+   "last_price": 0.0001973
   },
   {
    "address": "GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump",
@@ -11491,7 +11503,7 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002449
+   "last_price": 0.0002563
   },
   {
    "address": "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
@@ -11546,7 +11558,7 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002681
+   "last_price": 0.0002506
   },
   {
    "address": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
@@ -11600,7 +11612,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002643
+   "last_price": 0.0002479
   },
   {
    "address": "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump",
@@ -11656,7 +11668,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 8.991e-05
+   "last_price": 3.699e-05
   },
   {
    "address": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
@@ -11814,7 +11826,8 @@
    "strategy_rules": [],
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 1.255e-06
   },
   {
    "address": "vQppG5zfyhmYdeLLPvueNMKw5SiVGAp4NJE1sccMEME",
@@ -11869,7 +11882,7 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0005983
+   "last_price": 0.0005767
   },
   {
    "address": "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump",
@@ -11924,7 +11937,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001677
+   "last_price": 0.0001309
   },
   {
    "address": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
@@ -11991,7 +12004,8 @@
    "status": "open",
    "opened": 1797746729.1859362,
    "snaps": {
-    "1h": -100.0
+    "1h": -100.0,
+    "6h": -100.0
    },
    "source": "profiles",
    "liquidity": 28641.24,
@@ -12034,7 +12048,7 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.42e-06
+   "last_price": 1.428e-06
   },
   {
    "address": "218CeqjzrL5ZnAn8xk3PXn97U4TxjX9VRTNTttLUBAGS",
@@ -12046,7 +12060,9 @@
    "picked": false,
    "status": "open",
    "opened": 1797767977.2843451,
-   "snaps": {},
+   "snaps": {
+    "1h": -7.41
+   },
    "source": "profile_updates",
    "liquidity": 37151.62,
    "volume_24h": 116303.54,
@@ -12083,6 +12099,59 @@
    "strategy_matched": false,
    "strategy_rules": [],
    "strategy_gen": 1797699280.4287267,
+   "bt_matched": false,
+   "bt_rules": [],
+   "last_price": 0.0001345
+  },
+  {
+   "address": "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr",
+   "symbol": "SANTAMOUSE",
+   "name": "I will read the book now",
+   "description": "I will read the book now\n\nSanta Mouse",
+   "entry_price": 0.0001409,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1797786652.618334,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 25004.42,
+   "volume_24h": 219726.38,
+   "change_1h_pct": 55.22,
+   "change_6h_pct": 472,
+   "change_24h_pct": 472,
+   "buys_24h": 2711,
+   "sells_24h": 2254,
+   "age_hours": 1.6,
+   "fdv": 140952,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.97,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "santamousesol",
+   "n_socials": 1,
+   "desc_len": 37,
+   "narrative_category": "animal",
+   "narrative_coherence": 1,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "generic_text",
+    "hype_only",
+    "no_real_project"
+   ],
+   "n_flags": 3,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1797786538.0544991,
    "bt_matched": false,
    "bt_rules": []
   }

@@ -11294,11 +11294,12 @@
    "entry_price": 0.0001404,
    "group": "random",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797705880.7591367,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 25171.26,
@@ -11339,7 +11340,11 @@
    "strategy_rules": [],
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "return_pct": -100.0,
+   "exit_price": null,
+   "closed": 1797812429.4583166,
+   "note": "no price found; counted as total loss"
   },
   {
    "address": "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh",
@@ -11407,11 +11412,12 @@
    "entry_price": 0.0001345,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1797717598.4534569,
    "snaps": {
     "1h": -0.03,
-    "6h": -35.71
+    "6h": -35.71,
+    "24h": 27.86
    },
    "source": "boosts_top",
    "liquidity": 27045.54,
@@ -11451,7 +11457,10 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001536
+   "last_price": 0.000176,
+   "return_pct": 27.86,
+   "exit_price": 0.000176,
+   "closed": 1797812429.4583166
   },
   {
    "address": "GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump",
@@ -11461,11 +11470,12 @@
    "entry_price": 0.0002018,
    "group": "random",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797717598.4534771,
    "snaps": {
     "1h": -5.87,
-    "6h": 23.07
+    "6h": 23.07,
+    "24h": 29.31
    },
    "source": "profile_updates",
    "liquidity": 30155.13,
@@ -11507,7 +11517,10 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0003289
+   "last_price": 0.000267,
+   "return_pct": 29.31,
+   "exit_price": 0.000267,
+   "closed": 1797812429.4583166
   },
   {
    "address": "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
@@ -11517,11 +11530,12 @@
    "entry_price": 0.0002745,
    "group": "random",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797717598.45349,
    "snaps": {
     "1h": 5.6,
-    "6h": -12.33
+    "6h": -12.33,
+    "24h": -30.14
    },
    "source": "profile_updates",
    "liquidity": 37477.08,
@@ -11562,7 +11576,10 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001976
+   "last_price": 0.0002,
+   "return_pct": -30.14,
+   "exit_price": 0.0002,
+   "closed": 1797812429.4583166
   },
   {
    "address": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
@@ -11572,11 +11589,12 @@
    "entry_price": 0.0001992,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797717598.4535003,
    "snaps": {
     "1h": 6.09,
-    "6h": 8.9
+    "6h": 8.9,
+    "24h": -10.38
    },
    "source": "profiles",
    "liquidity": 31105.63,
@@ -11616,7 +11634,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.000228
+   "last_price": 0.0001845,
+   "return_pct": -10.38,
+   "exit_price": 0.0001845,
+   "closed": 1797812429.4583166
   },
   {
    "address": "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump",
@@ -11626,11 +11647,12 @@
    "entry_price": 0.0001492,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797717598.4535084,
    "snaps": {
     "1h": -8.09,
-    "6h": -30.88
+    "6h": -30.88,
+    "24h": -90.59
    },
    "source": "boosts_latest",
    "liquidity": 26362.43,
@@ -11672,7 +11694,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 2.715e-05
+   "last_price": 1.852e-05,
+   "return_pct": -90.59,
+   "exit_price": 1.852e-05,
+   "closed": 1797812429.4583166
   },
   {
    "address": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
@@ -11886,7 +11911,7 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0005578
+   "last_price": 0.0004682
   },
   {
    "address": "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump",
@@ -11941,7 +11966,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001448
+   "last_price": 9.388e-05
   },
   {
    "address": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
@@ -12106,7 +12131,7 @@
    "strategy_gen": 1797699280.4287267,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001946
+   "last_price": 0.0001689
   },
   {
    "address": "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr",
@@ -12119,7 +12144,8 @@
    "status": "open",
    "opened": 1797786652.618334,
    "snaps": {
-    "1h": 10.34
+    "1h": 10.34,
+    "6h": -15.28
    },
    "source": "profiles",
    "liquidity": 25004.42,
@@ -12161,7 +12187,7 @@
    "strategy_gen": 1797786538.0544991,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001597
+   "last_price": 0.0001236
   },
   {
    "address": "Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH",
@@ -12173,7 +12199,9 @@
    "picked": true,
    "status": "open",
    "opened": 1797799289.300194,
-   "snaps": {},
+   "snaps": {
+    "1h": -63.62
+   },
    "source": "boosts_latest",
    "liquidity": 39477.58,
    "volume_24h": 366941.55,
@@ -12209,7 +12237,8 @@
    "strategy_rules": [],
    "strategy_gen": 1797786538.0544991,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 8.238e-05
   },
   {
    "address": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
@@ -12221,7 +12250,9 @@
    "picked": false,
    "status": "open",
    "opened": 1797799289.3002136,
-   "snaps": {},
+   "snaps": {
+    "1h": -65.72
+   },
    "source": "profiles",
    "liquidity": 51395.72,
    "volume_24h": 1155147.27,
@@ -12243,6 +12274,156 @@
    "twitter_handle": "frogboymemes",
    "n_socials": 1,
    "desc_len": 20,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0002016
+  },
+  {
+   "address": "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
+   "symbol": "SCLAUDE",
+   "name": "Santa Claude",
+   "description": "I'd be happy to help you with your wishlist. no coal, only gifts.",
+   "entry_price": 0.0003056,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1797812439.4212382,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 36200.54,
+   "volume_24h": 553001.02,
+   "change_1h_pct": 351,
+   "change_6h_pct": 351,
+   "change_24h_pct": 351,
+   "buys_24h": 11071,
+   "sells_24h": 5282,
+   "age_hours": 0.8,
+   "fdv": 305545,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.977,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "thesclaudez",
+   "n_socials": 2,
+   "desc_len": 65,
+   "narrative_category": "internet_meme",
+   "narrative_coherence": 3,
+   "narrative_copycat": 0,
+   "narrative_flags": [],
+   "n_flags": 0,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1797786538.0544991,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump",
+   "symbol": "Dariowa",
+   "name": "Dariowa",
+   "description": "FuckDario has reportedly surpassed 70M clicks and is going absolutely VIRAL.",
+   "entry_price": 0.0002863,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1797812439.4212558,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 34786.03,
+   "volume_24h": 504784.7,
+   "change_1h_pct": 323,
+   "change_6h_pct": 323,
+   "change_24h_pct": 323,
+   "buys_24h": 13542,
+   "sells_24h": 844,
+   "age_hours": 0.6,
+   "fdv": 286250,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.977,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "dariowasol",
+   "n_socials": 2,
+   "desc_len": 76,
+   "narrative_category": "internet_meme",
+   "narrative_coherence": 2,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "generic_text",
+    "hype_only"
+   ],
+   "n_flags": 2,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1797786538.0544991,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
+   "symbol": "MISANTHROPIC",
+   "name": "Misanthropic",
+   "description": "",
+   "entry_price": 0.0006786,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797812439.4212656,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 72830,
+   "volume_24h": 1225472.03,
+   "change_1h_pct": 902,
+   "change_6h_pct": 902,
+   "change_24h_pct": 902,
+   "buys_24h": 13374,
+   "sells_24h": 7100,
+   "age_hours": 0.9,
+   "fdv": 678521,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "misanthropic_x",
+   "n_socials": 2,
+   "desc_len": 0,
    "narrative_category": null,
    "narrative_coherence": null,
    "narrative_copycat": null,

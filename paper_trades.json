@@ -12351,11 +12351,12 @@
    "entry_price": 0.0003056,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1797812439.4212382,
    "snaps": {
     "1h": -79.51,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 36200.54,
@@ -12393,7 +12394,10 @@
    "strategy_gen": 1797786538.0544991,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.309e-06
+   "last_price": 1.309e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.309e-06,
+   "closed": 1797911372.0213785
   },
   {
    "address": "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump",
@@ -12403,11 +12407,12 @@
    "entry_price": 0.0002863,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1797812439.4212558,
    "snaps": {
     "1h": -85.52,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 34786.03,
@@ -12448,7 +12453,10 @@
    "strategy_gen": 1797786538.0544991,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.329e-06
+   "last_price": 1.364e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.364e-06,
+   "closed": 1797911372.0213785
   },
   {
    "address": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
@@ -12458,11 +12466,12 @@
    "entry_price": 0.0006786,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797812439.4212656,
    "snaps": {
     "1h": -32.55,
-    "6h": -55.06
+    "6h": -55.06,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 72830,
@@ -12502,7 +12511,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 8.74e-05
+   "last_price": 1.852e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.852e-06,
+   "closed": 1797911372.0213785
   },
   {
    "address": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
@@ -12556,7 +12568,7 @@
    "strategy_gen": 1797786538.0544991,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.00323
+   "last_price": 0.002154
   },
   {
    "address": "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
@@ -12610,7 +12622,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.546e-06
+   "last_price": 1.46e-06
   },
   {
    "address": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
@@ -12664,7 +12676,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.00125
+   "last_price": 0.002137
   },
   {
    "address": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
@@ -12719,7 +12731,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 4.877e-05
+   "last_price": 3.646e-05
   },
   {
    "address": "BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump",
@@ -12732,7 +12744,8 @@
    "status": "open",
    "opened": 1797869029.9880872,
    "snaps": {
-    "1h": -100.0
+    "1h": -100.0,
+    "6h": -100.0
    },
    "source": "profiles",
    "liquidity": 31062.56,
@@ -12783,7 +12796,9 @@
    "picked": false,
    "status": "open",
    "opened": 1797893848.4252748,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0
+   },
    "source": "boosts_latest",
    "liquidity": 48152.34,
    "volume_24h": 921743.07,
@@ -12821,7 +12836,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 1.301e-06
   },
   {
    "address": "9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump",
@@ -12833,7 +12849,9 @@
    "picked": false,
    "status": "open",
    "opened": 1797893848.4252837,
-   "snaps": {},
+   "snaps": {
+    "1h": -35.36
+   },
    "source": "profiles",
    "liquidity": 72791.86,
    "volume_24h": 483332.55,
@@ -12871,7 +12889,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0002117
   },
   {
    "address": "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump",
@@ -12883,7 +12902,9 @@
    "picked": false,
    "status": "open",
    "opened": 1797893848.4252887,
-   "snaps": {},
+   "snaps": {
+    "1h": -23.86
+   },
    "source": "boosts_latest",
    "liquidity": 162645.56,
    "volume_24h": 267371.05,
@@ -12915,6 +12936,161 @@
    "x_age_days": null,
    "reject_reasons": [
     "sell pressure"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0004879
+  },
+  {
+   "address": "9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump",
+   "symbol": "J*B",
+   "name": "J*B",
+   "description": "",
+   "entry_price": 0.0001531,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1797911381.2277675,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 33722.2,
+   "volume_24h": 417066.82,
+   "change_1h_pct": 131,
+   "change_6h_pct": 238,
+   "change_24h_pct": 238,
+   "buys_24h": 6666,
+   "sells_24h": 5372,
+   "age_hours": 1.1,
+   "fdv": 152901,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.986,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "findaj0b",
+   "n_socials": 2,
+   "desc_len": 0,
+   "narrative_category": "other",
+   "narrative_coherence": 1,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "no_description",
+    "no_real_project"
+   ],
+   "n_flags": 2,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1797886768.2732272,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+   "symbol": "Pilly",
+   "name": "Pilly",
+   "description": "pilly",
+   "entry_price": 0.0006221,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797911381.2277868,
+   "snaps": {},
+   "source": "profile_updates",
+   "liquidity": 79011.63,
+   "volume_24h": 3717789.68,
+   "change_1h_pct": 3.54,
+   "change_6h_pct": 1299,
+   "change_24h_pct": 1299,
+   "buys_24h": 34709,
+   "sells_24h": 28157,
+   "age_hours": 3.9,
+   "fdv": 621101,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "edkrassen",
+   "n_socials": 1,
+   "desc_len": 5,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump",
+   "symbol": "SOLCASH",
+   "name": "Solana Cash",
+   "description": "Bitcoin Cash went to a $73B market cap.\n\nSolana Cash is the cash of Solana: 128M transactions in a day, fractions of a cent each.",
+   "entry_price": 0.0003548,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1797911381.2277963,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 38225.63,
+   "volume_24h": 158854.6,
+   "change_1h_pct": 163,
+   "change_6h_pct": 78.29,
+   "change_24h_pct": 78.29,
+   "buys_24h": 650,
+   "sells_24h": 699,
+   "age_hours": 1.3,
+   "fdv": 354767,
+   "rug_score": 42,
+   "danger_flags": [
+    "Single holder ownership"
+   ],
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "community",
+   "twitter_handle": null,
+   "n_socials": 2,
+   "desc_len": 129,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "RugCheck: Single holder ownership",
+    "RugCheck score high"
    ],
    "safe_core": false,
    "strategy_matched": null,

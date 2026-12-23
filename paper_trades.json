@@ -13229,11 +13229,12 @@
    "entry_price": 0.0009008,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1797963168.0666637,
    "snaps": {
     "1h": -3.13,
-    "6h": 22.22
+    "6h": 22.22,
+    "24h": 34.1
    },
    "source": "profiles",
    "liquidity": 61681.42,
@@ -13274,7 +13275,10 @@
    "strategy_gen": 1797886768.2732272,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.001253
+   "last_price": 0.001235,
+   "return_pct": 34.1,
+   "exit_price": 0.001235,
+   "closed": 1798066101.01046
   },
   {
    "address": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
@@ -13284,11 +13288,12 @@
    "entry_price": 0.0001578,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797963168.0666866,
    "snaps": {
     "1h": -37.16,
-    "6h": -39.98
+    "6h": -39.98,
+    "24h": -39.5
    },
    "source": "profile_updates",
    "liquidity": 27278.16,
@@ -13328,7 +13333,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 7.207e-05
+   "last_price": 0.0001002,
+   "return_pct": -39.5,
+   "exit_price": 0.0001002,
+   "closed": 1798066101.01046
   },
   {
    "address": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
@@ -13338,11 +13346,12 @@
    "entry_price": 0.0005353,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1797963168.0666955,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "boosts_latest",
    "liquidity": 47871.16,
@@ -13382,7 +13391,11 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.413e-06
+   "last_price": 1.413e-06,
+   "return_pct": -100.0,
+   "exit_price": null,
+   "closed": 1798066101.01046,
+   "note": "no price found; counted as total loss"
   },
   {
    "address": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
@@ -13490,7 +13503,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002993
+   "last_price": 0.0001968
   },
   {
    "address": "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
@@ -13544,7 +13557,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 8.632e-05
+   "last_price": 1.479e-06
   },
   {
    "address": "DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW",
@@ -13598,7 +13611,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.06e-05
+   "last_price": 6.095e-06
   },
   {
    "address": "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv",
@@ -13652,7 +13665,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002025
+   "last_price": 0.0001713
   },
   {
    "address": "6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv",
@@ -13706,7 +13719,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 4.76e-05
+   "last_price": 4.307e-05
   },
   {
    "address": "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp",
@@ -13761,7 +13774,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 7.454e-05
+   "last_price": 4.313e-05
   },
   {
    "address": "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump",
@@ -13815,7 +13828,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 2.881e-05
+   "last_price": 3.279e-05
   },
   {
    "address": "H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump",
@@ -13872,7 +13885,7 @@
    "strategy_gen": 1797966459.1383898,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002615
+   "last_price": 0.0003731
   },
   {
    "address": "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump",
@@ -13926,7 +13939,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.189e-06
+   "last_price": 1.239e-06
   },
   {
    "address": "2T7JCN57FrKQK9wjw4ECuDKmDk86tnwxtv4C69dqpump",
@@ -13980,7 +13993,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001887
+   "last_price": 0.0001885
   },
   {
    "address": "DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump",
@@ -13992,7 +14005,9 @@
    "picked": true,
    "status": "open",
    "opened": 1798048247.725576,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0
+   },
    "source": "boosts_latest",
    "liquidity": 34159.79,
    "volume_24h": 566086.84,
@@ -14031,7 +14046,8 @@
    "strategy_rules": [],
    "strategy_gen": 1797966459.1383898,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 2.744e-06
   },
   {
    "address": "CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE",
@@ -14043,7 +14059,9 @@
    "picked": true,
    "status": "open",
    "opened": 1798048247.7255924,
-   "snaps": {},
+   "snaps": {
+    "1h": -46.36
+   },
    "source": "profiles",
    "liquidity": 30333.02,
    "volume_24h": 211818.38,
@@ -14081,7 +14099,8 @@
    "strategy_rules": [],
    "strategy_gen": 1797966459.1383898,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 4.661e-05
   },
   {
    "address": "7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump",
@@ -14093,7 +14112,9 @@
    "picked": false,
    "status": "open",
    "opened": 1798048247.7256012,
-   "snaps": {},
+   "snaps": {
+    "1h": -88.78
+   },
    "source": "profiles",
    "liquidity": 34440.69,
    "volume_24h": 1290802.36,
@@ -14131,7 +14152,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 3.535e-05
   },
   {
    "address": "2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv",
@@ -14143,7 +14165,9 @@
    "picked": false,
    "status": "open",
    "opened": 1798048247.7256064,
-   "snaps": {},
+   "snaps": {
+    "1h": -97.55
+   },
    "source": "profiles",
    "liquidity": 25032.48,
    "volume_24h": 313874.95,
@@ -14165,6 +14189,157 @@
    "twitter_handle": "netchydotfun",
    "n_socials": 2,
    "desc_len": 39,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 7.962e-06
+  },
+  {
+   "address": "FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump",
+   "symbol": "QBTC",
+   "name": "Quantum Proof Bitcoin",
+   "description": "",
+   "entry_price": 0.0001874,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1798066106.9204495,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 27751.93,
+   "volume_24h": 288368.68,
+   "change_1h_pct": 367,
+   "change_6h_pct": 367,
+   "change_24h_pct": 367,
+   "buys_24h": 9290,
+   "sells_24h": 5637,
+   "age_hours": 0.7,
+   "fdv": 187290,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.974,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "qpbtcofficial",
+   "n_socials": 2,
+   "desc_len": 0,
+   "narrative_category": "utility_claim",
+   "narrative_coherence": 2,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "no_description"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798052120.7782876,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ",
+   "symbol": "PLEDGY",
+   "name": "Pledgy",
+   "description": "",
+   "entry_price": 0.000206,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798066106.9204667,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 35916.13,
+   "volume_24h": 471457.49,
+   "change_1h_pct": 738,
+   "change_6h_pct": 738,
+   "change_24h_pct": 738,
+   "buys_24h": 4536,
+   "sells_24h": 3908,
+   "age_hours": 0.6,
+   "fdv": 206091,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "pledgydotlive",
+   "n_socials": 2,
+   "desc_len": 0,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "AJjZtSLsqVTPdVVBWnjLvEjiPxSYgNEUf3bxisWKtT5U",
+   "symbol": "CLARUS",
+   "name": "Clarus the Dogcow",
+   "description": "Clarus the Dogcow, Apple's iconic pixel mascot dating back to the original Macintosh in 1984. Still featured by Apple over 40 years later.",
+   "entry_price": 0.0001651,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798066106.9204743,
+   "snaps": {},
+   "source": "profile_updates",
+   "liquidity": 27743.76,
+   "volume_24h": 54211.12,
+   "change_1h_pct": 22.69,
+   "change_6h_pct": 114,
+   "change_24h_pct": 1190,
+   "buys_24h": 560,
+   "sells_24h": 408,
+   "age_hours": 77.1,
+   "fdv": 165103,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "dogcowclarus",
+   "n_socials": 2,
+   "desc_len": 138,
    "narrative_category": null,
    "narrative_coherence": null,
    "narrative_copycat": null,

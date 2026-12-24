@@ -14049,11 +14049,12 @@
    "entry_price": 0.0002748,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1798048247.725576,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "boosts_latest",
    "liquidity": 34159.79,
@@ -14094,7 +14095,11 @@
    "strategy_gen": 1797966459.1383898,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.254e-06
+   "last_price": 1.254e-06,
+   "return_pct": -100.0,
+   "exit_price": null,
+   "closed": 1798152272.6982262,
+   "note": "no price found; counted as total loss"
   },
   {
    "address": "CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE",
@@ -14104,11 +14109,12 @@
    "entry_price": 8.229e-05,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1798048247.7255924,
    "snaps": {
     "1h": -46.36,
-    "6h": -36.83
+    "6h": -36.83,
+    "24h": -53.75
    },
    "source": "profiles",
    "liquidity": 30333.02,
@@ -14148,7 +14154,10 @@
    "strategy_gen": 1797966459.1383898,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 3.84e-05
+   "last_price": 4.053e-05,
+   "return_pct": -53.75,
+   "exit_price": 4.053e-05,
+   "closed": 1798152272.6982262
   },
   {
    "address": "7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump",
@@ -14158,11 +14167,12 @@
    "entry_price": 0.0002486,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798048247.7256012,
    "snaps": {
     "1h": -88.78,
-    "6h": -97.34
+    "6h": -97.34,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 34440.69,
@@ -14202,7 +14212,11 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 8.189e-06
+   "last_price": 8.189e-06,
+   "return_pct": -100.0,
+   "exit_price": null,
+   "closed": 1798152272.6982262,
+   "note": "no price found; counted as total loss"
   },
   {
    "address": "2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv",
@@ -14212,11 +14226,12 @@
    "entry_price": 0.0001461,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798048247.7256064,
    "snaps": {
     "1h": -97.55,
-    "6h": -98.55
+    "6h": -98.55,
+    "24h": -28.33
    },
    "source": "profiles",
    "liquidity": 25032.48,
@@ -14256,7 +14271,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001294
+   "last_price": 0.0001091,
+   "return_pct": -28.33,
+   "exit_price": 0.0001091,
+   "closed": 1798152272.6982262
   },
   {
    "address": "FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump",
@@ -14310,7 +14328,7 @@
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.464e-06
+   "last_price": 1.38e-06
   },
   {
    "address": "E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ",
@@ -14364,7 +14382,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 7.402e-05
+   "last_price": 0.0001162
   },
   {
    "address": "AJjZtSLsqVTPdVVBWnjLvEjiPxSYgNEUf3bxisWKtT5U",
@@ -14418,7 +14436,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002658
+   "last_price": 0.0002772
   },
   {
    "address": "E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump",
@@ -14526,7 +14544,7 @@
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 9.407e-05
+   "last_price": 6.423e-05
   },
   {
    "address": "efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump",
@@ -14581,7 +14599,7 @@
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 3.684e-05
+   "last_price": 3.762e-05
   },
   {
    "address": "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump",
@@ -14635,7 +14653,7 @@
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0005898
+   "last_price": 0.0006682
   },
   {
    "address": "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump",
@@ -14689,7 +14707,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 9.662e-05
+   "last_price": 0.0001302
   },
   {
    "address": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
@@ -14701,7 +14719,9 @@
    "picked": true,
    "status": "open",
    "opened": 1798133920.9082983,
-   "snaps": {},
+   "snaps": {
+    "1h": -2.86
+   },
    "source": "boosts_latest",
    "liquidity": 43058.25,
    "volume_24h": 747091.81,
@@ -14737,7 +14757,8 @@
    "strategy_rules": [],
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.0002196
   },
   {
    "address": "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump",
@@ -14749,7 +14770,9 @@
    "picked": true,
    "status": "open",
    "opened": 1798133920.9083166,
-   "snaps": {},
+   "snaps": {
+    "1h": 5.31
+   },
    "source": "profiles",
    "liquidity": 64529.88,
    "volume_24h": 503864.25,
@@ -14787,7 +14810,8 @@
    "strategy_rules": [],
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.0009631
   },
   {
    "address": "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump",
@@ -14799,7 +14823,9 @@
    "picked": false,
    "status": "open",
    "opened": 1798133920.9083283,
-   "snaps": {},
+   "snaps": {
+    "1h": -31.65
+   },
    "source": "profiles",
    "liquidity": 108112.41,
    "volume_24h": 2134673.75,
@@ -14838,7 +14864,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0006503
   },
   {
    "address": "CkySovZjNFSWNK12mx7o57vKotV21S7kmPr71HEgpump",
@@ -14850,7 +14877,9 @@
    "picked": false,
    "status": "open",
    "opened": 1798133920.9083357,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0
+   },
    "source": "profiles",
    "liquidity": 32132.9,
    "volume_24h": 1234494.06,
@@ -14888,7 +14917,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 1.495e-06
   },
   {
    "address": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo",
@@ -14900,7 +14930,9 @@
    "picked": false,
    "status": "open",
    "opened": 1798133920.9083407,
-   "snaps": {},
+   "snaps": {
+    "1h": -16.82
+   },
    "source": "profiles",
    "liquidity": 29689.98,
    "volume_24h": 142417.49,
@@ -14922,6 +14954,207 @@
    "twitter_handle": "alteregokekius",
    "n_socials": 2,
    "desc_len": 21,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0001702
+  },
+  {
+   "address": "6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump",
+   "symbol": "ONLYPUMP",
+   "name": "OnlyPump",
+   "description": "onlypump \u2014 the blue side of the chart. \ud83d\udd35\ud83d\udcc8\nNo sideways. No brakes. Only pump.\nBuilt on Solana. $OnlyPump",
+   "entry_price": 0.0002679,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798152273.1308427,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 34679.61,
+   "volume_24h": 952861.64,
+   "change_1h_pct": -34.21,
+   "change_6h_pct": 274,
+   "change_24h_pct": 274,
+   "buys_24h": 50660,
+   "sells_24h": 2033,
+   "age_hours": 1.6,
+   "fdv": 267916,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "onlypump_x",
+   "n_socials": 2,
+   "desc_len": 103,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "falling fast"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump",
+   "symbol": "SI",
+   "name": "Santa Inu",
+   "description": "Meet Santa Inu ($SI), the holiday pup bringing festive energy, meme magic, and good vibes to the Solana community. The pack is just getting started.",
+   "entry_price": 0.0007955,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798152273.1308527,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 60131.83,
+   "volume_24h": 925405.23,
+   "change_1h_pct": -0.16,
+   "change_6h_pct": 1226,
+   "change_24h_pct": 1226,
+   "buys_24h": 28931,
+   "sells_24h": 10439,
+   "age_hours": 1.6,
+   "fdv": 795414,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "thesantainupump",
+   "n_socials": 2,
+   "desc_len": 148,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH",
+   "symbol": "SPC",
+   "name": "supercoin",
+   "description": "Supercoin was the original name for a winning hash in Bitcoin\u2019s PoW protocol. In Satoshi Nakamoto\u2019s November 2008 pre-release Bitcoin source code, Satoshi originally wrote the debug message \u201csupercoin found\u201d inside the BitcoinMiner() function whenever a valid block hash was discovered.\n\nLaunched on ",
+   "entry_price": 8.603e-05,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798152273.130858,
+   "snaps": {},
+   "source": "profile_updates",
+   "liquidity": 25351.86,
+   "volume_24h": 295540.21,
+   "change_1h_pct": 16.09,
+   "change_6h_pct": -19.71,
+   "change_24h_pct": 533,
+   "buys_24h": 3627,
+   "sells_24h": 2689,
+   "age_hours": 27.9,
+   "fdv": 86036,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "saintserapha",
+   "n_socials": 1,
+   "desc_len": 300,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump",
+   "symbol": "SA",
+   "name": "Super Ant",
+   "description": "",
+   "entry_price": 0.0003489,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798152273.130862,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 71574.08,
+   "volume_24h": 288576.22,
+   "change_1h_pct": 239,
+   "change_6h_pct": 718,
+   "change_24h_pct": 718,
+   "buys_24h": 7999,
+   "sells_24h": 3554,
+   "age_hours": 1.3,
+   "fdv": 348840,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "superantmemex",
+   "n_socials": 2,
+   "desc_len": 0,
    "narrative_category": null,
    "narrative_coherence": null,
    "narrative_copycat": null,

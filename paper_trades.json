@@ -14458,11 +14458,12 @@
    "entry_price": 0.0002694,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1798081715.0847147,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 33759.12,
@@ -14502,7 +14503,10 @@
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.189e-06
+   "last_price": 1.189e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.189e-06,
+   "closed": 1798193642.7898207
   },
   {
    "address": "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump",
@@ -14512,11 +14516,12 @@
    "entry_price": 0.0005878,
    "group": "random",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798081715.0847316,
    "snaps": {
     "1h": -70.63,
-    "6h": -70.63
+    "6h": -70.63,
+    "24h": -90.35
    },
    "source": "profiles",
    "liquidity": 34084.06,
@@ -14556,7 +14561,10 @@
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 6.84e-05
+   "last_price": 7.438e-05,
+   "return_pct": -90.35,
+   "exit_price": 7.438e-05,
+   "closed": 1798193642.7898207
   },
   {
    "address": "efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump",
@@ -14611,7 +14619,7 @@
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 3.372e-05
+   "last_price": 1.92e-05
   },
   {
    "address": "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump",
@@ -14665,7 +14673,7 @@
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0009952
+   "last_price": 0.001385
   },
   {
    "address": "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump",
@@ -14719,7 +14727,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001138
+   "last_price": 3.306e-05
   },
   {
    "address": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
@@ -14771,7 +14779,7 @@
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002436
+   "last_price": 0.0003961
   },
   {
    "address": "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump",
@@ -14825,7 +14833,7 @@
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.001057
+   "last_price": 0.0005961
   },
   {
    "address": "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump",
@@ -14934,7 +14942,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.491e-06
+   "last_price": 1.518e-06
   },
   {
    "address": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo",
@@ -14988,7 +14996,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002214
+   "last_price": 0.0001398
   },
   {
    "address": "6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump",
@@ -15001,7 +15009,8 @@
    "status": "open",
    "opened": 1798152273.1308427,
    "snaps": {
-    "1h": -100.0
+    "1h": -100.0,
+    "6h": -100.0
    },
    "source": "profiles",
    "liquidity": 34679.61,
@@ -15041,7 +15050,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.284e-06
+   "last_price": 1.279e-06
   },
   {
    "address": "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump",
@@ -15054,7 +15063,8 @@
    "status": "open",
    "opened": 1798152273.1308527,
    "snaps": {
-    "1h": -15.39
+    "1h": -15.39,
+    "6h": -100.0
    },
    "source": "profiles",
    "liquidity": 60131.83,
@@ -15094,7 +15104,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0006969
+   "last_price": 1.73e-06
   },
   {
    "address": "6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH",
@@ -15107,7 +15117,8 @@
    "status": "open",
    "opened": 1798152273.130858,
    "snaps": {
-    "1h": -1.05
+    "1h": -1.05,
+    "6h": -11.38
    },
    "source": "profile_updates",
    "liquidity": 25351.86,
@@ -15147,7 +15158,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 8.771e-05
+   "last_price": 7.882e-05
   },
   {
    "address": "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump",
@@ -15160,7 +15171,8 @@
    "status": "open",
    "opened": 1798152273.130862,
    "snaps": {
-    "1h": -100.0
+    "1h": -100.0,
+    "6h": -100.0
    },
    "source": "profiles",
    "liquidity": 71574.08,
@@ -15200,7 +15212,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 2.022e-06
+   "last_price": 2.002e-06
   },
   {
    "address": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
@@ -15212,7 +15224,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798167542.5420027,
-   "snaps": {},
+   "snaps": {
+    "1h": -49.64,
+    "6h": -49.64
+   },
    "source": "boosts_latest",
    "liquidity": 26359.24,
    "volume_24h": 631959.41,
@@ -15254,7 +15269,8 @@
    "strategy_rules": [],
    "strategy_gen": 1798137466.31001,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 7.524e-05
   },
   {
    "address": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
@@ -15266,7 +15282,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798167542.542021,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "profiles",
    "liquidity": 159109.01,
    "volume_24h": 1386348.2,
@@ -15304,7 +15323,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 1.283e-06
   },
   {
    "address": "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump",
@@ -15316,7 +15336,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798167542.5420306,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "profiles",
    "liquidity": 46865.13,
    "volume_24h": 619651.26,
@@ -15338,6 +15361,310 @@
    "twitter_handle": "theanimejesusz",
    "n_socials": 2,
    "desc_len": 93,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 1.232e-06
+  },
+  {
+   "address": "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump",
+   "symbol": "Imagine",
+   "name": "Imagine Game Studio",
+   "description": "Gaming for people | Create and Remix any game without coding",
+   "entry_price": 0.001401,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1798193658.0372727,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 108172.87,
+   "volume_24h": 638443.09,
+   "change_1h_pct": -2.05,
+   "change_6h_pct": -19.79,
+   "change_24h_pct": 40.38,
+   "buys_24h": 4736,
+   "sells_24h": 4633,
+   "age_hours": 3183.3,
+   "fdv": 1328040,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.982,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 1,
+   "has_discord": 1,
+   "twitter_kind": "profile",
+   "twitter_handle": "imaginegamelabs",
+   "n_socials": 4,
+   "desc_len": 60,
+   "narrative_category": "gaming",
+   "narrative_coherence": 4,
+   "narrative_copycat": 0,
+   "narrative_flags": [],
+   "n_flags": 0,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798137466.31001,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+   "symbol": "pixel",
+   "name": "\u50cf\u7d20\u8c37",
+   "description": "Pixel Valley is a little pixel town in your browser where you meet people from all over the world. Say hi, go fishing together, decorate your own home, play draw and guess, or just take a walk and chat. All in your browser.",
+   "entry_price": 0.0002573,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1798193658.037291,
+   "snaps": {},
+   "source": "profile_updates",
+   "liquidity": 38419.96,
+   "volume_24h": 75618.03,
+   "change_1h_pct": -3.63,
+   "change_6h_pct": 4.11,
+   "change_24h_pct": -23.79,
+   "buys_24h": 977,
+   "sells_24h": 969,
+   "age_hours": 183.5,
+   "fdv": 257353,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.976,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "pixelvalley_",
+   "n_socials": 2,
+   "desc_len": 223,
+   "narrative_category": "gaming",
+   "narrative_coherence": 4,
+   "narrative_copycat": 0,
+   "narrative_flags": [],
+   "n_flags": 0,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798137466.31001,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
+   "symbol": "HELP",
+   "name": "HELP SOMEBODY",
+   "description": "",
+   "entry_price": 0.003362,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798193658.0373027,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 130672.04,
+   "volume_24h": 3156550.13,
+   "change_1h_pct": 24.65,
+   "change_6h_pct": 12707,
+   "change_24h_pct": 12707,
+   "buys_24h": 27284,
+   "sells_24h": 22172,
+   "age_hours": 2.3,
+   "fdv": 3357807,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 0,
+   "has_twitter": 0,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": null,
+   "twitter_handle": null,
+   "n_socials": 0,
+   "desc_len": 0,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump",
+    "no social links"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump",
+   "symbol": "ULTRON",
+   "name": "Ultron",
+   "description": "",
+   "entry_price": 0.0001489,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798193658.0373104,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 48166.97,
+   "volume_24h": 865991.59,
+   "change_1h_pct": 42.44,
+   "change_6h_pct": 255,
+   "change_24h_pct": 255,
+   "buys_24h": 33380,
+   "sells_24h": 16008,
+   "age_hours": 3.8,
+   "fdv": 148960,
+   "rug_score": 80,
+   "danger_flags": [
+    "Creator history of rugged tokens"
+   ],
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "ultronmeme",
+   "n_socials": 2,
+   "desc_len": 0,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "RugCheck: Creator history of rugged tokens",
+    "RugCheck score high"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump",
+   "symbol": "KEKMAS",
+   "name": "Merry Kekmas",
+   "description": "Merry Kekmas \ud83c\udf84\ud83d\udc38\ud83c\udf85",
+   "entry_price": 0.000196,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798193658.0373163,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 42974.5,
+   "volume_24h": 486943.38,
+   "change_1h_pct": 10.5,
+   "change_6h_pct": 352,
+   "change_24h_pct": 352,
+   "buys_24h": 20381,
+   "sells_24h": 8311,
+   "age_hours": 2.4,
+   "fdv": 195975,
+   "rug_score": 80,
+   "danger_flags": [
+    "Creator history of rugged tokens"
+   ],
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "kekmassol",
+   "n_socials": 2,
+   "desc_len": 16,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "RugCheck: Creator history of rugged tokens",
+    "RugCheck score high"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
+   "symbol": "DSI",
+   "name": "Digital Super Inu",
+   "description": "",
+   "entry_price": 0.0003853,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798193658.0373216,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 69184.69,
+   "volume_24h": 397252.91,
+   "change_1h_pct": 53.73,
+   "change_6h_pct": 807,
+   "change_24h_pct": 807,
+   "buys_24h": 16158,
+   "sells_24h": 7305,
+   "age_hours": 2.5,
+   "fdv": 385150,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "dsimemecoin",
+   "n_socials": 2,
+   "desc_len": 0,
    "narrative_category": null,
    "narrative_coherence": null,
    "narrative_copycat": null,

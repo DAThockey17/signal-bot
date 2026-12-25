@@ -14749,11 +14749,12 @@
    "entry_price": 0.0002193,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1798133920.9082983,
    "snaps": {
     "1h": -2.86,
-    "6h": 8.08
+    "6h": 8.08,
+    "24h": 13.32
    },
    "source": "boosts_latest",
    "liquidity": 43058.25,
@@ -14791,7 +14792,10 @@
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0004091
+   "last_price": 0.0002551,
+   "return_pct": 13.32,
+   "exit_price": 0.0002551,
+   "closed": 1798236530.064994
   },
   {
    "address": "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump",
@@ -14801,11 +14805,12 @@
    "entry_price": 0.0008892,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1798133920.9083166,
    "snaps": {
     "1h": 5.31,
-    "6h": 15.87
+    "6h": 15.87,
+    "24h": -37.09
    },
    "source": "profiles",
    "liquidity": 64529.88,
@@ -14845,7 +14850,10 @@
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0004961
+   "last_price": 0.0005861,
+   "return_pct": -37.09,
+   "exit_price": 0.0005861,
+   "closed": 1798236530.064994
   },
   {
    "address": "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump",
@@ -14855,11 +14863,12 @@
    "entry_price": 0.0009114,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798133920.9083283,
    "snaps": {
     "1h": -31.65,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 108112.41,
@@ -14900,7 +14909,11 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0006503
+   "last_price": 0.0006503,
+   "return_pct": -100.0,
+   "exit_price": null,
+   "closed": 1798236530.064994,
+   "note": "no price found; counted as total loss"
   },
   {
    "address": "CkySovZjNFSWNK12mx7o57vKotV21S7kmPr71HEgpump",
@@ -14910,11 +14923,12 @@
    "entry_price": 0.0002092,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798133920.9083357,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 32132.9,
@@ -14954,7 +14968,11 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.518e-06
+   "last_price": 1.518e-06,
+   "return_pct": -100.0,
+   "exit_price": null,
+   "closed": 1798236530.064994,
+   "note": "no price found; counted as total loss"
   },
   {
    "address": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo",
@@ -14964,11 +14982,12 @@
    "entry_price": 0.0001975,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798133920.9083407,
    "snaps": {
     "1h": -16.82,
-    "6h": 9.1
+    "6h": 9.1,
+    "24h": -58.05
    },
    "source": "profiles",
    "liquidity": 29689.98,
@@ -15008,7 +15027,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001062
+   "last_price": 8.878e-05,
+   "return_pct": -58.05,
+   "exit_price": 8.878e-05,
+   "closed": 1798236530.064994
   },
   {
    "address": "6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump",
@@ -15062,7 +15084,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.346e-06
+   "last_price": 1.362e-06
   },
   {
    "address": "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump",
@@ -15170,7 +15192,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.000108
+   "last_price": 9.163e-05
   },
   {
    "address": "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump",
@@ -15224,7 +15246,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.748e-06
+   "last_price": 1.778e-06
   },
   {
    "address": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
@@ -15282,7 +15304,7 @@
    "strategy_gen": 1798137466.31001,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 8.553e-05
+   "last_price": 5.93e-05
   },
   {
    "address": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
@@ -15442,7 +15464,7 @@
    "strategy_gen": 1798137466.31001,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.00105
+   "last_price": 0.0008703
   },
   {
    "address": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
@@ -15494,7 +15516,7 @@
    "strategy_gen": 1798137466.31001,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002396
+   "last_price": 0.0001802
   },
   {
    "address": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
@@ -15549,7 +15571,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.002241
+   "last_price": 0.001882
   },
   {
    "address": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump",
@@ -15606,7 +15628,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.82e-06
+   "last_price": 1.929e-06
   },
   {
    "address": "4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump",
@@ -15663,7 +15685,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001421
+   "last_price": 1.293e-06
   },
   {
    "address": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
@@ -15717,7 +15739,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.000273
+   "last_price": 1.237e-06
   },
   {
    "address": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
@@ -15729,7 +15751,9 @@
    "picked": false,
    "status": "open",
    "opened": 1798219294.9256423,
-   "snaps": {},
+   "snaps": {
+    "1h": 184.98
+   },
    "source": "profiles",
    "liquidity": 35699,
    "volume_24h": 523577.73,
@@ -15767,7 +15791,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0008144
   },
   {
    "address": "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump",
@@ -15779,7 +15804,9 @@
    "picked": false,
    "status": "open",
    "opened": 1798219294.9256513,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0
+   },
    "source": "boosts_latest",
    "liquidity": 45805.25,
    "volume_24h": 507644.04,
@@ -15817,7 +15844,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 1.57e-06
   },
   {
    "address": "9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump",
@@ -15829,7 +15857,9 @@
    "picked": false,
    "status": "open",
    "opened": 1798219294.9256568,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0
+   },
    "source": "profiles",
    "liquidity": 25750.35,
    "volume_24h": 323197.75,
@@ -15861,6 +15891,207 @@
    "x_age_days": null,
    "reject_reasons": [
     "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump",
+   "symbol": "ZECARD",
+   "name": "Zecard",
+   "description": "",
+   "entry_price": 0.0002745,
+   "group": "random",
+   "picked": false,
+   "status": "open",
+   "opened": 1798236547.4089117,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 53795.76,
+   "volume_24h": 613444.81,
+   "change_1h_pct": 63.79,
+   "change_6h_pct": 401,
+   "change_24h_pct": 401,
+   "buys_24h": 13367,
+   "sells_24h": 7114,
+   "age_hours": 1.7,
+   "fdv": 274469,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.978,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "zecardonline",
+   "n_socials": 2,
+   "desc_len": 0,
+   "narrative_category": "utility_claim",
+   "narrative_coherence": 1,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "no_description"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798223902.189331,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
+   "symbol": "Cheese",
+   "name": "\uce58\uc988\ud638\ub791\uc774",
+   "description": "",
+   "entry_price": 0.0002663,
+   "group": "random",
+   "picked": false,
+   "status": "open",
+   "opened": 1798236547.4089303,
+   "snaps": {},
+   "source": "profile_updates",
+   "liquidity": 40596.31,
+   "volume_24h": 196075.82,
+   "change_1h_pct": -10.42,
+   "change_6h_pct": -20.06,
+   "change_24h_pct": -33.79,
+   "buys_24h": 2237,
+   "sells_24h": 2112,
+   "age_hours": 124.0,
+   "fdv": 265888,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.978,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "cheeseonpump",
+   "n_socials": 2,
+   "desc_len": 0,
+   "narrative_category": "internet_meme",
+   "narrative_coherence": 1,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "no_description"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798223902.189331,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
+   "symbol": "PIE",
+   "name": "Alpie",
+   "description": "PIE is the native token of the Alpie ecosystem, built by 169Pi.\n\n169Pi is an AI company building the full stack: its own reasoning and multimodal models, the API that serves them, and Alpie, the assistant that runs on them. Its technology is designed for real-world deployment, from personal devices ",
+   "entry_price": 1.94,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1798236547.408942,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 103198.81,
+   "volume_24h": 118800.24,
+   "change_1h_pct": 2.25,
+   "change_6h_pct": 31.09,
+   "change_24h_pct": 192,
+   "buys_24h": 497,
+   "sells_24h": 262,
+   "age_hours": 8291.6,
+   "fdv": 922490,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.96,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 1,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "169pi_ai",
+   "n_socials": 3,
+   "desc_len": 300,
+   "narrative_category": "ai_tech",
+   "narrative_coherence": 4,
+   "narrative_copycat": 0,
+   "narrative_flags": [],
+   "n_flags": 0,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798223902.189331,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump",
+   "symbol": "DOGEHELP",
+   "name": "Doge Help Somebody",
+   "description": "doge saw the kids waiting on a first stock portfolio and showed up with a warm paw and a tiny heart.",
+   "entry_price": 0.0001934,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798236547.4089513,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 29260.67,
+   "volume_24h": 646152.36,
+   "change_1h_pct": 16.09,
+   "change_6h_pct": 253,
+   "change_24h_pct": 253,
+   "buys_24h": 20089,
+   "sells_24h": 5811,
+   "age_hours": 1.6,
+   "fdv": 193488,
+   "rug_score": 80,
+   "danger_flags": [
+    "Creator history of rugged tokens"
+   ],
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "thedogehelp",
+   "n_socials": 2,
+   "desc_len": 100,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "RugCheck: Creator history of rugged tokens",
+    "RugCheck score high"
    ],
    "safe_core": false,
    "strategy_matched": null,

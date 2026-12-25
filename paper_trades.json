@@ -14574,11 +14574,12 @@
    "entry_price": 0.0001418,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1798109524.526162,
    "snaps": {
     "1h": -77.02,
-    "6h": -77.02
+    "6h": -77.02,
+    "24h": -96.42
    },
    "source": "profiles",
    "liquidity": 25170.96,
@@ -14619,7 +14620,10 @@
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.92e-05
+   "last_price": 9.328e-06,
+   "return_pct": -96.42,
+   "exit_price": 9.328e-06,
+   "closed": 1798219294.5840764
   },
   {
    "address": "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump",
@@ -14629,11 +14633,12 @@
    "entry_price": 0.001289,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1798109524.526178,
    "snaps": {
     "1h": -57.24,
-    "6h": -57.24
+    "6h": -57.24,
+    "24h": 21.9
    },
    "source": "profile_updates",
    "liquidity": 77764.08,
@@ -14673,7 +14678,10 @@
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.001385
+   "last_price": 0.00161,
+   "return_pct": 21.9,
+   "exit_price": 0.00161,
+   "closed": 1798219294.5840764
   },
   {
    "address": "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump",
@@ -14683,11 +14691,12 @@
    "entry_price": 0.0001808,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798109524.5261872,
    "snaps": {
     "1h": -49.56,
-    "6h": -49.56
+    "6h": -49.56,
+    "24h": -77.07
    },
    "source": "profiles",
    "liquidity": 27848.4,
@@ -14727,7 +14736,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 3.306e-05
+   "last_price": 4.689e-05,
+   "return_pct": -77.07,
+   "exit_price": 4.689e-05,
+   "closed": 1798219294.5840764
   },
   {
    "address": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
@@ -14779,7 +14791,7 @@
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0003961
+   "last_price": 0.0004091
   },
   {
    "address": "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump",
@@ -14833,7 +14845,7 @@
    "strategy_gen": 1798052120.7782876,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0005961
+   "last_price": 0.0004961
   },
   {
    "address": "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump",
@@ -14996,7 +15008,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001398
+   "last_price": 0.0001062
   },
   {
    "address": "6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump",
@@ -15050,7 +15062,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.279e-06
+   "last_price": 1.346e-06
   },
   {
    "address": "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump",
@@ -15158,7 +15170,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 7.882e-05
+   "last_price": 0.000108
   },
   {
    "address": "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump",
@@ -15212,7 +15224,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 2.002e-06
+   "last_price": 1.748e-06
   },
   {
    "address": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
@@ -15270,7 +15282,7 @@
    "strategy_gen": 1798137466.31001,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 7.524e-05
+   "last_price": 8.553e-05
   },
   {
    "address": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
@@ -15390,7 +15402,10 @@
    "picked": true,
    "status": "open",
    "opened": 1798193658.0372727,
-   "snaps": {},
+   "snaps": {
+    "1h": -28.05,
+    "6h": -28.05
+   },
    "source": "boosts_latest",
    "liquidity": 108172.87,
    "volume_24h": 638443.09,
@@ -15426,7 +15441,8 @@
    "strategy_rules": [],
    "strategy_gen": 1798137466.31001,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.00105
   },
   {
    "address": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
@@ -15438,7 +15454,10 @@
    "picked": true,
    "status": "open",
    "opened": 1798193658.037291,
-   "snaps": {},
+   "snaps": {
+    "1h": -9.88,
+    "6h": -9.88
+   },
    "source": "profile_updates",
    "liquidity": 38419.96,
    "volume_24h": 75618.03,
@@ -15474,7 +15493,8 @@
    "strategy_rules": [],
    "strategy_gen": 1798137466.31001,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.0002396
   },
   {
    "address": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
@@ -15486,7 +15506,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798193658.0373027,
-   "snaps": {},
+   "snaps": {
+    "1h": -36.34,
+    "6h": -36.34
+   },
    "source": "profiles",
    "liquidity": 130672.04,
    "volume_24h": 3156550.13,
@@ -15525,7 +15548,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.002241
   },
   {
    "address": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump",
@@ -15537,7 +15561,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798193658.0373104,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "profiles",
    "liquidity": 48166.97,
    "volume_24h": 865991.59,
@@ -15578,7 +15605,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 1.82e-06
   },
   {
    "address": "4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump",
@@ -15590,7 +15618,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798193658.0373163,
-   "snaps": {},
+   "snaps": {
+    "1h": -30.5,
+    "6h": -30.5
+   },
    "source": "profiles",
    "liquidity": 42974.5,
    "volume_24h": 486943.38,
@@ -15631,7 +15662,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0001421
   },
   {
    "address": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
@@ -15643,7 +15675,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798193658.0373216,
-   "snaps": {},
+   "snaps": {
+    "1h": -32.15,
+    "6h": -32.15
+   },
    "source": "profiles",
    "liquidity": 69184.69,
    "volume_24h": 397252.91,
@@ -15665,6 +15700,157 @@
    "twitter_handle": "dsimemecoin",
    "n_socials": 2,
    "desc_len": 0,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.000273
+  },
+  {
+   "address": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+   "symbol": "TAPP",
+   "name": "tapp",
+   "description": "",
+   "entry_price": 0.0002828,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798219294.9256423,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 35699,
+   "volume_24h": 523577.73,
+   "change_1h_pct": 974,
+   "change_6h_pct": 974,
+   "change_24h_pct": 974,
+   "buys_24h": 9016,
+   "sells_24h": 7851,
+   "age_hours": 0.7,
+   "fdv": 282345,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "use_tapp",
+   "n_socials": 2,
+   "desc_len": 0,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump",
+   "symbol": "CATMAS",
+   "name": "CatMas",
+   "description": "A tiny Santa kitten hid presents in the snowy pines. Follow the pawprints, shake the gift boxes, and see what Cat Mas left under the trees.",
+   "entry_price": 0.0004483,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798219294.9256513,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 45805.25,
+   "volume_24h": 507644.04,
+   "change_1h_pct": 47.08,
+   "change_6h_pct": 37650,
+   "change_24h_pct": 37650,
+   "buys_24h": 9187,
+   "sells_24h": 1330,
+   "age_hours": 94.8,
+   "fdv": 448348,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "catmascoinsol",
+   "n_socials": 2,
+   "desc_len": 139,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump",
+   "symbol": "Pumpmas",
+   "name": "Merry Pumpmas",
+   "description": "Merry Pumpmas",
+   "entry_price": 0.0001543,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798219294.9256568,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 25750.35,
+   "volume_24h": 323197.75,
+   "change_1h_pct": 110,
+   "change_6h_pct": 507,
+   "change_24h_pct": 507,
+   "buys_24h": 18890,
+   "sells_24h": 9988,
+   "age_hours": 2.0,
+   "fdv": 154318,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "pumpfun",
+   "n_socials": 1,
+   "desc_len": 13,
    "narrative_category": null,
    "narrative_coherence": null,
    "narrative_copycat": null,

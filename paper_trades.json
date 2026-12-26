@@ -15866,11 +15866,12 @@
    "entry_price": 0.0004483,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798219294.9256513,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "boosts_latest",
    "liquidity": 45805.25,
@@ -15910,7 +15911,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.56e-06
+   "last_price": 1.375e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.375e-06,
+   "closed": 1798328055.3470354
   },
   {
    "address": "9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump",
@@ -15920,11 +15924,12 @@
    "entry_price": 0.0001543,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798219294.9256568,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 25750.35,
@@ -15963,7 +15968,11 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "return_pct": -100.0,
+   "exit_price": null,
+   "closed": 1798328055.3470354,
+   "note": "no price found; counted as total loss"
   },
   {
    "address": "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump",
@@ -15973,11 +15982,12 @@
    "entry_price": 0.0002745,
    "group": "random",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798236547.4089117,
    "snaps": {
     "1h": -15.93,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 53795.76,
@@ -16017,7 +16027,10 @@
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.000239
+   "last_price": 1.346e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.346e-06,
+   "closed": 1798328055.3470354
   },
   {
    "address": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
@@ -16027,11 +16040,12 @@
    "entry_price": 0.0002663,
    "group": "random",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798236547.4089303,
    "snaps": {
     "1h": -14.38,
-    "6h": 32.86
+    "6h": 32.86,
+    "24h": -23.5
    },
    "source": "profile_updates",
    "liquidity": 40596.31,
@@ -16071,7 +16085,10 @@
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002521
+   "last_price": 0.0002117,
+   "return_pct": -23.5,
+   "exit_price": 0.0002117,
+   "closed": 1798328055.3470354
   },
   {
    "address": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
@@ -16081,11 +16098,12 @@
    "entry_price": 1.94,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1798236547.408942,
    "snaps": {
     "1h": -5.06,
-    "6h": 0.49
+    "6h": 0.49,
+    "24h": -28.77
    },
    "source": "boosts_latest",
    "liquidity": 103198.81,
@@ -16123,7 +16141,10 @@
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.57
+   "last_price": 1.44,
+   "return_pct": -28.77,
+   "exit_price": 1.44,
+   "closed": 1798328055.3470354
   },
   {
    "address": "BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump",
@@ -16133,11 +16154,12 @@
    "entry_price": 0.0001934,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798236547.4089513,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 29260.67,
@@ -16180,7 +16202,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.236e-06
+   "last_price": 1.279e-06,
+   "return_pct": -100.0,
+   "exit_price": 1.279e-06,
+   "closed": 1798328055.3470354
   },
   {
    "address": "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump",
@@ -16234,7 +16259,7 @@
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 2.361e-05
+   "last_price": 3.096e-05
   },
   {
    "address": "B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump",
@@ -16288,7 +16313,7 @@
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.432e-06
+   "last_price": 1.324e-06
   },
   {
    "address": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
@@ -16341,7 +16366,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 1.291e-06
   },
   {
    "address": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
@@ -16396,7 +16422,7 @@
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 6.353e-05
+   "last_price": 8.797e-05
   },
   {
    "address": "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech",
@@ -16409,7 +16435,8 @@
    "status": "open",
    "opened": 1798299510.3666606,
    "snaps": {
-    "1h": 224.68
+    "1h": 224.68,
+    "6h": 120.74
    },
    "source": "profiles",
    "liquidity": 31073.12,
@@ -16449,7 +16476,7 @@
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002686
+   "last_price": 0.0001834
   },
   {
    "address": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
@@ -16462,7 +16489,8 @@
    "status": "open",
    "opened": 1798299510.3666792,
    "snaps": {
-    "1h": -31.36
+    "1h": -31.36,
+    "6h": -51.01
    },
    "source": "profile_updates",
    "liquidity": 27866.68,
@@ -16502,7 +16530,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001013
+   "last_price": 7.352e-05
   },
   {
    "address": "Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump",
@@ -16514,7 +16542,9 @@
    "picked": true,
    "status": "open",
    "opened": 1798315399.8208332,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0
+   },
    "source": "profiles",
    "liquidity": 26180.1,
    "volume_24h": 398212.56,
@@ -16552,7 +16582,8 @@
    "strategy_rules": [],
    "strategy_gen": 1798306596.8072915,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 1.197e-06
   },
   {
    "address": "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump",
@@ -16564,7 +16595,9 @@
    "picked": false,
    "status": "open",
    "opened": 1798315399.8208532,
-   "snaps": {},
+   "snaps": {
+    "1h": 53.94
+   },
    "source": "profiles",
    "liquidity": 77457.05,
    "volume_24h": 752074.53,
@@ -16586,6 +16619,208 @@
    "twitter_handle": "zantmemecoin",
    "n_socials": 2,
    "desc_len": 43,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0008065
+  },
+  {
+   "address": "HXfBbBtH3UDrAp1wkd23JXwrqW8EaAo8Vgh9aG17pump",
+   "symbol": "BELIEVE",
+   "name": "Believe In $1",
+   "description": "Believe In $1. One dollar, one dream, and a community that refuses to stop believing. No doubts, just conviction on Solana.",
+   "entry_price": 0.0002655,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1798328062.087043,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 33756.1,
+   "volume_24h": 660185.47,
+   "change_1h_pct": 11.27,
+   "change_6h_pct": 261,
+   "change_24h_pct": 261,
+   "buys_24h": 12330,
+   "sells_24h": 3272,
+   "age_hours": 1.5,
+   "fdv": 265517,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.976,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "believe_in_1dol",
+   "n_socials": 2,
+   "desc_len": 123,
+   "narrative_category": "other",
+   "narrative_coherence": 3,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "generic_text",
+    "hype_only"
+   ],
+   "n_flags": 2,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798306596.8072915,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump",
+   "symbol": "$1T",
+   "name": "$1 Trillion Dollar",
+   "description": "",
+   "entry_price": 0.0006847,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798328062.0870597,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 55438.84,
+   "volume_24h": 1169341.18,
+   "change_1h_pct": 726,
+   "change_6h_pct": 726,
+   "change_24h_pct": 726,
+   "buys_24h": 13745,
+   "sells_24h": 5853,
+   "age_hours": 0.8,
+   "fdv": 684695,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "onetrillions",
+   "n_socials": 2,
+   "desc_len": 0,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump",
+   "symbol": "1SOL",
+   "name": "just buy 1SOL worth of this coin",
+   "description": "bro i've been pointing at this for 3 hours and my arm is numb. just buy 1 sol worth \ud83d\udc46 $1SOL",
+   "entry_price": 0.001861,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798328062.0870678,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 91234.21,
+   "volume_24h": 920436.68,
+   "change_1h_pct": 727,
+   "change_6h_pct": 2624,
+   "change_24h_pct": 2624,
+   "buys_24h": 12057,
+   "sells_24h": 7223,
+   "age_hours": 1.1,
+   "fdv": 1861175,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "justbuy1solz",
+   "n_socials": 2,
+   "desc_len": 91,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump",
+   "symbol": "$1PILLY",
+   "name": "One Dollar Pilly",
+   "description": "Pumpfun Just printed the new Dollar $1PILLY on solana",
+   "entry_price": 0.0006996,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798328062.0870736,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 55108.85,
+   "volume_24h": 636652.34,
+   "change_1h_pct": 52.79,
+   "change_6h_pct": 2456,
+   "change_24h_pct": 2456,
+   "buys_24h": 36183,
+   "sells_24h": 14140,
+   "age_hours": 2.0,
+   "fdv": 699500,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "pillythepilly",
+   "n_socials": 2,
+   "desc_len": 53,
    "narrative_category": null,
    "narrative_coherence": null,
    "narrative_copycat": null,

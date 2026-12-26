@@ -15808,11 +15808,12 @@
    "entry_price": 0.0002828,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798219294.9256423,
    "snaps": {
     "1h": 184.98,
-    "6h": 244.31
+    "6h": 244.31,
+    "24h": 178.01
    },
    "source": "profiles",
    "liquidity": 35699,
@@ -15852,7 +15853,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0008595
+   "last_price": 0.0007947,
+   "return_pct": 178.01,
+   "exit_price": 0.0007947,
+   "closed": 1798315393.871253
   },
   {
    "address": "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump",
@@ -16067,7 +16071,7 @@
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0003606
+   "last_price": 0.0002521
   },
   {
    "address": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
@@ -16119,7 +16123,7 @@
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.96
+   "last_price": 1.57
   },
   {
    "address": "BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump",
@@ -16230,7 +16234,7 @@
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 3.8e-05
+   "last_price": 2.361e-05
   },
   {
    "address": "B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump",
@@ -16284,7 +16288,7 @@
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.28e-06
+   "last_price": 1.432e-06
   },
   {
    "address": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
@@ -16392,7 +16396,7 @@
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001224
+   "last_price": 6.353e-05
   },
   {
    "address": "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech",
@@ -16404,7 +16408,9 @@
    "picked": true,
    "status": "open",
    "opened": 1798299510.3666606,
-   "snaps": {},
+   "snaps": {
+    "1h": 224.68
+   },
    "source": "profiles",
    "liquidity": 31073.12,
    "volume_24h": 303470.76,
@@ -16442,7 +16448,8 @@
    "strategy_rules": [],
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.0002686
   },
   {
    "address": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
@@ -16454,7 +16461,9 @@
    "picked": false,
    "status": "open",
    "opened": 1798299510.3666792,
-   "snaps": {},
+   "snaps": {
+    "1h": -31.36
+   },
    "source": "profile_updates",
    "liquidity": 27866.68,
    "volume_24h": 2300172.25,
@@ -16486,6 +16495,107 @@
    "x_age_days": null,
    "reject_reasons": [
     "falling fast"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0001013
+  },
+  {
+   "address": "Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump",
+   "symbol": "TELEPAD",
+   "name": "TELEPAD",
+   "description": "step on the ring, skip the runway. crystal plane only teleports straight up",
+   "entry_price": 0.0001631,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1798315399.8208332,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 26180.1,
+   "volume_24h": 398212.56,
+   "change_1h_pct": 201,
+   "change_6h_pct": 201,
+   "change_24h_pct": 201,
+   "buys_24h": 10537,
+   "sells_24h": 2642,
+   "age_hours": 0.6,
+   "fdv": 163080,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.974,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "thetelepadz",
+   "n_socials": 2,
+   "desc_len": 75,
+   "narrative_category": "gaming",
+   "narrative_coherence": 3,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "hype_only"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798306596.8072915,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump",
+   "symbol": "ZANT",
+   "name": "Anonymous Ant",
+   "description": "Anon ant. bag on, head down, keep marching.",
+   "entry_price": 0.0005139,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798315399.8208532,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 77457.05,
+   "volume_24h": 752074.53,
+   "change_1h_pct": 131,
+   "change_6h_pct": 1111,
+   "change_24h_pct": 1111,
+   "buys_24h": 14457,
+   "sells_24h": 8176,
+   "age_hours": 1.8,
+   "fdv": 513645,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "zantmemecoin",
+   "n_socials": 2,
+   "desc_len": 43,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
    ],
    "safe_core": false,
    "strategy_matched": null,

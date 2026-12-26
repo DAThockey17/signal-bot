@@ -15040,11 +15040,12 @@
    "entry_price": 0.0002679,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798152273.1308427,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 34679.61,
@@ -15084,7 +15085,11 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.362e-06
+   "last_price": 1.362e-06,
+   "return_pct": -100.0,
+   "exit_price": null,
+   "closed": 1798252547.824427,
+   "note": "no price found; counted as total loss"
   },
   {
    "address": "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump",
@@ -15094,11 +15099,12 @@
    "entry_price": 0.0007955,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798152273.1308527,
    "snaps": {
     "1h": -15.39,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 60131.83,
@@ -15138,7 +15144,11 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.73e-06
+   "last_price": 1.73e-06,
+   "return_pct": -100.0,
+   "exit_price": null,
+   "closed": 1798252547.824427,
+   "note": "no price found; counted as total loss"
   },
   {
    "address": "6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH",
@@ -15148,11 +15158,12 @@
    "entry_price": 8.603e-05,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798152273.130858,
    "snaps": {
     "1h": -1.05,
-    "6h": -11.38
+    "6h": -11.38,
+    "24h": -0.8
    },
    "source": "profile_updates",
    "liquidity": 25351.86,
@@ -15192,7 +15203,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 9.163e-05
+   "last_price": 8.792e-05,
+   "return_pct": -0.8,
+   "exit_price": 8.792e-05,
+   "closed": 1798252547.824427
   },
   {
    "address": "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump",
@@ -15202,11 +15216,12 @@
    "entry_price": 0.0003489,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798152273.130862,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 71574.08,
@@ -15246,7 +15261,11 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.778e-06
+   "last_price": 1.778e-06,
+   "return_pct": -100.0,
+   "exit_price": null,
+   "closed": 1798252547.824427,
+   "note": "no price found; counted as total loss"
   },
   {
    "address": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
@@ -15304,7 +15323,7 @@
    "strategy_gen": 1798137466.31001,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 5.93e-05
+   "last_price": 5.779e-05
   },
   {
    "address": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
@@ -15464,7 +15483,7 @@
    "strategy_gen": 1798137466.31001,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0008703
+   "last_price": 0.001479
   },
   {
    "address": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
@@ -15516,7 +15535,7 @@
    "strategy_gen": 1798137466.31001,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001802
+   "last_price": 0.0001369
   },
   {
    "address": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
@@ -15571,7 +15590,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.001882
+   "last_price": 0.001284
   },
   {
    "address": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump",
@@ -15628,7 +15647,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.929e-06
+   "last_price": 1.769e-06
   },
   {
    "address": "4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump",
@@ -15685,7 +15704,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.293e-06
+   "last_price": 1.251e-06
   },
   {
    "address": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
@@ -15752,7 +15771,8 @@
    "status": "open",
    "opened": 1798219294.9256423,
    "snaps": {
-    "1h": 184.98
+    "1h": 184.98,
+    "6h": 244.31
    },
    "source": "profiles",
    "liquidity": 35699,
@@ -15792,7 +15812,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0008144
+   "last_price": 0.0009822
   },
   {
    "address": "AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump",
@@ -15805,7 +15825,8 @@
    "status": "open",
    "opened": 1798219294.9256513,
    "snaps": {
-    "1h": -100.0
+    "1h": -100.0,
+    "6h": -100.0
    },
    "source": "boosts_latest",
    "liquidity": 45805.25,
@@ -15845,7 +15866,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.57e-06
+   "last_price": 1.797e-06
   },
   {
    "address": "9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump",
@@ -15858,7 +15879,8 @@
    "status": "open",
    "opened": 1798219294.9256568,
    "snaps": {
-    "1h": -100.0
+    "1h": -100.0,
+    "6h": -100.0
    },
    "source": "profiles",
    "liquidity": 25750.35,
@@ -15909,7 +15931,9 @@
    "picked": false,
    "status": "open",
    "opened": 1798236547.4089117,
-   "snaps": {},
+   "snaps": {
+    "1h": -15.93
+   },
    "source": "profiles",
    "liquidity": 53795.76,
    "volume_24h": 613444.81,
@@ -15947,7 +15971,8 @@
    "strategy_rules": [],
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.000239
   },
   {
    "address": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
@@ -15959,7 +15984,9 @@
    "picked": false,
    "status": "open",
    "opened": 1798236547.4089303,
-   "snaps": {},
+   "snaps": {
+    "1h": -14.38
+   },
    "source": "profile_updates",
    "liquidity": 40596.31,
    "volume_24h": 196075.82,
@@ -15997,7 +16024,8 @@
    "strategy_rules": [],
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.000236
   },
   {
    "address": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
@@ -16009,7 +16037,9 @@
    "picked": true,
    "status": "open",
    "opened": 1798236547.408942,
-   "snaps": {},
+   "snaps": {
+    "1h": -5.06
+   },
    "source": "boosts_latest",
    "liquidity": 103198.81,
    "volume_24h": 118800.24,
@@ -16045,7 +16075,8 @@
    "strategy_rules": [],
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 1.9
   },
   {
    "address": "BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump",
@@ -16057,7 +16088,9 @@
    "picked": false,
    "status": "open",
    "opened": 1798236547.4089513,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0
+   },
    "source": "profiles",
    "liquidity": 29260.67,
    "volume_24h": 646152.36,
@@ -16092,6 +16125,157 @@
    "reject_reasons": [
     "RugCheck: Creator history of rugged tokens",
     "RugCheck score high"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 1.256e-06
+  },
+  {
+   "address": "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump",
+   "symbol": "PEPE++",
+   "name": "Pepe++",
+   "description": "",
+   "entry_price": 0.000199,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1798252562.106679,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 40541.59,
+   "volume_24h": 1177662.41,
+   "change_1h_pct": 25.52,
+   "change_6h_pct": 338,
+   "change_24h_pct": 338,
+   "buys_24h": 17192,
+   "sells_24h": 12163,
+   "age_hours": 2.4,
+   "fdv": 199058,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.986,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "elonmusk",
+   "n_socials": 1,
+   "desc_len": 0,
+   "narrative_category": "internet_meme",
+   "narrative_coherence": 1,
+   "narrative_copycat": 1,
+   "narrative_flags": [
+    "no_description"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798223902.189331,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump",
+   "symbol": "Pepe++",
+   "name": "Pepe++",
+   "description": "",
+   "entry_price": 0.0002456,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1798252562.106696,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 50880.65,
+   "volume_24h": 1046007.13,
+   "change_1h_pct": 46.28,
+   "change_6h_pct": 303,
+   "change_24h_pct": 303,
+   "buys_24h": 19812,
+   "sells_24h": 9280,
+   "age_hours": 1.5,
+   "fdv": 245681,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.977,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "elonmusk",
+   "n_socials": 1,
+   "desc_len": 0,
+   "narrative_category": "internet_meme",
+   "narrative_coherence": 1,
+   "narrative_copycat": 1,
+   "narrative_flags": [
+    "no_description"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798223902.189331,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
+   "symbol": "JellyStocks",
+   "name": "JellyStocks",
+   "description": "no spine, no stop loss. five tentacles all pointing straight up the order book",
+   "entry_price": 0.000875,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798252562.1067057,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 68295.65,
+   "volume_24h": 784604.12,
+   "change_1h_pct": 56.62,
+   "change_6h_pct": 1580,
+   "change_24h_pct": 1580,
+   "buys_24h": 15269,
+   "sells_24h": 7019,
+   "age_hours": 1.2,
+   "fdv": 875062,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "thejellystockz",
+   "n_socials": 2,
+   "desc_len": 78,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
    ],
    "safe_core": false,
    "strategy_matched": null,

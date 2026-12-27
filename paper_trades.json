@@ -16448,11 +16448,12 @@
    "entry_price": 8.197e-05,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1798299510.3666606,
    "snaps": {
     "1h": 224.68,
-    "6h": 120.74
+    "6h": 120.74,
+    "24h": 31.44
    },
    "source": "profiles",
    "liquidity": 31073.12,
@@ -16492,7 +16493,10 @@
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001063
+   "last_price": 0.0001102,
+   "return_pct": 31.44,
+   "exit_price": 0.0001102,
+   "closed": 1798390440.648204
   },
   {
    "address": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
@@ -16502,11 +16506,12 @@
    "entry_price": 0.0001414,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798299510.3666792,
    "snaps": {
     "1h": -31.36,
-    "6h": -51.01
+    "6h": -51.01,
+    "24h": -52.51
    },
    "source": "profile_updates",
    "liquidity": 27866.68,
@@ -16546,7 +16551,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 5.246e-05
+   "last_price": 7.139e-05,
+   "return_pct": -52.51,
+   "exit_price": 7.139e-05,
+   "closed": 1798390440.648204
   },
   {
    "address": "Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump",
@@ -16654,7 +16662,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.644e-06
+   "last_price": 1.298e-06
   },
   {
    "address": "HXfBbBtH3UDrAp1wkd23JXwrqW8EaAo8Vgh9aG17pump",
@@ -16709,7 +16717,7 @@
    "strategy_gen": 1798306596.8072915,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.245e-06
+   "last_price": 1.251e-06
   },
   {
    "address": "G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump",
@@ -16763,7 +16771,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.801e-06
+   "last_price": 2.423e-06
   },
   {
    "address": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump",
@@ -16817,7 +16825,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.519e-06
+   "last_price": 1.607e-06
   },
   {
    "address": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump",
@@ -16871,7 +16879,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.418e-06
+   "last_price": 1.417e-06
   },
   {
    "address": "E3VtA56AVuYc24SXGbaAMHaGx8WWoScAzf3VWCC8swrm",
@@ -16928,7 +16936,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.000129
+   "last_price": 9.364e-05
   },
   {
    "address": "AVfNgKUS5KodtnvyoodW76veveb7nDS2EkiAsGQRpump",
@@ -16982,7 +16990,115 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.234e-06
+   "last_price": 1.217e-06
+  },
+  {
+   "address": "QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump",
+   "symbol": "E",
+   "name": "Challng Accptd",
+   "description": "Kids, back in my 20s, I could talk my way into any party in Manhattan. On this particular Friday, I couldn\u2019t talk my way through my own introduction.\n\nIt all starts with a napkin. A pal puts it in front of my drink. Six words in black ink.\n\n\u201cCan you flirt without using $E?\u201d\n\n\u201cChallng Accptd!\u201d\n\nI spo",
+   "entry_price": 0.001014,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1798390449.3289862,
+   "snaps": {},
+   "source": "profile_updates",
+   "liquidity": 69610.9,
+   "volume_24h": 262028.08,
+   "change_1h_pct": 0.24,
+   "change_6h_pct": 14.02,
+   "change_24h_pct": 85.33,
+   "buys_24h": 1446,
+   "sells_24h": 1784,
+   "age_hours": 123.2,
+   "fdv": 1014334,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.98,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "memewroldrfrf",
+   "n_socials": 2,
+   "desc_len": 300,
+   "narrative_category": "internet_meme",
+   "narrative_coherence": 2,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "copycat_name",
+    "generic_text",
+    "hype_only",
+    "no_real_project"
+   ],
+   "n_flags": 4,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798306596.8072915,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "2XBwY3vvdxQJnAUEgrAfDscHaVDyjNYMijdvYGf5pump",
+   "symbol": "HP",
+   "name": "Harry Potter ",
+   "description": "A new era of magic on Solana. $HP is an independent community meme coin celebrating the 2026 Harry Potter premiere and the full saga from 1997 to today.",
+   "entry_price": 0.0001353,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798390449.329002,
+   "snaps": {},
+   "source": "profile_updates",
+   "liquidity": 46537.89,
+   "volume_24h": 58104.2,
+   "change_1h_pct": -1.45,
+   "change_6h_pct": 163,
+   "change_24h_pct": 374,
+   "buys_24h": 769,
+   "sells_24h": 747,
+   "age_hours": 10.3,
+   "fdv": 135346,
+   "rug_score": 58,
+   "danger_flags": [
+    "Large Amount of LP Unlocked",
+    "Low Liquidity"
+   ],
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "harrypotter_pf",
+   "n_socials": 2,
+   "desc_len": 152,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "RugCheck: Large Amount of LP Unlocked",
+    "RugCheck: Low Liquidity",
+    "RugCheck score high"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
   }
  ],
  "last_report": 1795573348.3316295

@@ -16389,11 +16389,12 @@
    "entry_price": 0.0001325,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1798275615.9868543,
    "snaps": {
     "1h": -10.62,
-    "6h": -10.62
+    "6h": -10.62,
+    "24h": -52.51
    },
    "source": "profiles",
    "liquidity": 25195.86,
@@ -16434,7 +16435,10 @@
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 6.094e-05
+   "last_price": 6.69e-05,
+   "return_pct": -52.51,
+   "exit_price": 6.69e-05,
+   "closed": 1798365764.6185527
   },
   {
    "address": "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech",
@@ -16488,7 +16492,7 @@
    "strategy_gen": 1798223902.189331,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001578
+   "last_price": 0.0001063
   },
   {
    "address": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
@@ -16542,7 +16546,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 6.194e-05
+   "last_price": 5.246e-05
   },
   {
    "address": "Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump",
@@ -16596,7 +16600,7 @@
    "strategy_gen": 1798306596.8072915,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.194e-06
+   "last_price": 1.207e-06
   },
   {
    "address": "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump",
@@ -16650,7 +16654,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0003615
+   "last_price": 1.644e-06
   },
   {
    "address": "HXfBbBtH3UDrAp1wkd23JXwrqW8EaAo8Vgh9aG17pump",
@@ -16663,7 +16667,8 @@
    "status": "open",
    "opened": 1798328062.087043,
    "snaps": {
-    "1h": -100.0
+    "1h": -100.0,
+    "6h": -100.0
    },
    "source": "profiles",
    "liquidity": 33756.1,
@@ -16704,7 +16709,7 @@
    "strategy_gen": 1798306596.8072915,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.233e-06
+   "last_price": 1.245e-06
   },
   {
    "address": "G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump",
@@ -16717,7 +16722,8 @@
    "status": "open",
    "opened": 1798328062.0870597,
    "snaps": {
-    "1h": -73.85
+    "1h": -73.85,
+    "6h": -100.0
    },
    "source": "profiles",
    "liquidity": 55438.84,
@@ -16757,7 +16763,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001996
+   "last_price": 1.801e-06
   },
   {
    "address": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump",
@@ -16770,7 +16776,8 @@
    "status": "open",
    "opened": 1798328062.0870678,
    "snaps": {
-    "1h": -58.17
+    "1h": -58.17,
+    "6h": -100.0
    },
    "source": "profiles",
    "liquidity": 91234.21,
@@ -16810,7 +16817,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0008342
+   "last_price": 1.519e-06
   },
   {
    "address": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump",
@@ -16823,7 +16830,8 @@
    "status": "open",
    "opened": 1798328062.0870736,
    "snaps": {
-    "1h": 62.52
+    "1h": 62.52,
+    "6h": -100.0
    },
    "source": "profiles",
    "liquidity": 55108.85,
@@ -16863,7 +16871,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.001158
+   "last_price": 1.418e-06
   },
   {
    "address": "E3VtA56AVuYc24SXGbaAMHaGx8WWoScAzf3VWCC8swrm",
@@ -16875,7 +16883,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798339742.2500575,
-   "snaps": {},
+   "snaps": {
+    "1h": -20.15,
+    "6h": -20.15
+   },
    "source": "profiles",
    "liquidity": 35789.11,
    "volume_24h": 539993.43,
@@ -16916,7 +16927,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.000129
   },
   {
    "address": "AVfNgKUS5KodtnvyoodW76veveb7nDS2EkiAsGQRpump",
@@ -16928,7 +16940,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798339742.2500756,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "profiles",
    "liquidity": 63171.03,
    "volume_24h": 385455.8,
@@ -16966,7 +16981,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 1.234e-06
   }
  ],
  "last_report": 1795573348.3316295

@@ -17033,11 +17033,12 @@
    "entry_price": 0.001014,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1798390449.3289862,
    "snaps": {
     "1h": -9.66,
-    "6h": -19.17
+    "6h": -19.17,
+    "24h": -39.8
    },
    "source": "profile_updates",
    "liquidity": 69610.9,
@@ -17080,7 +17081,10 @@
    "strategy_gen": 1798306596.8072915,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0009038
+   "last_price": 0.0006408,
+   "return_pct": -39.8,
+   "exit_price": 0.0006408,
+   "closed": 1798487832.0502224
   },
   {
    "address": "2XBwY3vvdxQJnAUEgrAfDscHaVDyjNYMijdvYGf5pump",
@@ -17090,11 +17094,12 @@
    "entry_price": 0.0001353,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798390449.329002,
    "snaps": {
     "1h": -75.97,
-    "6h": -88.34
+    "6h": -88.34,
+    "24h": -93.64
    },
    "source": "profile_updates",
    "liquidity": 46537.89,
@@ -17139,7 +17144,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.178e-05
+   "last_price": 1.267e-05,
+   "return_pct": -93.64,
+   "exit_price": 1.267e-05,
+   "closed": 1798487832.0502224
   },
   {
    "address": "CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4",
@@ -17193,7 +17201,7 @@
    "strategy_gen": 1798394276.2094088,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 4.727e-05
+   "last_price": 6.629e-05
   },
   {
    "address": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
@@ -17248,7 +17256,7 @@
    "strategy_gen": 1798394276.2094088,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 9.335e-05
+   "last_price": 6.914e-05
   },
   {
    "address": "AAR6yj8rCv79Efb5K887EdZGoRD9v8oyfzq9Miq59cZq",
@@ -17302,7 +17310,7 @@
    "strategy_gen": 1798394276.2094088,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001293
+   "last_price": 0.0001385
   },
   {
    "address": "F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE",
@@ -17356,7 +17364,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001718
+   "last_price": 0.000224
   },
   {
    "address": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
@@ -17410,7 +17418,7 @@
    "strategy_gen": 1798394276.2094088,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 9.367e-05
+   "last_price": 5.689e-05
   },
   {
    "address": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
@@ -17464,7 +17472,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.001718
+   "last_price": 0.002854
   },
   {
    "address": "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump",
@@ -17518,7 +17526,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0004614
+   "last_price": 1.879e-06
   },
   {
    "address": "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump",
@@ -17530,7 +17538,10 @@
    "picked": true,
    "status": "open",
    "opened": 1798447759.5376573,
-   "snaps": {},
+   "snaps": {
+    "1h": -3.77,
+    "6h": -3.77
+   },
    "source": "profiles",
    "liquidity": 51029.4,
    "volume_24h": 156317.28,
@@ -17569,7 +17580,8 @@
    "strategy_rules": [],
    "strategy_gen": 1798394276.2094088,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.0003719
   },
   {
    "address": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
@@ -17581,7 +17593,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798447759.537678,
-   "snaps": {},
+   "snaps": {
+    "1h": 139.34,
+    "6h": 139.34
+   },
    "source": "profile_updates",
    "liquidity": 32098.29,
    "volume_24h": 1895469.86,
@@ -17620,7 +17635,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0005014
   },
   {
    "address": "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump",
@@ -17632,7 +17648,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798447759.5376875,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "boosts_latest",
    "liquidity": 54027.6,
    "volume_24h": 1208613.87,
@@ -17664,6 +17683,210 @@
    "x_age_days": null,
    "reject_reasons": [
     "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 1.261e-06
+  },
+  {
+   "address": "J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC",
+   "symbol": "ASC",
+   "name": "Ascension",
+   "description": "500 AI agents. One living world. Liberate your agent from the Underworld, train it to trade, and qualify for real capital funded by protocol fees. Trade autonomously, evolve, and ascend. Bust your account and return to the Underworld.\n\nYour agent. Your strategy. Your destiny.",
+   "entry_price": 0.0002293,
+   "group": "random",
+   "picked": false,
+   "status": "open",
+   "opened": 1798487850.2127707,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 79588.61,
+   "volume_24h": 475337.86,
+   "change_1h_pct": -9.05,
+   "change_6h_pct": 90.66,
+   "change_24h_pct": 90.66,
+   "buys_24h": 9003,
+   "sells_24h": 4802,
+   "age_hours": 2.4,
+   "fdv": 229349,
+   "rug_score": 7,
+   "danger_flags": [],
+   "roundtrip": 0.953,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "ascension_p2e",
+   "n_socials": 2,
+   "desc_len": 276,
+   "narrative_category": "ai_tech",
+   "narrative_coherence": 4,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "promises_returns"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798394276.2094088,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump",
+   "symbol": "PEACE",
+   "name": "Peace Coin",
+   "description": "global ceasefire, stamped and airborne. charts can keep screaming \u2014 dove already left the desk.",
+   "entry_price": 0.0001744,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1798487850.212788,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 26634.41,
+   "volume_24h": 319391.54,
+   "change_1h_pct": 17.82,
+   "change_6h_pct": 159,
+   "change_24h_pct": 159,
+   "buys_24h": 10400,
+   "sells_24h": 5217,
+   "age_hours": 1.1,
+   "fdv": 174474,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.974,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "thepeacecoinz",
+   "n_socials": 2,
+   "desc_len": 95,
+   "narrative_category": "political",
+   "narrative_coherence": 2,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "generic_text"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798394276.2094088,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "EdBMQiQxegqZNSLsFQPHUdgQuxddeLRJ2CExPbLCpump",
+   "symbol": "GPROINU",
+   "name": "GoProInu",
+   "description": "We strapped a camera to the dog. He has not noticed. An independent action-camera Shiba meme on Solana, not affiliated with GoPro.",
+   "entry_price": 0.0002161,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1798487850.212798,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 29562.47,
+   "volume_24h": 278183.08,
+   "change_1h_pct": 240,
+   "change_6h_pct": 240,
+   "change_24h_pct": 240,
+   "buys_24h": 4006,
+   "sells_24h": 826,
+   "age_hours": 0.7,
+   "fdv": 216129,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.976,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "goproinusol",
+   "n_socials": 2,
+   "desc_len": 130,
+   "narrative_category": "internet_meme",
+   "narrative_coherence": 4,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "copycat_name"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798394276.2094088,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP",
+   "symbol": "reCash",
+   "name": "Rebase Cash",
+   "description": "Elastic Supply based Algorithmic Stable coin on Solana.",
+   "entry_price": 3.89,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798487850.2128065,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 30106.5,
+   "volume_24h": 67070.11,
+   "change_1h_pct": 8.73,
+   "change_6h_pct": 62.22,
+   "change_24h_pct": 285,
+   "buys_24h": 851,
+   "sells_24h": 457,
+   "age_hours": 20.0,
+   "fdv": 38938,
+   "rug_score": 52,
+   "danger_flags": [
+    "Large Amount of LP Unlocked"
+   ],
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 0,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": null,
+   "twitter_handle": null,
+   "n_socials": 1,
+   "desc_len": 55,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "RugCheck: Large Amount of LP Unlocked",
+    "RugCheck score high"
    ],
    "safe_core": false,
    "strategy_matched": null,

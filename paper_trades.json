@@ -16913,11 +16913,12 @@
    "entry_price": 0.0001557,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798339742.2500575,
    "snaps": {
     "1h": -20.15,
-    "6h": -20.15
+    "6h": -20.15,
+    "24h": -44.84
    },
    "source": "profiles",
    "liquidity": 35789.11,
@@ -16960,7 +16961,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001082
+   "last_price": 9.056e-05,
+   "return_pct": -44.84,
+   "exit_price": 9.056e-05,
+   "closed": 1798447754.0245087
   },
   {
    "address": "AVfNgKUS5KodtnvyoodW76veveb7nDS2EkiAsGQRpump",
@@ -16970,11 +16974,12 @@
    "entry_price": 0.000345,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798339742.2500756,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -100.0
    },
    "source": "profiles",
    "liquidity": 63171.03,
@@ -17014,7 +17019,11 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.188e-06
+   "last_price": 1.188e-06,
+   "return_pct": -100.0,
+   "exit_price": null,
+   "closed": 1798447754.0245087,
+   "note": "no price found; counted as total loss"
   },
   {
    "address": "QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump",
@@ -17071,7 +17080,7 @@
    "strategy_gen": 1798306596.8072915,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.00085
+   "last_price": 0.0009038
   },
   {
    "address": "2XBwY3vvdxQJnAUEgrAfDscHaVDyjNYMijdvYGf5pump",
@@ -17130,7 +17139,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.983e-05
+   "last_price": 1.178e-05
   },
   {
    "address": "CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4",
@@ -17143,7 +17152,8 @@
    "status": "open",
    "opened": 1798406545.8110871,
    "snaps": {
-    "1h": 3.32
+    "1h": 3.32,
+    "6h": -57.72
    },
    "source": "profiles",
    "liquidity": 27095.44,
@@ -17183,7 +17193,7 @@
    "strategy_gen": 1798394276.2094088,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.000111
+   "last_price": 4.727e-05
   },
   {
    "address": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
@@ -17196,7 +17206,8 @@
    "status": "open",
    "opened": 1798406545.8111038,
    "snaps": {
-    "1h": 17.98
+    "1h": 17.98,
+    "6h": -1.53
    },
    "source": "boosts_latest",
    "liquidity": 25097.46,
@@ -17237,7 +17248,7 @@
    "strategy_gen": 1798394276.2094088,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001113
+   "last_price": 9.335e-05
   },
   {
    "address": "AAR6yj8rCv79Efb5K887EdZGoRD9v8oyfzq9Miq59cZq",
@@ -17250,7 +17261,8 @@
    "status": "open",
    "opened": 1798406545.8111129,
    "snaps": {
-    "1h": -19.96
+    "1h": -19.96,
+    "6h": -13.15
    },
    "source": "profile_updates",
    "liquidity": 25430.54,
@@ -17290,7 +17302,7 @@
    "strategy_gen": 1798394276.2094088,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001195
+   "last_price": 0.0001293
   },
   {
    "address": "F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE",
@@ -17303,7 +17315,8 @@
    "status": "open",
    "opened": 1798406545.8111212,
    "snaps": {
-    "1h": 54.18
+    "1h": 54.18,
+    "6h": -10.24
    },
    "source": "profiles",
    "liquidity": 30980.57,
@@ -17343,7 +17356,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002911
+   "last_price": 0.0001718
   },
   {
    "address": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
@@ -17355,7 +17368,10 @@
    "picked": true,
    "status": "open",
    "opened": 1798421746.9206083,
-   "snaps": {},
+   "snaps": {
+    "1h": -29.3,
+    "6h": -29.3
+   },
    "source": "profile_updates",
    "liquidity": 25374.86,
    "volume_24h": 898896.98,
@@ -17393,7 +17409,8 @@
    "strategy_rules": [],
    "strategy_gen": 1798394276.2094088,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 9.367e-05
   },
   {
    "address": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
@@ -17405,7 +17422,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798421746.9206283,
-   "snaps": {},
+   "snaps": {
+    "1h": 14.83,
+    "6h": 14.83
+   },
    "source": "profile_updates",
    "liquidity": 81800.61,
    "volume_24h": 1470676.2,
@@ -17443,7 +17463,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.001718
   },
   {
    "address": "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump",
@@ -17455,7 +17476,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798421746.9206355,
-   "snaps": {},
+   "snaps": {
+    "1h": -38.3,
+    "6h": -38.3
+   },
    "source": "profiles",
    "liquidity": 55543.88,
    "volume_24h": 566525.45,
@@ -17477,6 +17501,159 @@
    "twitter_handle": "looksmaxmeme",
    "n_socials": 2,
    "desc_len": 57,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0004614
+  },
+  {
+   "address": "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump",
+   "symbol": "HUSS",
+   "name": "HUSS",
+   "description": "HUSS wasn\u2019t born from a plan to make money. It began with something I created out of love. A TikTok trend that people embraced, made their own, and turned into a family.\n\nThat\u2019s why I believe HUSS deserves your attention: the connection came before the coin.\n\nMost meme coins launch a ticker and then",
+   "entry_price": 0.0003748,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1798447759.5376573,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 51029.4,
+   "volume_24h": 156317.28,
+   "change_1h_pct": 3.02,
+   "change_6h_pct": 1.12,
+   "change_24h_pct": 19.63,
+   "buys_24h": 1444,
+   "sells_24h": 1212,
+   "age_hours": 904.6,
+   "fdv": 361215,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.978,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 1,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "larpniverse",
+   "n_socials": 3,
+   "desc_len": 300,
+   "narrative_category": "internet_meme",
+   "narrative_coherence": 3,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "generic_text",
+    "hype_only"
+   ],
+   "n_flags": 2,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798394276.2094088,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+   "symbol": "2027",
+   "name": "Live Until 2027",
+   "description": "Live Until 2027",
+   "entry_price": 0.0002069,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798447759.537678,
+   "snaps": {},
+   "source": "profile_updates",
+   "liquidity": 32098.29,
+   "volume_24h": 1895469.86,
+   "change_1h_pct": -62.07,
+   "change_6h_pct": 706,
+   "change_24h_pct": 706,
+   "buys_24h": 32770,
+   "sells_24h": 22151,
+   "age_hours": 5.1,
+   "fdv": 206933,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "i",
+   "n_socials": 2,
+   "desc_len": 15,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "falling fast",
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump",
+   "symbol": "RUSHMINE",
+   "name": "RushMine",
+   "description": "bears still looking for the entrance. we already mined the moon",
+   "entry_price": 0.0006501,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798447759.5376875,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 54027.6,
+   "volume_24h": 1208613.87,
+   "change_1h_pct": 2.57,
+   "change_6h_pct": 30.51,
+   "change_24h_pct": 918,
+   "buys_24h": 86167,
+   "sells_24h": 52997,
+   "age_hours": 7.5,
+   "fdv": 650002,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "therushminez",
+   "n_socials": 2,
+   "desc_len": 63,
    "narrative_category": null,
    "narrative_coherence": null,
    "narrative_copycat": null,

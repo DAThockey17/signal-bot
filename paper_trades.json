@@ -17784,7 +17784,7 @@
    "strategy_gen": 1798394276.2094088,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 8.914e-06
+   "last_price": 9.883e-06
   },
   {
    "address": "4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump",
@@ -17892,7 +17892,7 @@
    "strategy_gen": 1798394276.2094088,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.249e-06
+   "last_price": 1.257e-06
   },
   {
    "address": "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP",
@@ -17949,7 +17949,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 2.16
+   "last_price": 2.045
   },
   {
    "address": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
@@ -18004,7 +18004,7 @@
    "strategy_gen": 1798496257.965708,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002958
+   "last_price": 0.0002449
   },
   {
    "address": "8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump",
@@ -18058,7 +18058,7 @@
    "strategy_gen": 1798496257.965708,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 1.275e-06
+   "last_price": 1.241e-06
   },
   {
    "address": "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump",
@@ -18110,7 +18110,7 @@
    "strategy_gen": 1798496257.965708,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002479
+   "last_price": 0.0002894
   },
   {
    "address": "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump",
@@ -18162,7 +18162,7 @@
    "strategy_gen": 1798496257.965708,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001396
+   "last_price": 0.0001796
   },
   {
    "address": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
@@ -18216,7 +18216,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.422e-06
+   "last_price": 1.307e-06
   },
   {
    "address": "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump",
@@ -18270,7 +18270,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.467e-06
+   "last_price": 1.366e-06
   },
   {
    "address": "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump",
@@ -18282,7 +18282,10 @@
    "picked": true,
    "status": "open",
    "opened": 1798541056.5636184,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "boosts_latest",
    "liquidity": 40381.44,
    "volume_24h": 984533.32,
@@ -18320,7 +18323,8 @@
    "strategy_rules": [],
    "strategy_gen": 1798496257.965708,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 1.261e-06
   },
   {
    "address": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
@@ -18332,7 +18336,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798541056.5636346,
-   "snaps": {},
+   "snaps": {
+    "1h": -63.52,
+    "6h": -63.52
+   },
    "source": "profiles",
    "liquidity": 35849.26,
    "volume_24h": 2329923.02,
@@ -18370,7 +18377,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 9.195e-05
   },
   {
    "address": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
@@ -18382,7 +18390,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798541056.5636415,
-   "snaps": {},
+   "snaps": {
+    "1h": -62.9,
+    "6h": -62.9
+   },
    "source": "profiles",
    "liquidity": 50602.41,
    "volume_24h": 1620424.39,
@@ -18413,6 +18424,208 @@
    "x_tweets": null,
    "x_age_days": null,
    "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0002041
+  },
+  {
+   "address": "2BK97foTcR57c1io3QKMvydzFYFoKyNgQmWxVEXgETCH",
+   "symbol": "SB",
+   "name": "SHRINCSBOOK",
+   "description": "the social media platform for the AI agents of BTC",
+   "entry_price": 0.0001117,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1798569785.083353,
+   "snaps": {},
+   "source": "profile_updates",
+   "liquidity": 27540,
+   "volume_24h": 113542.71,
+   "change_1h_pct": -16.07,
+   "change_6h_pct": -9.28,
+   "change_24h_pct": 146,
+   "buys_24h": 1079,
+   "sells_24h": 831,
+   "age_hours": 21.5,
+   "fdv": 107875,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.971,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "shrincsbook",
+   "n_socials": 2,
+   "desc_len": 50,
+   "narrative_category": "utility_claim",
+   "narrative_coherence": 4,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "hype_only"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798496257.965708,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump",
+   "symbol": "2028",
+   "name": "Live Until 2028 ",
+   "description": "",
+   "entry_price": 0.0006797,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798569785.08337,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 60104.22,
+   "volume_24h": 1600053.68,
+   "change_1h_pct": 91.91,
+   "change_6h_pct": 2473,
+   "change_24h_pct": 2473,
+   "buys_24h": 22581,
+   "sells_24h": 26252,
+   "age_hours": 2.2,
+   "fdv": 666039,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "lonemikol",
+   "n_socials": 1,
+   "desc_len": 0,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX",
+   "symbol": "WOFL",
+   "name": "WOFL",
+   "description": "The Pepe Killer",
+   "entry_price": 0.000209,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798569785.0833771,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 30413.43,
+   "volume_24h": 428209.62,
+   "change_1h_pct": 3.72,
+   "change_6h_pct": 583,
+   "change_24h_pct": 583,
+   "buys_24h": 3166,
+   "sells_24h": 2819,
+   "age_hours": 4.2,
+   "fdv": 209027,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 1,
+   "has_discord": 0,
+   "twitter_kind": "community",
+   "twitter_handle": null,
+   "n_socials": 3,
+   "desc_len": 15,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null
+  },
+  {
+   "address": "EqfSD47XKaURieEn2JNSD5Tpa9hvL9KhcMSaHv8pump",
+   "symbol": "GOAT",
+   "name": "Greatest Of All Tokens",
+   "description": "GOAT - greatest of all tokens",
+   "entry_price": 8.469e-05,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798569785.0833814,
+   "snaps": {},
+   "source": "profile_updates",
+   "liquidity": 47177.32,
+   "volume_24h": 102622.05,
+   "change_1h_pct": -44.6,
+   "change_6h_pct": 92.85,
+   "change_24h_pct": 751,
+   "buys_24h": 916,
+   "sells_24h": 593,
+   "age_hours": 37.7,
+   "fdv": 81255,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "goattokenn",
+   "n_socials": 2,
+   "desc_len": 29,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "falling fast",
     "overextended pump"
    ],
    "safe_core": false,

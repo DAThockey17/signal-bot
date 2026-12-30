@@ -18500,11 +18500,12 @@
    "entry_price": 0.0001117,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1798569785.083353,
    "snaps": {
     "1h": 95.39,
-    "6h": 132.54
+    "6h": 132.54,
+    "24h": 133.97
    },
    "source": "profile_updates",
    "liquidity": 27540,
@@ -18544,7 +18545,10 @@
    "strategy_gen": 1798496257.965708,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002801
+   "last_price": 0.0002647,
+   "return_pct": 133.97,
+   "exit_price": 0.0002647,
+   "closed": 1798666637.9749117
   },
   {
    "address": "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump",
@@ -18554,11 +18558,12 @@
    "entry_price": 0.0006797,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798569785.08337,
    "snaps": {
     "1h": -84.2,
-    "6h": -92.84
+    "6h": -92.84,
+    "24h": -84.79
    },
    "source": "profiles",
    "liquidity": 60104.22,
@@ -18598,7 +18603,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002128
+   "last_price": 0.0001238,
+   "return_pct": -84.79,
+   "exit_price": 0.0001238,
+   "closed": 1798666637.9749117
   },
   {
    "address": "EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX",
@@ -18871,7 +18879,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 8.7e-05
+   "last_price": 2.322e-06
   },
   {
    "address": "7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump",
@@ -19085,7 +19093,7 @@
    "strategy_gen": 1798573860.2157238,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001736
+   "last_price": 0.0001125
   },
   {
    "address": "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
@@ -19139,7 +19147,7 @@
    "strategy_gen": 1798573860.2157238,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001389
+   "last_price": 0.0002173
   },
   {
    "address": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
@@ -19193,7 +19201,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0008957
+   "last_price": 0.0003986
   },
   {
    "address": "BS7M2GuVn4NhuhR4uTwAEMeyNNh4uht2Yawcqurspump",
@@ -19205,7 +19213,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798644591.8680453,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "profiles",
    "liquidity": 33843.71,
    "volume_24h": 801189.83,
@@ -19244,7 +19255,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.5104
   },
   {
    "address": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
@@ -19256,7 +19268,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798644591.8680558,
-   "snaps": {},
+   "snaps": {
+    "1h": 0.61,
+    "6h": 0.61
+   },
    "source": "profiles",
    "liquidity": 30481.06,
    "volume_24h": 456884.29,
@@ -19277,6 +19292,107 @@
    "twitter_kind": "profile",
    "twitter_handle": "mmarketpf",
    "n_socials": 1,
+   "desc_len": 0,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0002212
+  },
+  {
+   "address": "8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump",
+   "symbol": "GLORP",
+   "name": "GLORP",
+   "description": "The space cat paired with SPCX. \n\n1% SPCX holder rewards.\n\nPowered by Grok.",
+   "entry_price": 0.0002374,
+   "group": "ai",
+   "picked": true,
+   "status": "open",
+   "opened": 1798666644.5446093,
+   "snaps": {},
+   "source": "profile_updates",
+   "liquidity": 41285.4,
+   "volume_24h": 228871.1,
+   "change_1h_pct": 18.55,
+   "change_6h_pct": 42.84,
+   "change_24h_pct": 413,
+   "buys_24h": 889,
+   "sells_24h": 976,
+   "age_hours": 19.7,
+   "fdv": 229536,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.972,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "glorpcoinonx",
+   "n_socials": 2,
+   "desc_len": 75,
+   "narrative_category": "animal",
+   "narrative_coherence": 3,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "promises_returns"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798658568.0711362,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump",
+   "symbol": "SOCK",
+   "name": "SockCoin",
+   "description": "",
+   "entry_price": 0.0003139,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798666644.54463,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 42335.45,
+   "volume_24h": 2429939.99,
+   "change_1h_pct": -17.16,
+   "change_6h_pct": 1180,
+   "change_24h_pct": 1180,
+   "buys_24h": 33339,
+   "sells_24h": 34175,
+   "age_hours": 3.8,
+   "fdv": 313617,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "stally_p",
+   "n_socials": 2,
    "desc_len": 0,
    "narrative_category": null,
    "narrative_coherence": null,

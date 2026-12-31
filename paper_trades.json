@@ -19259,11 +19259,12 @@
    "entry_price": 59.33,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798644591.8680453,
    "snaps": {
     "1h": -100.0,
-    "6h": -100.0
+    "6h": -100.0,
+    "24h": -78.81
    },
    "source": "profiles",
    "liquidity": 33843.71,
@@ -19304,7 +19305,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.03298
+   "last_price": 14.35,
+   "return_pct": -78.81,
+   "exit_price": 14.35,
+   "closed": 1798739333.450001
   },
   {
    "address": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
@@ -19314,11 +19318,12 @@
    "entry_price": 0.0002135,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798644591.8680558,
    "snaps": {
     "1h": 0.61,
-    "6h": 0.61
+    "6h": 0.61,
+    "24h": -68.5
    },
    "source": "profiles",
    "liquidity": 30481.06,
@@ -19358,7 +19363,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002236
+   "last_price": 7.366e-05,
+   "return_pct": -68.5,
+   "exit_price": 7.366e-05,
+   "closed": 1798739333.450001
   },
   {
    "address": "8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump",
@@ -19412,7 +19420,7 @@
    "strategy_gen": 1798658568.0711362,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002072
+   "last_price": 0.0002193
   },
   {
    "address": "DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump",
@@ -19466,7 +19474,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 6.157e-05
+   "last_price": 2.759e-05
   },
   {
    "address": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
@@ -19521,7 +19529,7 @@
    "strategy_gen": 1798658568.0711362,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001574
+   "last_price": 0.0001298
   },
   {
    "address": "HN5rbcJgAzAYsB1SXeNmxuL9CbobKyS8SzuUJfYipump",
@@ -19534,7 +19542,8 @@
    "status": "open",
    "opened": 1798684019.3095071,
    "snaps": {
-    "1h": -100.0
+    "1h": -100.0,
+    "6h": -100.0
    },
    "source": "profiles",
    "liquidity": 37126.22,
@@ -19640,7 +19649,8 @@
    "status": "open",
    "opened": 1798684019.3095267,
    "snaps": {
-    "1h": -100.0
+    "1h": -100.0,
+    "6h": -100.0
    },
    "source": "profiles",
    "liquidity": 26090.39,
@@ -19691,7 +19701,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798710476.0490043,
-   "snaps": {},
+   "snaps": {
+    "1h": -51.02,
+    "6h": -51.02
+   },
    "source": "profiles",
    "liquidity": 50559.06,
    "volume_24h": 1626999.62,
@@ -19729,7 +19742,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0002546
   },
   {
    "address": "7B9wankJe4sceovdFqdboA2fpr6R5ZQThJ6s3FJhpump",
@@ -19741,7 +19755,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798710476.0490222,
-   "snaps": {},
+   "snaps": {
+    "1h": -26.7,
+    "6h": -26.7
+   },
    "source": "profile_updates",
    "liquidity": 65504.66,
    "volume_24h": 67635.95,
@@ -19784,6 +19801,109 @@
     "RugCheck: Low Liquidity",
     "RugCheck: High ownership",
     "RugCheck score high"
+   ],
+   "safe_core": false,
+   "strategy_matched": null,
+   "strategy_rules": null,
+   "strategy_gen": null,
+   "bt_matched": null,
+   "bt_rules": null,
+   "last_price": 0.0001265
+  },
+  {
+   "address": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
+   "symbol": "ZMASK",
+   "name": "The Mask Of Z",
+   "description": "\ud83c\udfad The Mask of Z | $ZMASK\nIdentity hidden. Rewards revealed. Hold $ZMASK, earn $ZEC. Privacy is power. \ufffd",
+   "entry_price": 9.366e-05,
+   "group": "random",
+   "picked": false,
+   "status": "open",
+   "opened": 1798739339.650751,
+   "snaps": {},
+   "source": "boosts_latest",
+   "liquidity": 27123.71,
+   "volume_24h": 67062.58,
+   "change_1h_pct": 12.26,
+   "change_6h_pct": 41,
+   "change_24h_pct": 102,
+   "buys_24h": 528,
+   "sells_24h": 354,
+   "age_hours": 27.2,
+   "fdv": 90338,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.985,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 1,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "maskofzx",
+   "n_socials": 3,
+   "desc_len": 103,
+   "narrative_category": "utility_claim",
+   "narrative_coherence": 2,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "generic_text",
+    "promises_returns",
+    "copycat_name"
+   ],
+   "n_flags": 3,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798658568.0711362,
+   "bt_matched": false,
+   "bt_rules": []
+  },
+  {
+   "address": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+   "symbol": "$LEANBOY",
+   "name": "leanboy",
+   "description": "LeanBoy is a handheld Solana signer with a transaction parser written in Lean and post-quantum signatures. The web version is live on mainnet. Hardware is in development. Planned for holders: early pre-order access, device themes and voting on new features.",
+   "entry_price": 0.0004105,
+   "group": "rejected",
+   "picked": false,
+   "status": "open",
+   "opened": 1798739339.6507692,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 47059.75,
+   "volume_24h": 1514937.79,
+   "change_1h_pct": 57.42,
+   "change_6h_pct": 1480,
+   "change_24h_pct": 1480,
+   "buys_24h": 19955,
+   "sells_24h": 21525,
+   "age_hours": 2.5,
+   "fdv": 410171,
+   "rug_score": null,
+   "danger_flags": null,
+   "roundtrip": null,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "profile",
+   "twitter_handle": "leanboysol",
+   "n_socials": 2,
+   "desc_len": 257,
+   "narrative_category": null,
+   "narrative_coherence": null,
+   "narrative_copycat": null,
+   "narrative_flags": null,
+   "n_flags": null,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [
+    "overextended pump"
    ],
    "safe_core": false,
    "strategy_matched": null,

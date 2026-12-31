@@ -19376,11 +19376,12 @@
    "entry_price": 0.0002374,
    "group": "ai",
    "picked": true,
-   "status": "open",
+   "status": "closed",
    "opened": 1798666644.5446093,
    "snaps": {
     "1h": -20.73,
-    "6h": -15.72
+    "6h": -15.72,
+    "24h": -16.1
    },
    "source": "profile_updates",
    "liquidity": 41285.4,
@@ -19420,7 +19421,10 @@
    "strategy_gen": 1798658568.0711362,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0002193
+   "last_price": 0.0002063,
+   "return_pct": -16.1,
+   "exit_price": 0.0002063,
+   "closed": 1798759515.8182743
   },
   {
    "address": "DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump",
@@ -19430,11 +19434,12 @@
    "entry_price": 0.0003139,
    "group": "rejected",
    "picked": false,
-   "status": "open",
+   "status": "closed",
    "opened": 1798666644.54463,
    "snaps": {
     "1h": -83.91,
-    "6h": -83.39
+    "6h": -83.39,
+    "24h": -95.36
    },
    "source": "profiles",
    "liquidity": 42335.45,
@@ -19474,7 +19479,10 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 2.759e-05
+   "last_price": 2.399e-05,
+   "return_pct": -95.36,
+   "exit_price": 2.399e-05,
+   "closed": 1798759515.8182743
   },
   {
    "address": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
@@ -19529,7 +19537,7 @@
    "strategy_gen": 1798658568.0711362,
    "bt_matched": false,
    "bt_rules": [],
-   "last_price": 0.0001298
+   "last_price": 0.0001275
   },
   {
    "address": "HN5rbcJgAzAYsB1SXeNmxuL9CbobKyS8SzuUJfYipump",
@@ -19582,7 +19590,8 @@
    "strategy_rules": [],
    "strategy_gen": 1798658568.0711362,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 1.256e-06
   },
   {
    "address": "2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump",
@@ -19636,7 +19645,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 7.644e-05
+   "last_price": 8.311e-05
   },
   {
    "address": "BCqeEs2ksKBKtTCJ1Y3FzBj5KeCNi88i2pmrZFbUpump",
@@ -19689,7 +19698,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 1.147e-06
   },
   {
    "address": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
@@ -19743,7 +19753,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0002546
+   "last_price": 0.0002486
   },
   {
    "address": "7B9wankJe4sceovdFqdboA2fpr6R5ZQThJ6s3FJhpump",
@@ -19808,7 +19818,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001265
+   "last_price": 0.0001412
   },
   {
    "address": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
@@ -19820,7 +19830,9 @@
    "picked": false,
    "status": "open",
    "opened": 1798739339.650751,
-   "snaps": {},
+   "snaps": {
+    "1h": -40.39
+   },
    "source": "boosts_latest",
    "liquidity": 27123.71,
    "volume_24h": 67062.58,
@@ -19860,7 +19872,8 @@
    "strategy_rules": [],
    "strategy_gen": 1798658568.0711362,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 5.864e-05
   },
   {
    "address": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
@@ -19872,7 +19885,9 @@
    "picked": false,
    "status": "open",
    "opened": 1798739339.6507692,
-   "snaps": {},
+   "snaps": {
+    "1h": 103.24
+   },
    "source": "profiles",
    "liquidity": 47059.75,
    "volume_24h": 1514937.79,
@@ -19910,7 +19925,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0008466
   }
  ],
  "last_report": 1795573348.3316295

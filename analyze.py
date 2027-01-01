@@ -153,7 +153,8 @@ try:
         ledger = json.load(f)
 except Exception:
     ledger = {"trades": []}
-trades = ledger["trades"]
+# only the dip strategy: older trades used different entry and exit rules
+trades = [t for t in ledger["trades"] if t.get("strategy") == "dip70"]
 
 rows = []
 for t in trades:

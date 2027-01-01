@@ -7,6 +7,8 @@ import requests
 from collections import Counter
 from datetime import datetime
 
+import dip
+
 TOKEN = os.environ["TELEGRAM_TOKEN"]
 CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 LLM_KEY = os.environ["GROQ_API_KEY"].strip()
@@ -18,13 +20,11 @@ MODEL = "openai/gpt-oss-20b"
 MIN_LIQUIDITY = 25000
 MIN_VOLUME_24H = 50000
 MIN_VOL_LIQ_RATIO = 1.0
-MIN_AGE_HOURS = 0.5
+MIN_AGE_HOURS = 0.0
 MAX_CANDIDATES = 20
 PER_SOURCE = 25
 
 # ---- Risk filters (rejected but still tracked) ----
-MAX_DROP_1H = -25
-MAX_PUMP_24H = 500
 MAX_SELL_BUY_RATIO = 1.5
 MIN_LIQ_TO_FDV = 0.02
 REQUIRE_SOCIAL = True      # reject tokens with no website/X/Telegram/Discord link
@@ -42,6 +42,12 @@ LEDGER_FILE = "paper_trades.json"
 STRATEGY_FILE = "strategy.json"
 BT_FILE = "backtest_rules.json"
 FEE_PCT = 3.0
+WATCH_FILE = "watch.json"
+GECKO = "https://api.geckoterminal.com/api/v2/networks/solana"
+LOOP_MINUTES = float(os.environ.get("LOOP_MINUTES", "330"))
+PRICE_EVERY = 20           # seconds between price checks
+SCAN_EVERY = 90            # seconds between searches for new coins
+RECHECK_AFTER = 300        # seconds before a rejected coin is screened again
 CHECKPOINTS = [1, 6, 24]
 
 SOL = "So11111111111111111111111111111111111111112"
@@ -181,6 +187,16 @@ def extract_social(links, info):
     return s
 
 
+_gecko_last = 0.0
+
+
+def gecko(url):
+    global _gecko_last
+    time.sleep(max(0.0, _gecko_last + 6.5 - time.time()))  # free limit is about 10 calls a minute
+    _gecko_last = time.time()
+    return get_json(url)
+
+
 def find_candidates():
     src, items = {}, {}
     for name, url in SOURCES.items():
@@ -201,6 +217,12 @@ def find_candidates():
                 count += 1
                 if count >= PER_SOURCE:
                     break
+    try:
+        for pool in gecko(f"{GECKO}/new_pools?page=1").get("data") or []:
+            a = pool["relationships"]["base_token"]["data"]["id"].split("_", 1)[1]
+            src.setdefault(a, "new_pools")
+    except Exception as e:
+        print("Source new_pools failed:", e)
     addrs = list(src)
     if not addrs:
         return []
@@ -213,6 +235,11 @@ def find_candidates():
             continue
         pairs += data.get("pairs") or []
     now_ms = time.time() * 1000
+    first_seen = {}
+    for p in pairs:
+        a, made = (p.get("baseToken") or {}).get("address"), p.get("pairCreatedAt")
+        if made:
+            first_seen[a] = min(made, first_seen.get(a, made))
     best = {}
     for p in pairs:
         if p.get("chainId") != "solana":
@@ -224,11 +251,13 @@ def find_candidates():
             continue
         if vol / liq < MIN_VOL_LIQ_RATIO:
             continue
-        created = p.get("pairCreatedAt")
-        age = round((now_ms - created) / 3600000, 1) if created else None
-        if age is not None and age < MIN_AGE_HOURS:
-            continue
         addr = p["baseToken"]["address"]
+        created = first_seen.get(addr)
+        if not created:
+            continue
+        age = round((now_ms - created) / 3600000, 3)
+        if age < MIN_AGE_HOURS or age * 60 >= dip.MAX_AGE_MIN:
+            continue
         if addr in best and best[addr]["liquidity"] >= liq:
             continue
         tx = (p.get("txns") or {}).get("h24") or {}
@@ -253,6 +282,8 @@ def find_candidates():
             "description": desc,
             "desc_len": len(desc),
             "url": p.get("url"),
+            "pool": p.get("pairAddress"),
+            "created": created / 1000,
         }
         cand.update(extract_social(item.get("links"), p.get("info")))
         best[addr] = cand
@@ -261,11 +292,6 @@ def find_candidates():
 
 def market_reasons(c):
     r = []
-    ch1, ch24 = c["change_1h_pct"], c["change_24h_pct"]
-    if ch1 is not None and ch1 < MAX_DROP_1H:
-        r.append("falling fast")
-    if ch24 is not None and ch24 > MAX_PUMP_24H:
-        r.append("overextended pump")
     buys, sells = c["buys_24h"], c["sells_24h"]
     if buys and sells and sells > buys * MAX_SELL_BUY_RATIO:
         r.append("sell pressure")
@@ -557,43 +583,127 @@ def add_trade(ledger, c, group, reasons, strategy):
     })
 
 
-ledger = load_ledger()
-update_trades(ledger)
-strategy = load_rules(STRATEGY_FILE)
-bt = load_rules(BT_FILE)
+def load_watch():
+    try:
+        with open(WATCH_FILE) as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {"coins": {}, "retry": {}}
 
-seen = {t["address"] for t in ledger["trades"]}
-new = [c for c in find_candidates() if c["address"] not in seen][:MAX_CANDIDATES]
 
-accepted, rejected, skipped = [], [], 0
-for c in new:
+def save_watch(watch):
+    with open(WATCH_FILE, "w") as f:
+        json.dump(watch, f, indent=1)
+
+
+def notify(text):
+    try:
+        send(text)
+        return True
+    except (Exception, SystemExit) as e:
+        print("Notify failed:", e)
+        return False
+
+
+def candle_high(pool):
+    """Highest price in the pool's 1-minute candles, or None if unavailable."""
+    try:
+        d = gecko(f"{GECKO}/pools/{pool}/ohlcv/minute?aggregate=1&limit=1000&currency=usd&token=base")
+        return max(row[2] for row in d["data"]["attributes"]["ohlcv_list"])
+    except Exception as e:
+        print("Candle lookup failed:", e)
+        return None
+
+
+def fetch_pools(addrs):
+    """Current price and deepest-pool liquidity for each token."""
+    out = {}
+    for i in range(0, len(addrs), 30):
+        chunk = addrs[i:i + 30]
+        try:
+            data = get_json("https://api.dexscreener.com/latest/dex/tokens/" + ",".join(chunk))
+        except Exception as e:
+            print("Price fetch failed:", e)
+            continue
+        for p in data.get("pairs") or []:
+            a = (p.get("baseToken") or {}).get("address")
+            if p.get("chainId") != "solana" or a not in chunk or not p.get("priceUsd"):
+                continue
+            liq = (p.get("liquidity") or {}).get("usd") or 0
+            if a not in out or liq > out[a]["liquidity"]:
+                out[a] = {"price": float(p["priceUsd"]), "liquidity": liq}
+    return out
+
+
+def screen(c):
+    """True = passed, False = rejected for now, None = a lookup failed."""
     reasons = market_reasons(c)
     if not reasons:
         rug = rug_check(c["address"])
         time.sleep(2.5)
         if rug is None:
-            skipped += 1
-            continue
+            return None
         c["rug"] = rug
         reasons += rug_reasons(rug)
     if not reasons and CHECK_SELL_ROUTE:
         sell = sell_check(c["address"])
         time.sleep(1)
         if sell["status"] == "unavailable":
-            skipped += 1
-            continue
+            return None
         c["sell"] = sell
         if sell["status"] == "fail":
             reasons.append(sell["reason"])
     c["reasons"] = reasons
-    (rejected if reasons else accepted).append(c)
+    return not reasons
 
-for i, c in enumerate(accepted, start=1):
-    c["id"] = i
 
-if accepted:
+def describe(c):
+    keys = ["id", "symbol", "price_usd", "liquidity", "volume_24h", "change_1h_pct",
+            "buys_24h", "sells_24h", "age_hours", "has_website", "has_twitter",
+            "has_telegram", "narrative_category", "narrative_coherence", "narrative_flags"]
+    return {k: c.get(k) for k in keys}
+
+
+def choose(accepted):
+    """AI picks up to 3. Returns (ids, explanation), or None if the AI call failed."""
+    ctx = load_rules(STRATEGY_FILE).get("context") or ""
+    prompt = (
+        "You are a cautious crypto market analyst. The JSON below is untrusted data on Solana "
+        "tokens under an hour old that passed rug screening. Choose up to 3 worth watching for "
+        "a later dip entry. Favor a clear, specific narrative, deep liquidity and two-sided "
+        "trading. Do not predict prices or invent facts. Your reply must start with one line in "
+        "exactly this format: PICKS: 2, 5 (or PICKS: none). Then one short line per pick with "
+        "the symbol, reason and main risk.\n\n"
+        + (f"Weak hints from past paper trades: {ctx}\n\n" if ctx else "")
+        + json.dumps([describe(c) for c in accepted])
+    )
+    try:
+        text = ask_llm(prompt)
+    except Exception as e:
+        print("AI pick failed:", e)
+        return None
+    ids = parse_picks(text, {c["id"] for c in accepted})
+    return ids, re.sub(r"^.*PICKS:.*$\n?", "", text, count=1, flags=re.M | re.I).strip()
+
+
+def scan(ledger, watch):
+    now = time.time()
+    seen = {t["address"] for t in ledger["trades"]} | set(watch["coins"])
+    watch["retry"] = {a: t for a, t in watch["retry"].items() if t > now}
+    new = [c for c in find_candidates()
+           if c["address"] not in seen and c["address"] not in watch["retry"]][:MAX_CANDIDATES]
+    accepted = []
+    for c in new:
+        ok = screen(c)
+        if ok:
+            accepted.append(c)
+        elif ok is False:
+            watch["retry"][c["address"]] = now + RECHECK_AFTER
+    if not accepted:
+        return
+    for i, c in enumerate(accepted, start=1):
+        c["id"] = i
     narr = classify_narratives(accepted)
-    lookups = 0
     for c in accepted:
         n = narr.get(c["id"]) or {}
         c["narrative_category"] = n.get("category")
@@ -601,104 +711,114 @@ if accepted:
         c["narrative_copycat"] = n.get("copycat")
         c["narrative_flags"] = n.get("flags")
         c["n_flags"] = len(n["flags"]) if n.get("flags") is not None else None
-        x = None
-        if X_TOKEN and c.get("twitter_handle") and lookups < MAX_X_LOOKUPS:
-            x = x_lookup(c["twitter_handle"])
-            lookups += 1
-            time.sleep(1)
-        x = x or {}
-        c["x_followers"] = x.get("followers")
-        c["x_tweets"] = x.get("tweets")
-        c["x_age_days"] = x.get("age_days")
-        c["strategy_rules"] = matched_rules(c, strategy)
-        c["bt_rules"] = matched_rules(c, bt)
-
-ai_ids = set()
-explanation = ""
-if accepted:
-    view = [
-        {
-            "id": c["id"],
-            "symbol": c["symbol"],
-            "source": c.get("source"),
-            "price_usd": c["price_usd"],
-            "liquidity": c["liquidity"],
-            "volume_24h": c["volume_24h"],
-            "change_1h_pct": c["change_1h_pct"],
-            "change_24h_pct": c["change_24h_pct"],
-            "buys_24h": c["buys_24h"],
-            "sells_24h": c["sells_24h"],
-            "age_hours": c["age_hours"],
-            "rugcheck_risk_score": (c.get("rug") or {}).get("score"),
-            "sell_roundtrip": (c.get("sell") or {}).get("roundtrip"),
-            "has_website": c["has_website"],
-            "has_twitter": c["has_twitter"],
-            "has_telegram": c["has_telegram"],
-            "x_followers": c.get("x_followers"),
-            "x_account_age_days": c.get("x_age_days"),
-            "narrative_category": c.get("narrative_category"),
-            "narrative_coherence": c.get("narrative_coherence"),
-            "narrative_flags": c.get("narrative_flags"),
-            "matches_learned_strategy": bool(c["strategy_rules"]),
-            "matches_backtest_rule": bool(c["bt_rules"]),
+        x = (x_lookup(c["twitter_handle"]) if c.get("twitter_handle") else None) or {}
+        c["x_followers"], c["x_tweets"], c["x_age_days"] = x.get("followers"), x.get("tweets"), x.get("age_days")
+        c["strategy_rules"] = matched_rules(c, load_rules(STRATEGY_FILE))
+    picked = choose(accepted)
+    if picked is None:
+        return  # try these coins again on the next scan
+    ids, explanation = picked
+    control = [c["id"] for c in accepted if c["id"] not in ids]
+    control = set(random.sample(control, min(MAX_RANDOM_PICKS, len(control))))
+    for c in accepted:
+        if time.time() - c["created"] >= dip.MAX_AGE_MIN * 60:
+            continue  # aged out while being screened
+        group = "ai" if c["id"] in ids else "random" if c["id"] in control else "other"
+        ath = max(c["price_usd"], candle_high(c["pool"]) or 0)
+        watch["coins"][c["address"]] = {
+            "coin": c, "group": group, "added": time.time(), "ath": ath,
+            "why": explanation if group == "ai" else "",
         }
-        for c in accepted
-    ]
-    ctx = strategy.get("context") or ""
-    notes = (
-        "Notes from this bot's own paper-trading history (small sample, may be noise; "
-        "use only as a tie-breaker): " + ctx + "\n\n"
-        if ctx else ""
-    )
-    prompt = (
-        "You are a cautious crypto market analyst. Below is JSON data on new Solana tokens "
-        "that already passed rug-pull screening, each with an id. Choose up to 3 that look "
-        "most interesting based ONLY on this data. Social and narrative fields are noisy and "
-        "easy to fake, so do not treat them as proof. Do not predict prices and do not invent "
-        "facts. Your reply must start with one line in exactly this format: PICKS: 2, 5 "
-        "(the chosen ids, or PICKS: none). Then give one short line per pick with the "
-        "symbol, the key reason, and the main risk. Keep it under 120 words.\n\n"
-        + notes
-        + json.dumps(view)
-    )
-    analysis = ask_llm(prompt)
-    ai_ids = parse_picks(analysis, {c["id"] for c in accepted})
-    explanation = re.sub(r"^.*PICKS:.*$\n?", "", analysis, count=1, flags=re.M | re.I).strip()
+        print(f"Watching {c['symbol']} [{group}] ATH {ath}")
 
-pool = [c for c in accepted if c["id"] not in ai_ids]
-random_ids = {c["id"] for c in random.sample(pool, min(MAX_RANDOM_PICKS, len(pool)))}
 
-lines = []
-for c in accepted:
-    group = "ai" if c["id"] in ai_ids else "random" if c["id"] in random_ids else "other"
-    add_trade(ledger, c, group, [], strategy)
-    tag = {"ai": "AI", "random": "RND", "other": "-"}[group]
-    if c["strategy_rules"]:
-        tag += " +S"
-    if c["bt_rules"]:
-        tag += " +B"
-    cat = c.get("narrative_category") or ""
-    lines.append(f"{c['id']}. {c['symbol']} [{tag}] {cat}: {c['url']}")
-for c in rejected:
-    add_trade(ledger, c, "rejected", c["reasons"], strategy)
-save_ledger(ledger)
+def check_watch(ledger, watch, quotes):
+    now = time.time()
+    for addr, w in list(watch["coins"].items()):
+        if now - w["added"] > dip.WATCH_HOURS * 3600:
+            del watch["coins"][addr]
+            continue
+        q = quotes.get(addr)
+        if not q:
+            continue
+        c, price = w["coin"], q["price"]
+        w["ath"] = max(w["ath"], price)
+        if dip.drawdown(price, w["ath"]) < dip.DROP_FROM_ATH:
+            continue
+        if q["liquidity"] < dip.MIN_DIP_LIQUIDITY:
+            del watch["coins"][addr]
+            continue
+        # catch spikes that happened between price checks before quoting the drop
+        w["ath"] = max(w["ath"], candle_high(c["pool"]) or 0)
+        drop = dip.drawdown(price, w["ath"])
+        sell = sell_check(addr) if CHECK_SELL_ROUTE else {"status": "ok", "roundtrip": None}
+        if sell["status"] == "unavailable":
+            continue
+        if sell["status"] == "fail":
+            del watch["coins"][addr]
+            continue
+        if w["group"] == "ai" and not notify(
+            f"DIP ALERT (paper only, not advice): {c['symbol']} is {drop:.0%} below its high\n"
+            f"Price ${price:.8g} | high ${w['ath']:.8g} | liquidity ${q['liquidity']:,.0f}\n"
+            f"Age when chosen: {c['age_hours'] * 60:.0f} min | narrative: {c.get('narrative_category')}\n"
+            f"{w['why']}\n"
+            f"Paper plan: stop {dip.STOP_LOSS:.0%}, sell half at +100%, quarter at +300%, trail the rest.\n"
+            f"{c['url']}"
+        ):
+            continue  # keep watching and retry the alert
+        add_trade(ledger, c, w["group"], [], load_rules(STRATEGY_FILE))
+        ledger["trades"][-1].update({
+            "strategy": "dip70", "status": "dip_open", "entry_price": price,
+            "entry_liquidity": q["liquidity"], "ath": w["ath"], "drop_from_ath": round(drop, 3),
+            "position": dip.new_position(price, now),
+        })
+        del watch["coins"][addr]
 
-if accepted:
-    why = Counter(label for c in rejected for label in c["reasons"])
-    note = ""
-    if rejected:
-        note = (
-            f"\n\nRejected {len(rejected)} risky: "
-            + ", ".join(f"{k} x{v}" for k, v in why.most_common(5))
-        )
-    send(
-        "New scan (paper trading only, not financial advice)\n\n"
-        + explanation
-        + "\n\nPassed screening (AI = AI pick, RND = random pick, +S = learned rule, +B = backtest rule):\n"
-        + "\n".join(lines)
-        + note
-    )
-else:
-    print(f"No tokens passed screening. Rejected: {len(rejected)}, skipped (lookup failed): {skipped}")
 
-print("Done.")
+def check_positions(ledger, quotes):
+    now = time.time()
+    for t in ledger["trades"]:
+        if t["status"] != "dip_open":
+            continue
+        p, q = t["position"], quotes.get(t["address"])
+        if q:
+            price, p["misses"] = q["price"], 0
+        else:
+            if not quotes and now - p["opened"] < dip.MAX_HOLD_HOURS * 3600:
+                continue  # every lookup failed: likely an outage, not a dead coin
+            p["misses"] = p.get("misses", 0) + 1
+            if p["misses"] < 30:  # about 10 minutes with no price
+                continue
+            price = 0.0
+            t["note"] = "no price found; remainder counted as total loss"
+        if dip.step(p, price, now):
+            t.update({"status": "closed", "closed": now, "exit_price": price,
+                      "return_pct": dip.result_pct(p)})
+
+
+def main():
+    ledger, watch = load_ledger(), load_watch()
+    end = time.time() + LOOP_MINUTES * 60
+    next_scan = 0.0
+    while True:
+        try:
+            if time.time() >= next_scan:
+                next_scan = time.time() + SCAN_EVERY
+                update_trades(ledger)  # closes trades opened under the old rules
+                scan(ledger, watch)
+            addrs = list(watch["coins"]) + [t["address"] for t in ledger["trades"] if t["status"] == "dip_open"]
+            quotes = fetch_pools(list(dict.fromkeys(addrs))) if addrs else {}
+            check_watch(ledger, watch, quotes)
+            check_positions(ledger, quotes)
+            save_ledger(ledger)
+            save_watch(watch)
+        except Exception as e:
+            print("Loop error:", repr(e))
+        if time.time() >= end:
+            break
+        time.sleep(PRICE_EVERY)
+    print("Done.")
+
+
+if __name__ == "__main__":
+    main()

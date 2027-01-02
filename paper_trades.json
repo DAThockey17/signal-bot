@@ -20014,7 +20014,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 0.0001299
+   "last_price": 6.811e-05
   },
   {
    "address": "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump",
@@ -20068,7 +20068,7 @@
    "strategy_gen": null,
    "bt_matched": null,
    "bt_rules": null,
-   "last_price": 1.309e-06
+   "last_price": 1.253e-06
   },
   {
    "address": "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump",
@@ -20080,7 +20080,10 @@
    "picked": true,
    "status": "open",
    "opened": 1798835141.5725996,
-   "snaps": {},
+   "snaps": {
+    "1h": -9.3,
+    "6h": 1.29
+   },
    "source": "profile_updates",
    "liquidity": 60738.14,
    "volume_24h": 190706.85,
@@ -20119,7 +20122,8 @@
    "strategy_rules": [],
    "strategy_gen": 1798832615.7020388,
    "bt_matched": false,
-   "bt_rules": []
+   "bt_rules": [],
+   "last_price": 0.0006373
   },
   {
    "address": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
@@ -20131,7 +20135,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798835141.5726173,
-   "snaps": {},
+   "snaps": {
+    "1h": -37.89,
+    "6h": -26.71
+   },
    "source": "profile_updates",
    "liquidity": 60660.1,
    "volume_24h": 1886151.19,
@@ -20169,7 +20176,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0002432
   },
   {
    "address": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
@@ -20181,7 +20189,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798835141.5726266,
-   "snaps": {},
+   "snaps": {
+    "1h": -26.08,
+    "6h": -33.61
+   },
    "source": "profiles",
    "liquidity": 42593.43,
    "volume_24h": 1727886.31,
@@ -20220,7 +20231,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0001321
   },
   {
    "address": "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump",
@@ -20232,7 +20244,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798835141.5726333,
-   "snaps": {},
+   "snaps": {
+    "1h": -2.57,
+    "6h": 28.72
+   },
    "source": "profile_updates",
    "liquidity": 178404.15,
    "volume_24h": 1362865.53,
@@ -20270,7 +20285,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.001634
   },
   {
    "address": "FZXd8D9hZye3SvxH9hGoGM5fakwUCgfcXc2DJbcvpnf5",
@@ -20282,7 +20298,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798835141.5726395,
-   "snaps": {},
+   "snaps": {
+    "1h": -43.19,
+    "6h": -39.08
+   },
    "source": "profiles",
    "liquidity": 31038.48,
    "volume_24h": 398354.04,
@@ -20320,7 +20339,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0001199
   },
   {
    "address": "6v5tQ1GXJ7gB9zBzMRpsHnTcYDw6b3sFTnSWZGm6pump",
@@ -20332,7 +20352,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798835141.572645,
-   "snaps": {},
+   "snaps": {
+    "1h": -100.0,
+    "6h": -100.0
+   },
    "source": "profiles",
    "liquidity": 26917.71,
    "volume_24h": 220545.46,
@@ -20370,7 +20393,8 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 1.159e-06
   },
   {
    "address": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump",
@@ -20382,7 +20406,10 @@
    "picked": false,
    "status": "open",
    "opened": 1798835141.5726497,
-   "snaps": {},
+   "snaps": {
+    "1h": -3.14,
+    "6h": -4.87
+   },
    "source": "boosts_latest",
    "liquidity": 29158.31,
    "volume_24h": 192030.54,
@@ -20420,7 +20447,159 @@
    "strategy_rules": null,
    "strategy_gen": null,
    "bt_matched": null,
-   "bt_rules": null
+   "bt_rules": null,
+   "last_price": 0.0002044
+  },
+  {
+   "address": "Avuer89eMypS9juvoG5cNq9WkxsSTcSB9XmqbFWbpump",
+   "symbol": "Peace",
+   "name": "World Peace",
+   "description": "10% locked",
+   "entry_price": 6.046e-05,
+   "group": "random",
+   "picked": false,
+   "status": "closed",
+   "opened": 1798856999.4858625,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 25068.7,
+   "volume_24h": 253570.73,
+   "change_1h_pct": 523,
+   "change_6h_pct": 523,
+   "change_24h_pct": 523,
+   "buys_24h": 5817,
+   "sells_24h": 5435,
+   "age_hours": 0.427,
+   "fdv": 150639,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.973,
+   "has_website": 0,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "humanevolvd",
+   "n_socials": 1,
+   "desc_len": 10,
+   "narrative_category": "political",
+   "narrative_coherence": 2,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "generic_text"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798832615.7020388,
+   "bt_matched": null,
+   "bt_rules": null,
+   "strategy": "dip70",
+   "entry_liquidity": 15799.89,
+   "ath": 0.00028845515740660854,
+   "drop_from_ath": 0.79,
+   "position": {
+    "entry": 6.046e-05,
+    "opened": 1798856999.3818839,
+    "peak": 6.046e-05,
+    "left": 0.0,
+    "realized": -0.39530267945749253,
+    "targets_hit": 0,
+    "exits": [
+     {
+      "reason": "stop loss",
+      "price": 3.656e-05,
+      "fraction": 1.0,
+      "minutes": 1
+     }
+    ],
+    "misses": 0
+   },
+   "closed": 1798857059.6005223,
+   "exit_price": 3.656e-05,
+   "return_pct": -42.53
+  },
+  {
+   "address": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
+   "symbol": "Willow",
+   "name": "The Willow Tree",
+   "description": "",
+   "entry_price": 7.198e-05,
+   "group": "random",
+   "picked": false,
+   "status": "dip_open",
+   "opened": 1798868188.3825936,
+   "snaps": {},
+   "source": "profiles",
+   "liquidity": 28531.42,
+   "volume_24h": 266617.5,
+   "change_1h_pct": 714,
+   "change_6h_pct": 714,
+   "change_24h_pct": 714,
+   "buys_24h": 4299,
+   "sells_24h": 5156,
+   "age_hours": 0.584,
+   "fdv": 190825,
+   "rug_score": 1,
+   "danger_flags": [],
+   "roundtrip": 0.974,
+   "has_website": 1,
+   "has_twitter": 1,
+   "has_telegram": 0,
+   "has_discord": 0,
+   "twitter_kind": "post",
+   "twitter_handle": "topfloormoorf",
+   "n_socials": 2,
+   "desc_len": 0,
+   "narrative_category": "other",
+   "narrative_coherence": 1,
+   "narrative_copycat": 0,
+   "narrative_flags": [
+    "no_description"
+   ],
+   "n_flags": 1,
+   "x_followers": null,
+   "x_tweets": null,
+   "x_age_days": null,
+   "reject_reasons": [],
+   "safe_core": true,
+   "strategy_matched": false,
+   "strategy_rules": [],
+   "strategy_gen": 1798832615.7020388,
+   "bt_matched": null,
+   "bt_rules": null,
+   "strategy": "dip70",
+   "entry_liquidity": 17352.12,
+   "ath": 0.0002606788601915554,
+   "drop_from_ath": 0.724,
+   "position": {
+    "entry": 7.198e-05,
+    "opened": 1798868182.1867576,
+    "peak": 0.000396,
+    "left": 0.25,
+    "realized": 1.4849958321756043,
+    "targets_hit": 2,
+    "exits": [
+     {
+      "reason": "take profit",
+      "price": 0.0001658,
+      "fraction": 0.5,
+      "minutes": 12
+     },
+     {
+      "reason": "take profit",
+      "price": 0.0003119,
+      "fraction": 0.25,
+      "minutes": 30
+     }
+    ],
+    "misses": 0
+   }
   }
  ],
  "last_report": 1795573348.3316295
